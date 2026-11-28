@@ -119,7 +119,19 @@ GuildMaster-Godot-src/
 
 ## 卡牌规则配置
 
-卡牌效果集中在 `guild-server/guild_content.json`。`cards` 是事件卡，`achievements` 是王权卡，
+卡牌效果集中在 `guild-server/content/`。`content/manifest.json` 按顺序列出模块文件：
+
+- `cards.json`：事件卡 `cards`、替代印刷 `card_prints`、牌库排除表
+- `heroes.json`：角色黑白面、角色图鉴、角色基础信息
+- `achievements.json`：王权卡
+- `quests.json`：公会委托与委托板
+- `prologues.json`：序章
+- `tiles.json`：迷宫板块与板块图鉴
+- `potions.json`：秘药
+- `gallery.json`：卡图图集与新增美术编号
+- `dlc.json`：DLC 特性
+
+加载时按 manifest 合并为只读内容表；`cards` 是事件卡，`achievements` 是王权卡，
 `heroes` 是角色黑白面，`prologues` 和 `quests` 对应序章和公会委托。
 可以按卡号、名称或 `printed_code` 查找。资源、条件、计分和操作参数都直接写在各条记录里，
 Python 解释 `steps` 中的 `op` 并执行结算。
@@ -133,7 +145,7 @@ Python 解释 `steps` 中的 `op` 并执行结算。
 `HeroRules` / `ResolutionRules` 之类的规则 mixin 继承层。新增效果只需改配置和这个单一解释器。
 
 源码服务端在启动时读取配置。编辑离线版本时先运行 `python tools/prepare_update.py --rules-only`，
-再重开对局。该命令同步 Python 与 JSON 到客户端 `rules/`，并刷新客户端显示用的
+再重开对局。该命令同步 Python、`content/` 与数据文件到客户端 `rules/`，并刷新客户端显示用的
 `GuildMaster-Godot-src/data/catalog.json`。发行构建也使用同一个同步入口。
 
 王权和发展预览由 Python 复用实际支付校验，并随当前行动者的私人快照下发。
@@ -151,7 +163,7 @@ Python 解释 `steps` 中的 `op` 并执行结算。
 | 弹窗外框标题/关闭按钮位置 | `ui/dialog_frame.tscn` |
 | 某个弹窗的内容 | `dialogs_overlay.gd`（参考版式）或 `dialogs.gd`（简单弹窗） |
 | 控件外观 | `ui_kit.gd` |
-| 卡牌效果、角色能力、王权条件 | `guild-server/guild_content.json`，离线客户端运行 `python tools/prepare_update.py --rules-only` 同步 |
+| 卡牌效果、角色能力、王权条件 | `guild-server/content/` 对应模块，离线客户端运行 `python tools/prepare_update.py --rules-only` 同步 |
 | 替换某块迷宫板块整图 | 所有板块统一放 `GuildMaster-Godot-src/art/images/piece_png/<编号>.png`（普通 1–22、变动 068–082、魔王 240/258 等）；不再读 `data/card_layouts.json`，自动去透明边、居中并识别尖顶/平顶 |
 | 联机协议 | `session.gd` 与 `guild_network.py`（版本号必须一致） |
 

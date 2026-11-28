@@ -1,4 +1,4 @@
-"""Keep card effects in one config file and one interpreter."""
+"""Keep card effects in content modules and one interpreter."""
 import json
 from pathlib import Path
 import sys
@@ -7,7 +7,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'guild-server'))
 
-from guild_content import CARDS, cards_for_mode  # noqa: E402
+from guild_content import CARDS, _CONTENT, cards_for_mode  # noqa: E402
 from guild_engine import Engine  # noqa: E402
 from inspect import getsource  # noqa: E402
 
@@ -15,7 +15,7 @@ SERVER = ROOT / 'guild-server'
 
 
 def configured_ops():
-    data = json.loads((SERVER / 'guild_content.json').read_text(encoding='utf-8'))
+    data = _CONTENT
     found = set()
 
     def visit(value):
@@ -41,6 +41,18 @@ class EffectArchitecture(unittest.TestCase):
         owners = [cls.__name__ for cls in Engine.__mro__
                   if '_execute_step' in cls.__dict__ or '_execute_choice_step' in cls.__dict__]
         self.assertEqual(owners, ['Engine'])
+
+    def test_content_modules_are_split_and_complete(self):
+        manifest = json.loads((SERVER / 'content/manifest.json').read_text(encoding='utf-8'))
+        modules = manifest['modules']
+        self.assertGreaterEqual(len(modules), 8)
+        keys = set()
+        for filename in modules:
+            module = json.loads((SERVER / 'content' / filename).read_text(encoding='utf-8'))
+            self.assertFalse(keys & set(module), filename)
+            keys.update(module)
+        self.assertFalse((SERVER / 'guild_content.json').exists())
+        self.assertTrue({'cards', 'heroes', 'achievements', 'quests', 'tiles'} <= keys)
 
     def test_rule_layers_are_collapsed(self):
         self.assertEqual([cls.__name__ for cls in Engine.__mro__], ['Engine', 'object'])

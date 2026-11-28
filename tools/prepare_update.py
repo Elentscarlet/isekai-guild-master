@@ -8,7 +8,8 @@ import sys
 ROOT=Path(__file__).resolve().parents[1]
 SRC=ROOT/'GuildMaster-Godot-src';PACK=ROOT/'GuildMaster-Godot';SERVER=ROOT/'guild-server'
 LOCAL_RULE_FILES = ('guild_session.py', 'guild_lossless_art.py', 'local_bridge.py')
-RULE_DATA_FILES = ('guild_content.json', 'guild_asset_manifest.json', 'guild_card_layouts.json')
+RULE_DATA_FILES = ('guild_asset_manifest.json', 'guild_card_layouts.json')
+RULE_DATA_DIRS = ('content',)
 DISPLAY_FIELDS = ('source', 'portrait', 'image_path', 'face_variants', 'name')
 
 
@@ -28,6 +29,17 @@ def sync_rules():
                 shutil.copy2(source, destination)
             if destination.read_bytes() != contents:
                 raise RuntimeError(f'Rule file is out of sync: {destination}')
+    for name in RULE_DATA_DIRS:
+        source_dir = SERVER / name
+        for rules in (PACK / 'rules', SRC / 'rules'):
+            destination = rules / name
+            if destination.exists():
+                shutil.rmtree(destination)
+            shutil.copytree(source_dir, destination)
+    for rules in (PACK / 'rules', SRC / 'rules'):
+        stale = rules / 'guild_content.json'
+        if stale.is_file():
+            stale.unlink()
     expected = {source.name for source in sources if source.suffix == '.py'}
     for rules in (PACK / 'rules', SRC / 'rules'):
         for stale in rules.glob('guild_*.py'):

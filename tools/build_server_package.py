@@ -23,7 +23,7 @@ def build_executable(target, onedir=False):
             '--name', name, '--distpath', str(staging),
             '--workpath', str(staging / 'work'), '--specpath', str(staging),
         ]
-        for resource in ('guild_content.json', 'guild_asset_manifest.json', 'guild_card_layouts.json',
+        for resource in ('content', 'guild_asset_manifest.json', 'guild_card_layouts.json',
                          'site', 'replay_web', 'card_components', 'images'):
             path = SERVER / resource
             if path.exists():

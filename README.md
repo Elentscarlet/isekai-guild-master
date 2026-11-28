@@ -43,7 +43,7 @@ FLAC 通过 Windows 的媒体组件在后台解码，读取完成后即以 16 �
 
 ## 从源代码运行
 
-客户端源码在 `GuildMaster-Godot-src/`，使用 Godot 4.7.2。将 `GuildMaster-Godot/` 下 `art/`、`rules/`、`runtime/` 复制至源码目录，可按 F5 运行。卡牌效果统一维护在 `guild-server/guild_content.json`，使用 `python tools/prepare_update.py --rules-only` 同步到离线客户端。目录职责与「想改哪里」见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)。
+客户端源码在 `GuildMaster-Godot-src/`，使用 Godot 4.7.2。将 `GuildMaster-Godot/` 下 `art/`、`rules/`、`runtime/` 复制至源码目录，可按 F5 运行。卡牌效果统一维护在 `guild-server/content/`，使用 `python tools/prepare_update.py --rules-only` 同步到离线客户端。目录职责与「想改哪里」见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)。
 
 构建：`python tools/build_update_release.py`，输出在 `dist/`。可通过 `GODOT_BIN` 指定Godot控制台程序；导出模板在Godot中安装或填写 `export_presets.cfg`。GitHub源码不包含exe与Python标准库zip，首次构建需从完整客户端包复制 `runtime/`，或使用官方Python 3.13嵌入式运行库。
 

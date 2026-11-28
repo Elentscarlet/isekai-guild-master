@@ -5,11 +5,28 @@ from copy import deepcopy
 from pathlib import Path
 
 
-def _read_config(filename):
-    return json.loads(Path(__file__).with_name(filename).read_text(encoding='utf-8-sig'))
+def _read_config(path):
+    path = Path(path)
+    if not path.is_absolute():
+        path = Path(__file__).parent / path
+    return json.loads(path.read_text(encoding='utf-8-sig'))
 
 
-_CONTENT = _read_config('guild_content.json')
+def _load_content():
+    """Merge the content modules listed by content/manifest.json."""
+    content_dir = Path(__file__).with_name('content')
+    manifest = _read_config(content_dir / 'manifest.json')
+    merged = {}
+    for filename in manifest['modules']:
+        module = _read_config(content_dir / filename)
+        duplicate = set(merged) & set(module)
+        if duplicate:
+            raise ValueError('Duplicate content keys in %s: %s' % (filename, sorted(duplicate)))
+        merged.update(module)
+    return merged
+
+
+_CONTENT = _load_content()
 
 CARDS = {int(key): card for key, card in _CONTENT['cards'].items()}
 CARD_PRINTS = {mode: {int(key): card for key, card in prints.items()}
