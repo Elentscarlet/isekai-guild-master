@@ -1,0 +1,1015 @@
+{
+  "achievements": {
+    "royal133": {
+      "name": "如果是这个，就交给我吧！",
+      "description": "生活、商业、零件标记任选一种至少5。",
+      "requirement": {
+        "any": [
+          {
+            "tags": {
+              "civ": 5
+            }
+          },
+          {
+            "tags": {
+              "gold": 5
+            }
+          },
+          {
+            "tags": {
+              "scrap": 5
+            }
+          }
+        ]
+      },
+      "requirements": {
+        "any": [
+          {
+            "tags": {
+              "civ": 5
+            }
+          },
+          {
+            "tags": {
+              "gold": 5
+            }
+          },
+          {
+            "tags": {
+              "scrap": 5
+            }
+          }
+        ]
+      },
+      "price": 10,
+      "point": 3,
+      "image": 133,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-001",
+      "source": "images/new_art/845601.webp",
+      "image_path": "images/new_art/845601.webp",
+      "new_art": true
+    },
+    "royal134": {
+      "name": "奥利哈钢戒指",
+      "description": "好感度至少4，零件标记至少4。",
+      "requirement": {
+        "stat": "affection",
+        "value": 4
+      },
+      "requirements": {
+        "tags": {
+          "scrap": 4
+        },
+        "heart": 4,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 4,
+      "image": 134,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-002",
+      "source": "images/new_art/845602.webp",
+      "image_path": "images/new_art/845602.webp",
+      "new_art": true
+    },
+    "royal135": {
+      "name": "地产保险",
+      "description": "商业标记至少3；终局每2个商业标记额外获得1声望。",
+      "requirement": {
+        "stat": "tag:gold",
+        "value": 3
+      },
+      "requirements": {
+        "tags": {
+          "gold": 3
+        },
+        "heart": 0,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 1,
+      "image": 135,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [
+        {
+          "stat": "tag:gold",
+          "per": 2,
+          "point": 1
+        }
+      ],
+      "printed_code": "R-003",
+      "source": "images/new_art/845603.webp",
+      "image_path": "images/new_art/845603.webp",
+      "new_art": true
+    },
+    "royal136": {
+      "name": "昨晚非常开心！",
+      "description": "好感度至少5，生活标记至少4。",
+      "requirement": {
+        "stat": "affection",
+        "value": 5
+      },
+      "requirements": {
+        "tags": {
+          "civ": 4
+        },
+        "heart": 5,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 4,
+      "image": 136,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-004",
+      "source": "images/new_art/845604.webp",
+      "image_path": "images/new_art/845604.webp",
+      "new_art": true
+    },
+    "royal137": {
+      "name": "异世界的神像",
+      "description": "持有至少6块迷宫板块。",
+      "requirement": {
+        "stat": "tiles",
+        "value": 6
+      },
+      "requirements": {
+        "tags": {},
+        "heart": 0,
+        "pieces": 6,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 5,
+      "image": 137,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-005",
+      "source": "images/new_art/845605.webp",
+      "image_path": "images/new_art/845605.webp",
+      "new_art": true
+    },
+    "royal138": {
+      "name": "异世界的变革者",
+      "description": "已打出至少12张事件卡。",
+      "requirement": {
+        "stat": "played",
+        "value": 12
+      },
+      "requirements": {
+        "played": 12
+      },
+      "price": 10,
+      "point": 3,
+      "image": 138,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-006",
+      "source": "images/new_art/845606.webp",
+      "image_path": "images/new_art/845606.webp",
+      "new_art": true
+    },
+    "royal139": {
+      "name": "异世界传送门建造完成",
+      "description": "零件标记至少5。",
+      "requirement": {
+        "stat": "tag:scrap",
+        "value": 5
+      },
+      "requirements": {
+        "tags": {
+          "scrap": 5
+        },
+        "heart": 0,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 4,
+      "image": 139,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-007",
+      "source": "images/new_art/845607.webp",
+      "image_path": "images/new_art/845607.webp",
+      "new_art": true
+    },
+    "royal140": {
+      "name": "一生一世的告白",
+      "description": "好感度至少5，持有至少4块迷宫板块。",
+      "requirement": {
+        "stat": "affection",
+        "value": 5
+      },
+      "requirements": {
+        "tags": {},
+        "heart": 5,
+        "pieces": 4,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 4,
+      "image": 140,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-008",
+      "source": "images/new_art/845608.webp",
+      "image_path": "images/new_art/845608.webp",
+      "new_art": true
+    },
+    "royal141": {
+      "name": "个人收藏室",
+      "description": "生活、商业、零件标记各至少2。",
+      "requirement": {
+        "stat": "tag:civ",
+        "value": 2
+      },
+      "requirements": {
+        "tags": {
+          "civ": 2,
+          "gold": 2,
+          "scrap": 2
+        },
+        "heart": 0,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 3,
+      "image": 141,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-009",
+      "source": "images/new_art/845609.webp",
+      "image_path": "images/new_art/845609.webp",
+      "new_art": true
+    },
+    "royal142": {
+      "name": "喷火山之龙",
+      "description": "无前置条件；可使用力量折抵金币费用。",
+      "requirement": {
+        "stat": "gold",
+        "value": 0
+      },
+      "requirements": {
+        "tags": {},
+        "heart": 0,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 35,
+      "point": 5,
+      "image": 142,
+      "available": true,
+      "verified": true,
+      "can_trans": true,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-010",
+      "source": "images/new_art/845610.webp",
+      "image_path": "images/new_art/845610.webp",
+      "new_art": true
+    },
+    "royal143": {
+      "name": "本日公会大获成功！",
+      "description": "持有至少3块迷宫板块；终局每2块持有迷宫板块额外获得1声望。",
+      "requirement": {
+        "stat": "tiles",
+        "value": 3
+      },
+      "requirements": {
+        "tags": {},
+        "heart": 0,
+        "pieces": 3,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 1,
+      "image": 143,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [
+        {
+          "stat": "tiles",
+          "per": 2,
+          "point": 1
+        }
+      ],
+      "printed_code": "R-011",
+      "source": "images/new_art/845611.webp",
+      "image_path": "images/new_art/845611.webp",
+      "new_art": true
+    },
+    "royal144": {
+      "name": "超越世界的牵绊",
+      "description": "好感度至少5，商业标记至少4。",
+      "requirement": {
+        "stat": "affection",
+        "value": 5
+      },
+      "requirements": {
+        "tags": {
+          "gold": 4
+        },
+        "heart": 5,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 4,
+      "image": 144,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-012",
+      "source": "images/new_art/845612.webp",
+      "image_path": "images/new_art/845612.webp",
+      "new_art": true
+    },
+    "royal145": {
+      "name": "圣艾尔摩之火",
+      "description": "生活标记至少3；终局每2个生活标记额外获得1声望。",
+      "requirement": {
+        "stat": "tag:civ",
+        "value": 3
+      },
+      "requirements": {
+        "tags": {
+          "civ": 3
+        },
+        "heart": 0,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 1,
+      "image": 145,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [
+        {
+          "stat": "tag:civ",
+          "per": 2,
+          "point": 1
+        }
+      ],
+      "printed_code": "R-013",
+      "source": "images/new_art/845613.webp",
+      "image_path": "images/new_art/845613.webp",
+      "new_art": true
+    },
+    "royal146": {
+      "name": "空白百科全书",
+      "description": "零件标记至少3；终局每2个零件标记额外获得1声望。",
+      "requirement": {
+        "stat": "tag:scrap",
+        "value": 3
+      },
+      "requirements": {
+        "tags": {
+          "scrap": 3
+        },
+        "heart": 0,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 1,
+      "image": 146,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [
+        {
+          "stat": "tag:scrap",
+          "per": 2,
+          "point": 1
+        }
+      ],
+      "printed_code": "R-014",
+      "source": "images/new_art/845614.webp",
+      "image_path": "images/new_art/845614.webp",
+      "new_art": true
+    },
+    "royal147": {
+      "name": "天天和她在一起",
+      "description": "人物标记至少1。",
+      "requirement": {
+        "stat": "tag:character",
+        "value": 1
+      },
+      "requirements": {
+        "tags": {
+          "character": 1
+        },
+        "heart": 0,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 3,
+      "image": 147,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-015",
+      "source": "images/new_art/845615.webp",
+      "image_path": "images/new_art/845615.webp",
+      "new_art": true
+    },
+    "royal148": {
+      "name": "迷宫伯爵",
+      "description": "持有至少3个据点。",
+      "requirement": {
+        "stat": "bases",
+        "value": 3
+      },
+      "requirements": {
+        "tags": {},
+        "heart": 0,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 3,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 5,
+      "image": 148,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-016",
+      "source": "images/new_art/845616.webp",
+      "image_path": "images/new_art/845616.webp",
+      "new_art": true
+    },
+    "royal149": {
+      "name": "王国第一战士公会",
+      "description": "力量产能至少5；可使用力量折抵金币费用。",
+      "requirement": {
+        "stat": "str_pro",
+        "value": 5
+      },
+      "requirements": {
+        "tags": {},
+        "heart": 0,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 3,
+      "image": 149,
+      "available": true,
+      "verified": true,
+      "can_trans": true,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-017",
+      "source": "images/new_art/845617.webp",
+      "image_path": "images/new_art/845617.webp",
+      "new_art": true
+    },
+    "royal151": {
+      "name": "建造大剧院",
+      "description": "金币产能至少35。",
+      "requirement": {
+        "stat": "gold_pro",
+        "value": 35
+      },
+      "requirements": {
+        "tags": {},
+        "heart": 0,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 4,
+      "image": 151,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-019",
+      "source": "images/new_art/845619.webp",
+      "image_path": "images/new_art/845619.webp",
+      "new_art": true
+    },
+    "royal150": {
+      "name": "圣女的信赖",
+      "description": "持有至少一个深渊洞穴板块。",
+      "requirement": {
+        "stat": "holes",
+        "value": 1
+      },
+      "requirements": {
+        "tags": {},
+        "heart": 0,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 3,
+      "image": 150,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-018",
+      "source": "images/new_art/845618.webp",
+      "image_path": "images/new_art/845618.webp",
+      "new_art": true
+    },
+    "royal152": {
+      "name": "编撰大迷宫史",
+      "description": "控制区域至少5。",
+      "requirement": {
+        "stat": "controlled",
+        "value": 5
+      },
+      "requirements": {
+        "tags": {},
+        "heart": 0,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 3,
+      "image": 152,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-020",
+      "source": "images/new_art/845620.webp",
+      "image_path": "images/new_art/845620.webp",
+      "new_art": true
+    },
+    "royal153": {
+      "name": "搜寻技术系统化",
+      "description": "打出至少4张没有任何标记的事件卡，背面卡不计。",
+      "requirement": {
+        "stat": "untagged",
+        "value": 4
+      },
+      "requirements": {
+        "tags": {},
+        "heart": 0,
+        "pieces": 0,
+        "civ": 0,
+        "bases": 0,
+        "cards": 0
+      },
+      "price": 10,
+      "point": 4,
+      "image": 153,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-021",
+      "source": "images/new_art/845621.webp",
+      "image_path": "images/new_art/845621.webp",
+      "new_art": true
+    },
+    "royal154": {
+      "name": "日落时分的婚礼钟声",
+      "description": "好感度至少5，且已完成至少1张其他王权卡。",
+      "requirement": {
+        "stat": "earned_achievements",
+        "value": 1
+      },
+      "requirements": {
+        "heart": 5,
+        "stat": "earned_achievements",
+        "value": 1
+      },
+      "price": 10,
+      "point": 4,
+      "image": 154,
+      "available": true,
+      "verified": true,
+      "can_trans": false,
+      "costs": {},
+      "effect": {},
+      "discard_gold": 5,
+      "tags": [],
+      "scoring": [],
+      "printed_code": "R-022",
+      "source": "images/new_art/845600.webp",
+      "image_path": "images/new_art/845600.webp",
+      "new_art": true
+    },
+    "solo_normal_0": {
+      "name": "生活方式革命",
+      "price": 10,
+      "point": 3,
+      "image": 2000,
+      "source": "tts_216_0",
+      "verified": true,
+      "available": true,
+      "requirement": {},
+      "requirements": {
+        "stat": "tag:civ",
+        "value": 5
+      },
+      "description": "需生活标记达到5",
+      "effect": {
+        "gold_pro": 4,
+        "civ": 3
+      },
+      "solo": true,
+      "can_trans": false
+    },
+    "solo_normal_1": {
+      "name": "皇室专用认证",
+      "price": 10,
+      "point": 3,
+      "image": 2001,
+      "source": "tts_216_1",
+      "verified": true,
+      "available": true,
+      "requirement": {},
+      "requirements": {
+        "stat": "tag:gold",
+        "value": 5
+      },
+      "description": "需商业标记达到5",
+      "effect": {
+        "gold_pro": 4,
+        "civ": 3
+      },
+      "solo": true,
+      "can_trans": false
+    },
+    "solo_normal_2": {
+      "name": "异世界传送门建造完成",
+      "price": 10,
+      "point": 3,
+      "image": 2002,
+      "source": "tts_216_2",
+      "verified": true,
+      "available": true,
+      "requirement": {},
+      "requirements": {
+        "stat": "tag:scrap",
+        "value": 5
+      },
+      "description": "需零件标记达到5",
+      "effect": {
+        "gold_pro": 4,
+        "draw": 2,
+        "civ": 1
+      },
+      "solo": true,
+      "can_trans": false
+    },
+    "solo_normal_3": {
+      "name": "本日公会大获成功",
+      "price": 10,
+      "point": 3,
+      "image": 2003,
+      "source": "tts_216_3",
+      "verified": true,
+      "available": true,
+      "requirement": {},
+      "requirements": {
+        "stat": "pieces",
+        "value": 5
+      },
+      "description": "持有迷宫板块至少5。",
+      "effect": {
+        "gold_pro": 4,
+        "draw": 2,
+        "civ": 1
+      },
+      "solo": true,
+      "can_trans": false
+    },
+    "solo_normal_4": {
+      "name": "日落时分的婚礼钟声",
+      "price": 10,
+      "point": 4,
+      "image": 2004,
+      "source": "tts_216_4",
+      "verified": true,
+      "available": true,
+      "requirement": {},
+      "requirements": {
+        "stat": "affection",
+        "value": 5
+      },
+      "description": "需好感度达到5",
+      "effect": {
+        "gold_pro": 4,
+        "draw": 2
+      },
+      "solo": true,
+      "can_trans": false
+    },
+    "solo_normal_5": {
+      "name": "编撰大迷宫史",
+      "price": 40,
+      "point": 8,
+      "image": 2005,
+      "source": "tts_216_5",
+      "verified": true,
+      "available": true,
+      "requirement": {},
+      "requirements": {},
+      "description": "无前置条件",
+      "effect": {
+        "civ": 2
+      },
+      "solo": true,
+      "can_trans": false
+    },
+    "solo_hard_0": {
+      "name": "供水及污水管道建设",
+      "price": 10,
+      "point": 1,
+      "image": 2006,
+      "source": "tts_217_0",
+      "verified": true,
+      "available": true,
+      "requirement": {},
+      "requirements": {
+        "stat": "tag:civ",
+        "value": 4
+      },
+      "description": "需生活标记达到4",
+      "effect": {
+        "gold_pro": 4,
+        "draw": 2
+      },
+      "solo": true,
+      "can_trans": false,
+      "scoring": [
+        {
+          "stat": "tag:civ",
+          "per": 2,
+          "point": 1
+        }
+      ]
+    },
+    "solo_hard_1": {
+      "name": "大迷宫商会",
+      "price": 10,
+      "point": 1,
+      "image": 2007,
+      "source": "tts_217_1",
+      "verified": true,
+      "available": true,
+      "requirement": {},
+      "requirements": {
+        "stat": "tag:gold",
+        "value": 4
+      },
+      "description": "需商业标记达到4",
+      "effect": {
+        "gold_pro": 4,
+        "draw": 2
+      },
+      "solo": true,
+      "can_trans": false,
+      "scoring": [
+        {
+          "stat": "tag:gold",
+          "per": 2,
+          "point": 1
+        }
+      ]
+    },
+    "solo_hard_2": {
+      "name": "无限延伸的铁路",
+      "price": 10,
+      "point": 1,
+      "image": 2008,
+      "source": "tts_217_2",
+      "verified": true,
+      "available": true,
+      "requirement": {},
+      "requirements": {
+        "stat": "tag:scrap",
+        "value": 4
+      },
+      "description": "需零件标记达到4",
+      "effect": {
+        "gold_pro": 4,
+        "draw": 2
+      },
+      "solo": true,
+      "can_trans": false,
+      "scoring": [
+        {
+          "stat": "tag:scrap",
+          "per": 2,
+          "point": 1
+        }
+      ]
+    },
+    "solo_hard_3": {
+      "name": "勇者凯旋",
+      "price": 10,
+      "point": 3,
+      "image": 2009,
+      "source": "tts_217_3",
+      "verified": true,
+      "available": true,
+      "requirement": {},
+      "requirements": {
+        "stat": "pieces",
+        "value": 4
+      },
+      "description": "持有迷宫板块至少4。",
+      "effect": {
+        "gold_pro": 4,
+        "draw": 2
+      },
+      "solo": true,
+      "can_trans": false
+    },
+    "solo_hard_4": {
+      "name": "战友之誓",
+      "price": 10,
+      "point": 3,
+      "image": 2010,
+      "source": "tts_217_4",
+      "verified": true,
+      "available": true,
+      "requirement": {},
+      "requirements": {
+        "stat": "affection",
+        "value": 4
+      },
+      "description": "需好感度达到4",
+      "effect": {
+        "gold_pro": 4,
+        "draw": 2
+      },
+      "solo": true,
+      "can_trans": false
+    },
+    "solo_hard_5": {
+      "name": "讨伐宇宙外魔王",
+      "price": 40,
+      "point": 5,
+      "image": 2011,
+      "source": "tts_217_5",
+      "verified": true,
+      "available": true,
+      "requirement": {},
+      "requirements": {},
+      "description": "支付时可用力量折抵金币；无前置条件",
+      "effect": {
+        "civ": 3
+      },
+      "solo": true,
+      "can_trans": true
+    }
+  }
+}

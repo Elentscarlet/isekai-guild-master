@@ -1,0 +1,8 @@
+{
+  "dlc_features": {
+    "variable_labyrinth": {
+      "name": "变幻迷宫",
+      "enabled": true
+    }
+  }
+}

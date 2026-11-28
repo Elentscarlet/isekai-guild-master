@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "modules": [
+    "cards.json",
+    "heroes.json",
+    "achievements.json",
+    "quests.json",
+    "prologues.json",
+    "tiles.json",
+    "potions.json",
+    "gallery.json",
+    "dlc.json"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "potions": {
+    "gold": {
+      "name": "黄金药水",
+      "cost": 1,
+      "effect": {
+        "gold": 8
+      }
+    },
+    "strength": {
+      "name": "力量药水",
+      "cost": 1,
+      "effect": {
+        "strength": 2
+      }
+    },
+    "knowledge": {
+      "name": "知识药水",
+      "cost": 1,
+      "effect": {
+        "civ": 1,
+        "draw": 2
+      }
+    },
+    "build": {
+      "name": "建设药水",
+      "cost": 2,
+      "effect": {
+        "free_build": true
+      }
+    },
+    "free_card": {
+      "name": "灵感药水",
+      "cost": 3,
+      "effect": {
+        "free_card": true
+      }
+    },
+    "power": {
+      "name": "强力药水",
+      "cost": 3,
+      "effect": {
+        "strength": 5
+      }
+    },
+    "alchemy_gem": {
+      "name": "炼金宝石",
+      "cost": 1,
+      "effect": {
+        "gold": 2,
+        "steps": [
+          {
+            "op": "gain_gem"
+          }
+        ]
+      },
+      "description": "金币+2，获得一枚宝石；宝石值2声望，可随时售卖3金币。"
+    },
+    "alchemy_card": {
+      "name": "炼金召唤",
+      "cost": 2,
+      "effect": {
+        "steps": [
+          {
+            "op": "play",
+            "free": true,
+            "filter": {
+              "price_max": 14
+            }
+          }
+        ]
+      },
+      "description": "免金币打出费用不超过14的手牌；额外费用照付。"
+    },
+    "alchemy_scout": {
+      "name": "炼金侦察",
+      "cost": 2,
+      "effect": {
+        "strength": 3,
+        "steps": [
+          {
+            "op": "peek"
+          }
+        ]
+      },
+      "description": "力量+3，查看一块迷宫，可选择公开。"
+    },
+    "alchemy_build": {
+      "name": "炼金筑城",
+      "cost": 3,
+      "effect": {
+        "steps": [
+          {
+            "op": "build",
+            "free": true,
+            "no_surcharge": true
+          }
+        ]
+      },
+      "description": "免费建设一座据点，免相邻追加费用。"
+    },
+    "alchemy_draw": {
+      "name": "炼金情报",
+      "cost": 1,
+      "effect": {
+        "draw": 2
+      },
+      "description": "抽取2张事件卡。"
+    }
+  }
+}
