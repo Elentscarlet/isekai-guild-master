@@ -9,14 +9,55 @@ from guild_engine import Engine
 from guild_content import CARDS, ACHIEVEMENTS
 
 
-def game(hero='skadi_white'):
+def game(hero='skadi_white', **options):
     engine = Engine([dict(id=0, name='A', hero=hero), dict(id=1, name='B', hero='bai_white')],
-                    options=dict(setup_draft=False, start_player=0), seed=18)
+                    options=dict(setup_draft=False, start_player=0, **options), seed=18)
     engine.state.update(phase='action', turn=0, pending=None, effects=[])
     return engine, engine._player(0)
 
 
 class GameplayRegression(unittest.TestCase):
+    def test_alloy_blade_uses_updated_strength_production(self):
+        for starting_production, reward in ((3, 2), (15, 5)):
+            with self.subTest(starting_production=starting_production):
+                engine, player = game('bai_white', city_events=True)
+                player.update(gold=100, strength=0, str_pro=starting_production, hand=[207], tags=['scrap', 'scrap'])
+                played = engine.apply(0, dict(type='play', card=207))['players'][0]
+                self.assertEqual((played['gold'], played['str_pro'], played['strength']), (91, starting_production + 1, reward))
+
+    def test_artificial_abyss_grants_production_and_a_hole_in_both_prints(self):
+        for variable in (False, True):
+            with self.subTest(variable=variable):
+                engine, player = game('bai_white', labyrinth_events=variable)
+                player.update(gold=100, gold_pro=15, str_pro=2, pot_pro=1, hand=[38], tiles=['tile1'])
+                before_civ = engine.state['civ']
+                played = engine.apply(0, dict(type='play', card=38))
+                self.assertEqual(played['pending'] is not None, variable)
+                if variable:
+                    played = engine.apply(0, dict(type='choice', choice_id=played['pending']['id'], selected=[0]))
+                result = played['players'][0]
+                self.assertEqual((result['gold'], result['gold_pro'], result['str_pro'], result['pot_pro']), (87, 13, 3, 2))
+                self.assertEqual(result['tiles'], ['tile1', 'tile14'])
+                self.assertEqual(played['civ'], before_civ + 1)
+                self.assertEqual(result['score_breakdown']['cards'], -2)
+
+    def test_abyss_outbreak_grants_production_and_strength_even_if_skipping_purification(self):
+        for skip in (False, True):
+            with self.subTest(skip=skip):
+                engine, player = game('bai_white', city_events=True)
+                player.update(gold=100, gold_pro=15, strength=0, str_pro=2, hand=[208])
+                engine._player(1)['strength'] = 0
+                hole = next(c for c in engine.state['board'] if c['owner'] is None and not c.get('boss'))
+                hole.update(loot='tile14', revealed=True)
+                played = engine.apply(0, dict(type='play', card=208))
+                pending = played['pending']
+                choice = next(i for i, option in enumerate(pending['options']) if option['value'] == hole['id'])
+                settled = engine.apply(0, dict(type='choice', choice_id=pending['id'], skip=skip, selected=[] if skip else [choice]))
+                owner, other = settled['players']
+                self.assertEqual((owner['gold'], owner['gold_pro'], owner['str_pro']), (80, 17, 3))
+                self.assertEqual((owner['strength'], other['strength']), (1, 1))
+                self.assertEqual(engine._cell(hole['id'])['loot'], 'tile14' if skip else 'tile21')
+
     def test_build_feedback_advances_only_on_successful_construction(self):
         engine, player = game('bai_white')
         tile = next(cell for cell in engine.state['board'] if not cell.get('boss'))
@@ -87,7 +128,7 @@ class GameplayRegression(unittest.TestCase):
     def test_skadi_can_keep_gold_when_paying_normal_card(self):
         engine, player = game()
         player.update(gold=40, strength=5, hand=[5])
-        with patch.dict(CARDS, {5: dict(id=5, name='测试', price=12, available=True)}):
+        with patch.dict(engine.cards, {5: dict(id=5, name='测试', price=12, available=True)}):
             engine.apply(0, dict(type='play', card=5, strength=3))
         player = engine._player(0)
         self.assertEqual((player['gold'], player['strength']), (40, 2))
@@ -95,7 +136,7 @@ class GameplayRegression(unittest.TestCase):
     def test_skadi_can_mix_coins_and_strength(self):
         engine, player = game()
         player.update(gold=40, strength=5, hand=[5])
-        with patch.dict(CARDS, {5: dict(id=5, name='测试', price=12, available=True)}):
+        with patch.dict(engine.cards, {5: dict(id=5, name='测试', price=12, available=True)}):
             engine.apply(0, dict(type='play', card=5, strength=2))
         player = engine._player(0)
         self.assertEqual((player['gold'], player['strength']), (38, 3))
@@ -128,7 +169,7 @@ class GameplayRegression(unittest.TestCase):
         engine, player = game('bai_white')
         player.update(gold=40, strength=5, hand=[5])
         before = deepcopy(engine.state)
-        with patch.dict(CARDS, {5: dict(id=5, name='测试', price=12, available=True)}):
+        with patch.dict(engine.cards, {5: dict(id=5, name='测试', price=12, available=True)}):
             with self.assertRaises(ValueError): engine.apply(0, dict(type='play', card=5, strength=3))
         self.assertEqual(engine.state, before)
 

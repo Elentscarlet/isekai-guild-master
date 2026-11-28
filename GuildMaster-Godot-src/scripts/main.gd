@@ -291,12 +291,13 @@ func stop_audio():
 # ---------------------------------------------------------------- 每帧状态
 
 func _process(_delta):
-	# 单人 / 多人各有一版印刷卡面（face_variants.solo）；模式变化时重建画面。
-	var wanted_mode = "multi"
-	if not session.game.is_empty() and bool(session.game.get("options", {}).get("solo", false)):
-		wanted_mode = "solo"
-	if store.mode != wanted_mode:
+	# Choose the printed card faces for this match's rules.
+	var options: Dictionary = session.game.get("options", {})
+	var wanted_mode := "solo" if options.get("solo", false) else "multi"
+	var variable_labyrinth := bool(options.get("labyrinth_events", false))
+	if store.mode != wanted_mode or store.variable_labyrinth != variable_labyrinth:
 		store.mode = wanted_mode
+		store.variable_labyrinth = variable_labyrinth
 		dirty = true
 	preview.set_zoomed(Input.is_key_pressed(KEY_ALT))
 	if preview.visible:

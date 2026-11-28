@@ -3,13 +3,13 @@
 服务端各条路径（正常行动、卡牌效果、行动提示、界面状态）都在这里判断
 「这个秘药格现在能不能用」，避免客户端/服务端各写一套条件。
 """
-from guild_content import POTIONS
+from guild_content import HEROES, POTIONS
 
 
 def funds(player):
     """可用于支付秘药的资源；霍伦黑版可把迷宫板块当秘药。"""
     value = int(player.get("pot", 0))
-    if player.get("hero") == "horn_black":
+    if HEROES.get(player.get("hero"), {}).get("passive", {}).get("tile_potion_payment"):
         value += len(player.get("tiles", []))
     return value
 

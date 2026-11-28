@@ -5,7 +5,7 @@ a = Analysis(
     ['server.py'],
     pathex=[],
     binaries=[],
-    datas=[],
+    datas=[(name, '.') for name in ('guild_content.json', 'guild_asset_manifest.json', 'guild_card_layouts.json')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},

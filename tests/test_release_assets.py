@@ -13,7 +13,7 @@ class StandaloneAssets(unittest.TestCase):
             with self.subTest(asset=name):self.assertTrue(layouts.component_file(name).is_file())
 
     def test_all_current_event_and_royal_images_have_fallbacks(self):
-        from guild_mode_variants import cards_for_mode
+        from guild_content import cards_for_mode
         for mode in ('multi', 'solo'):
             cards = cards_for_mode(CARDS, {'solo': mode == 'solo'})
             for definition in list(cards.values()) + list(ACHIEVEMENTS.values()):

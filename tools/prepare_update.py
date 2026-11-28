@@ -8,12 +8,16 @@ import sys
 ROOT=Path(__file__).resolve().parents[1]
 SRC=ROOT/'GuildMaster-Godot-src';PACK=ROOT/'GuildMaster-Godot';SERVER=ROOT/'guild-server'
 LOCAL_RULE_FILES = ('guild_session.py', 'guild_lossless_art.py', 'local_bridge.py')
+RULE_DATA_FILES = ('guild_content.json', 'guild_asset_manifest.json', 'guild_card_layouts.json')
+DISPLAY_FIELDS = ('source', 'portrait', 'image_path', 'face_variants', 'name')
 
 
 def sync_rules():
     """Use the server sources for both offline runtimes."""
-    sources = list(SERVER.glob('*.py'))
-    sources.extend(PACK / 'rules' / name for name in LOCAL_RULE_FILES)
+    sources = [*SERVER.glob('*.py'), *(SERVER / name for name in RULE_DATA_FILES)]
+    for name in LOCAL_RULE_FILES:
+        packaged = PACK / 'rules' / name
+        sources.append(packaged if packaged.is_file() else SRC / 'rules' / name)
     for source in sources:
         contents = source.read_bytes()
         for rules in (PACK / 'rules', SRC / 'rules'):
@@ -24,12 +28,60 @@ def sync_rules():
                 shutil.copy2(source, destination)
             if destination.read_bytes() != contents:
                 raise RuntimeError(f'Rule file is out of sync: {destination}')
+    expected = {source.name for source in sources if source.suffix == '.py'}
+    for rules in (PACK / 'rules', SRC / 'rules'):
+        for stale in rules.glob('guild_*.py'):
+            if stale.name not in expected:
+                stale.unlink()
+
+def sync_catalog():
+    """Generate client rule fields, retaining artwork mappings and display names."""
+    sys.path.insert(0, str(SERVER))
+    import guild_content as content
+
+    path = SRC / 'data/catalog.json'
+    previous = path.read_bytes()
+    catalog = json.loads(previous)
+
+    for section in ('heroes', 'cards', 'achievements', 'tiles', 'potions', 'prologues', 'quests'):
+        old = catalog[section]
+        definitions = getattr(content, section.upper())
+        catalog[section] = {}
+        for key, definition in definitions.items():
+            key = str(key)
+            display = {field: old[key][field] for field in DISPLAY_FIELDS if field in old.get(key, {})}
+            entry = dict(definition, **display)
+            if section == 'cards':
+                entry['ui_summary'] = content.card_summary(definition)
+            catalog[section][key] = entry
+
+    catalog['card_prints'] = {}
+    for mode, prints in content.CARD_PRINTS.items():
+        catalog['card_prints'][mode] = {}
+        for key, definition in prints.items():
+            key = str(key)
+            original = catalog['cards'][key]
+            face = 'variable_labyrinth' if mode == 'labyrinth_events' else mode
+            source = original.get('face_variants', {}).get(face, definition['source'])
+            catalog['card_prints'][mode][key] = dict(
+                definition, name=original['name'], source=source, image_path=source,
+                ui_summary=content.card_summary(definition))
+    catalog['characters'] = content.CHARACTERS
+    catalog['quest_board'] = content.QUEST_BOARD
+
+    newline = '\r\n' if b'\r\n' in previous else '\n'
+    data = (json.dumps(catalog, ensure_ascii=False, indent=2) + '\n').replace('\n', newline).encode('utf-8')
+    if data != previous:
+        path.write_bytes(data)
+    return len(content.HEROES), len(content.CHARACTERS)
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--rules-only', action='store_true')
     args = parser.parse_args()
     sync_rules()
+    hero_count, character_count = sync_catalog()
     if args.rules_only:
         return
     previous=ROOT.parent/'.godot-client'
@@ -37,19 +89,6 @@ def main():
         destination=PACK/'runtime'/name
         if not destination.exists():shutil.copy2(previous/'runtime'/name,destination)
     if not (SRC/'main.tscn').exists():shutil.copy2(previous/'main.tscn',SRC/'main.tscn')
-    sys.path.insert(0,str(SERVER))
-    from guild_content import HEROES,CHARACTERS,CARDS
-    path=SRC/'data/catalog.json';catalog=json.loads(path.read_text('utf8'))
-    for section,definitions in [('heroes',HEROES),('cards',CARDS)]:
-        for key,definition in definitions.items():
-            key=str(key)
-            if key not in catalog[section]:catalog[section][key]=definition
-            else:
-                saved={k:v for k,v in catalog[section][key].items() if k in ('source','portrait','image_path','face_variants','printed_text','name')}
-                catalog[section][key].update(definition);catalog[section][key].update(saved)
-                if key.startswith('shion'):catalog[section][key]['name']='紫苑'
-    catalog['characters']=CHARACTERS
-    path.write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':')),'utf8')
     for folder in ('art','runtime'):
         if not (SRC/folder).exists():shutil.copytree(PACK/folder,SRC/folder)
     # The art directory may already exist from an earlier build. Synchronize the
@@ -62,6 +101,6 @@ def main():
         destination=(SRC/'art'/relative).resolve();destination.relative_to((SRC/'art').resolve())
         if not original.is_file():raise RuntimeError('Missing character portrait: '+source)
         destination.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(original,destination)
-    print('Prepared',len(HEROES),'hero prints in',len(CHARACTERS),'character groups.')
+    print('Prepared', hero_count, 'hero prints in', character_count, 'character groups.')
 
 if __name__=='__main__':main()

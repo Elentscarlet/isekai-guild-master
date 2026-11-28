@@ -24,14 +24,17 @@ var tile_ids = {}
 var tile_paths = []
 var texture_order = []
 var mode: String = "multi"
+var variable_labyrinth := false
 
 func card_face(data: Dictionary) -> String:
 	"""Face for this game mode; falls back to the base (multiplayer) print."""
 	var source = str(data.get("source", ""))
-	if mode == "solo":
-		var variants = data.get("face_variants", {})
-		if variants is Dictionary:
-			var solo = str(variants.get("solo", ""))
+	var variants = data.get("face_variants", {})
+	if variants is Dictionary:
+		if variable_labyrinth and variants.has("variable_labyrinth"):
+			return str(variants["variable_labyrinth"])
+		if mode == "solo":
+			var solo := str(variants.get("solo", ""))
 			if not solo.is_empty(): return solo
 	return source
 
@@ -92,7 +95,14 @@ func natural_size(source: String) -> Vector2:
 	var tex = texture(source)
 	return tex.get_size() if tex else Vector2(720, 1024)
 
-func card(number) -> Dictionary: return catalog.cards.get(str(int(number)), {})
+func card(number) -> Dictionary:
+	var key := str(int(number))
+	var prints: Dictionary = catalog.get("card_prints", {})
+	if variable_labyrinth and prints.get("labyrinth_events", {}).has(key):
+		return prints.labyrinth_events[key]
+	if mode == "solo" and prints.get("solo", {}).has(key):
+		return prints.solo[key]
+	return catalog.cards.get(key, {})
 
 func character_faces(character: String, solo: bool) -> Dictionary:
 	var faces := {}

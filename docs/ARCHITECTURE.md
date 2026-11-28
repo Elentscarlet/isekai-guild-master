@@ -101,8 +101,8 @@ GuildMaster-Godot-src/
   - `target_error()`：建设药水是否有可据点化的营地、灵药/炼金召唤是否有可免费打出的事件卡；
   - `use_error()`：执行前的完整校验；
   - `potion_state()`：客户端显示的状态文案。
-- `FullRules._potion()`、`guild_resolution` 的秘药选项、`action_hints()` 都调用同一组函数。
-- `FullRules.view()` 只给本人下发 `potion_states`，客户端
+- `Engine._potion()`、`Engine` 的秘药选项、`action_hints()` 都调用同一组函数。
+- `Engine.view()` 只给本人下发 `potion_states`，客户端
   `GuildRulesLogic.potion_state()` 优先显示服务端状态；旧服务端没有该字段时才走本地回退。
 
 ### 界面改造约定
@@ -117,14 +117,25 @@ GuildMaster-Godot-src/
 - 场景中文原文在 `GuildScreen._ready()` 里自动记录，切繁简时 `apply_language()` 重套；
   不要在 `_ready()` 里手动再抄一份文本表。
 
-## 规则唯一来源
+## 卡牌规则配置
 
-规则只在 `guild-server/*.py` 维护；`tools/prepare_update.py` 会把它复制到
-`GuildMaster-Godot/rules/` 和 `GuildMaster-Godot-src/rules/`，离线模式再由 `rules/local_bridge.py` 加载。
-只同步规则可运行 `python tools/prepare_update.py --rules-only`，发行构建也使用同一个同步入口。
-离线专用的 `local_bridge.py`、`guild_session.py` 和 `guild_lossless_art.py` 从发行目录同步到编辑器目录。
+卡牌效果集中在 `guild-server/guild_content.json`。`cards` 是事件卡，`achievements` 是王权卡，
+`heroes` 是角色黑白面，`prologues` 和 `quests` 对应序章和公会委托。
+可以按卡号、名称或 `printed_code` 查找。资源、条件、计分和操作参数都直接写在各条记录里，
+Python 解释 `steps` 中的 `op` 并执行结算。
 
-每个 `Engine` 创建或读档时生成该局的卡牌目录，单人及多人印刷版的效果与计分在同一进程中独立。
+`cards` 中保存默认版。`card_prints.solo` 和 `card_prints.labyrinth_events` 保存有差异的完整版本。
+服务端加载时只构建一次 `CARD_TABLES`（默认、单人、迷宫大变动、两者叠加四个组合），
+创建对局或读档时整表取一份，不再在每张卡上逐层叠加默认版和替代版。
+
+所有 `steps` 的 `op` 统一由 `guild-server/guild_engine.py` 中 `Engine._execute_step` /
+`Engine._execute_choice_step` 执行；`Engine` 是唯一的规则类，不再有 `FullRules` / `VariantRules` /
+`HeroRules` / `ResolutionRules` 之类的规则 mixin 继承层。新增效果只需改配置和这个单一解释器。
+
+源码服务端在启动时读取配置。编辑离线版本时先运行 `python tools/prepare_update.py --rules-only`，
+再重开对局。该命令同步 Python 与 JSON 到客户端 `rules/`，并刷新客户端显示用的
+`GuildMaster-Godot-src/data/catalog.json`。发行构建也使用同一个同步入口。
+
 王权和发展预览由 Python 复用实际支付校验，并随当前行动者的私人快照下发。
 
 ## 常见改动位置
@@ -140,7 +151,7 @@ GuildMaster-Godot-src/
 | 弹窗外框标题/关闭按钮位置 | `ui/dialog_frame.tscn` |
 | 某个弹窗的内容 | `dialogs_overlay.gd`（参考版式）或 `dialogs.gd`（简单弹窗） |
 | 控件外观 | `ui_kit.gd` |
-| 规则、卡牌、角色数据 | `guild-server/guild_content.py` 等，然后运行 `python tools/prepare_update.py` |
+| 卡牌效果、角色能力、王权条件 | `guild-server/guild_content.json`，离线客户端运行 `python tools/prepare_update.py --rules-only` 同步 |
 | 替换某块迷宫板块整图 | 所有板块统一放 `GuildMaster-Godot-src/art/images/piece_png/<编号>.png`（普通 1–22、变动 068–082、魔王 240/258 等）；不再读 `data/card_layouts.json`，自动去透明边、居中并识别尖顶/平顶 |
 | 联机协议 | `session.gd` 与 `guild_network.py`（版本号必须一致） |
 

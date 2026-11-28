@@ -146,10 +146,8 @@ static func commands(ui, layout: Control, map: GuildHexMap, game: Dictionary, me
 			items.add_child(ui.dialogs.wrapped(entries[i].get("message", ""), 17, ui.MUTED))
 
 static func hand(ui, parent: Control, me: Dictionary) -> void:
-	(parent.get_node("HandTitle") as Label).text = GuildLang.t("我的手牌" if not me.is_empty() else "冒险纪事")
 	var cards = me.get("hand", [])
 	ui.hand_page = min(ui.hand_page, max(0, (cards.size() - 1) / 9))
-	(parent.get_node("HandCount") as Label).text = GuildLang.t("%s 张情报" % cards.size())
 	var my_tiles = parent.get_node("BtnMyTiles") as Button
 	my_tiles.visible = not me.is_empty()
 	if my_tiles.visible:
@@ -158,6 +156,11 @@ static func hand(ui, parent: Control, me: Dictionary) -> void:
 	sell.visible = not me.is_empty()
 	if sell.visible:
 		GuildTableWidgets.scene_button(ui, sell, func(): ui.dialogs.market(), ui.session.can_free_action())
+	var sell_potion := parent.get_node("BtnSellPotion") as Button
+	sell_potion.visible = not me.is_empty()
+	if sell_potion.visible:
+		GuildTableWidgets.scene_button(ui, sell_potion, ui.dialogs.sell_potions, ui.session.can_free_action() and int(me.get("pot", 0)) > 0)
+		sell_potion.tooltip_text = GuildLang.t("选择要售卖的秘药数量，不消耗行动")
 	var expand = parent.get_node("ExpandHand") as Button
 	expand.visible = not me.is_empty()
 	if expand.visible:

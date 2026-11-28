@@ -14,8 +14,7 @@ LAYOUTS = json.loads(INDEX.read_text(encoding='utf-8')) if INDEX.is_file() else 
 
 def authoring_sources():
     import guild_content as c
-    from guild_new_content import PROLOGUES, asset
-    from guild_new_art import NEW_ART_IDS
+    from guild_content import PROLOGUES, asset, NEW_ART_IDS
     numbers=set()
     for first,last in ((842900,842914),(845600,845621),(845900,845917),
                        (846000,846017),(846100,846117),(846200,846217),
@@ -43,8 +42,7 @@ def authoring_sources():
 
 
 def excluded_faces():
-    import guild_content  # Install the atlas aliases before finding unused sheets.
-    from guild_new_content import ATLAS
+    from guild_content import ATLAS
     paths={source for source in LAYOUTS if source.startswith('images/')}
     for path in {data['path'] for key,data in ATLAS.items() if key in LAYOUTS}:
         names={key for key,data in ATLAS.items() if data['path']==path}
@@ -55,12 +53,11 @@ def excluded_faces():
 
 def source_for_image(number, mode=None):
     import guild_content as c
-    from guild_mode_variants import printed_variant
     for card in c.ACHIEVEMENTS.values():
         if card.get('image')==number:
             return card['source']
     card = c.CARDS.get(number, {})
-    return printed_variant(card, mode).get('source', card.get('source'))
+    return c.printed_variant(card, mode).get('source', card.get('source'))
 
 
 def layout_for_image(number):

@@ -18,6 +18,7 @@ qa/
 dist/
 GuildMaster-Godot-src/art/
 GuildMaster-Godot-src/rules/
+GuildMaster-Godot/rules/
 GuildMaster-Godot-src/runtime/
 GuildMaster-Godot-src/music/*
 !GuildMaster-Godot-src/music/.gdignore

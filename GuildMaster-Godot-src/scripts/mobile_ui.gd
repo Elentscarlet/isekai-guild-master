@@ -143,7 +143,7 @@ static func card_detail(ui, number: int, playable: bool, free: bool):
 	var options = VBoxContainer.new();row.add_child(ui.scroll(options))
 	options.add_child(ui.dialogs.wrapped(data.get("ui_summary", data.get("description", "")), 28))
 	if not playable or not me.get("hand", []).has(number): return
-	if me.get("hero") == "vee_white": options.add_child(ui.button("● 双倍打出" if state.double else "双倍打出", func(): state.double = not state.double;state.pieces = [];state.strength = 0;card_detail(ui, number, playable, free)))
+	if me.get("double_play", false): options.add_child(ui.button("● 双倍打出" if state.double else "双倍打出", func(): state.double = not state.double;state.pieces = [];state.strength = 0;card_detail(ui, number, playable, free)))
 	var cap = GuildRulesLogic.strength_cap(data, me, free, 2 if state.double else 1);state.strength = mini(state.strength, cap)
 	if cap > 0: ui.dialogs.adjust(options, "战力折抵", cap, state.strength, func(value): state.strength = value;card_detail(ui, number, playable, free))
 	options.add_child(ui.label("金币费用 %s · 投入战力 %s" % [0 if free else maxi(0, int(data.price) * (2 if state.double else 1) - 5 * int(state.strength)), int(state.strength)], 28, ui.GOLD))

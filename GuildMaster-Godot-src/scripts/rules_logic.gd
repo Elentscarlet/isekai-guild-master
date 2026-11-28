@@ -22,7 +22,7 @@ static func strength_cap(card: Dictionary, me: Dictionary, free: bool = false, m
 
 static func piece_cost(card: Dictionary, me: Dictionary, double: bool = false) -> int:
 	var count = int(card.get("consume_piece", 0)) * (2 if double else 1)
-	if me.get("hero") == "horn_black": return max(0, count - int(me.get("pot", 0))) if me.get("prefer_pot", false) else min(count, me.get("tiles", []).size())
+	if me.get("tile_potion_payment", false): return max(0, count - int(me.get("pot", 0))) if me.get("prefer_pot", false) else min(count, me.get("tiles", []).size())
 	return count
 
 static func develop_options(me: Dictionary, game: Dictionary, use_festival: bool = false) -> Array:
@@ -31,7 +31,7 @@ static func develop_options(me: Dictionary, game: Dictionary, use_festival: bool
 	var available = [
 		can_pay_gold(me, max(0, 20 - n * 5)),
 		int(me.get("strength", 0)) + n >= 3,
-		int(me.get("pot", 0)) + n + (me.get("tiles", []).size() if me.get("hero") == "horn_black" else 0) >= 2,
+		int(me.get("pot", 0)) + n + (me.get("tiles", []).size() if me.get("tile_potion_payment", false) else 0) >= 2,
 		controlled >= 3,
 		me.get("played", []).size() >= 8,
 	]
@@ -131,7 +131,7 @@ static func potion_state(me: Dictionary, game: Dictionary, catalog: Dictionary, 
 		return str(server_states[key])
 	if key == "build" and not game.get("board", []).any( func(cell): return cell.get("owner") != null and int(cell.owner) == int(me.get("id", -1)) and not cell.get("base", false)): return "无可据点化营地"
 	if key == "free_card" and me.get("hand", []).is_empty(): return "手牌为空"
-	if int(me.get("pot", 0)) + (me.get("tiles", []).size() if me.get("hero") == "horn_black" else 0) < int(potion.get("cost", 0)): return "数量不足"
+	if int(me.get("pot", 0)) + (me.get("tiles", []).size() if me.get("tile_potion_payment", false) else 0) < int(potion.get("cost", 0)): return "数量不足"
 	if me.get("passed", false): return "本季闭店"
 	if not can_act: return "等待行动"
 	return "可用"

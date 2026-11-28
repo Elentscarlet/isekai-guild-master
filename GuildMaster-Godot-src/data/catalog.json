@@ -1144,10 +1144,10 @@
       "source": "pack/1_17",
       "new_art": true,
       "printed_text": "",
-      "ui_summary": "规则说明：费用15金币；力量+5、药水+1、声望-1；获得标记：零件；另支付1块迷宫板块",
       "face_variants": {
         "variable_labyrinth": "pack/9B_9"
-      }
+      },
+      "ui_summary": "规则说明：费用15金币；力量+5、药水+1、声望-1；获得标记：零件；另支付1块迷宫板块"
     },
     "44": {
       "id": 44,
@@ -1485,10 +1485,10 @@
       "source": "pack/8_6",
       "new_art": true,
       "printed_text": "",
-      "ui_summary": "规则说明：费用16金币；+4金币、文明+1、抽牌+2；获得标记：商业、零件；另支付2块迷宫板块；终局每3已打出事件卡获得1声望（最多6分）",
       "face_variants": {
         "solo": "pack/9B_3"
-      }
+      },
+      "ui_summary": "规则说明：费用16金币；金币+4、文明+1、抽牌+2；获得标记：商业、零件；另支付2块迷宫板块；终局每3已打出事件卡获得1声望"
     },
     "72": {
       "id": 72,
@@ -1785,10 +1785,10 @@
       "source": "pack/7_7",
       "new_art": true,
       "printed_text": "",
-      "ui_summary": "规则说明：费用13金币；声望+3；获得标记：零件、人物；每季特别行动：支付1药水，每1零件标记获得1力量（最多5）；另支付5金币产能",
       "face_variants": {
         "solo": "pack/9B_1"
-      }
+      },
+      "ui_summary": "规则说明：费用13金币；声望+3；获得标记：零件、人物；每季特别行动：支付1药水，每1零件标记获得1力量；另支付5金币产能"
     },
     "118": {
       "id": 118,
@@ -2422,8 +2422,7 @@
       "expansion": "city_events",
       "special": false,
       "archived_print": false,
-      "ui_summary": "新版图包不再收录此旧印刷版本。",
-      "new_art": true
+      "ui_summary": "规则说明：费用16金币；文明+1、声望+2、每1控制区域获得1力量；获得标记：商业"
     },
     "210": {
       "id": 210,
@@ -2481,8 +2480,7 @@
       "expansion": "city_events",
       "special": false,
       "archived_print": false,
-      "ui_summary": "费用5金币；若支配区域≥3，从牌库抽取2张事件卡",
-      "new_art": true
+      "ui_summary": "规则说明：费用5金币；控制区域至少3时：抽牌+2"
     },
     "215": {
       "id": 215,
@@ -2766,10 +2764,10 @@
       "source": "images/new_art/847012.webp",
       "new_art": true,
       "printed_text": "",
-      "ui_summary": "规则说明：费用12金币；药水+1、好感度+1",
       "face_variants": {
         "variable_tiles": "pack/9B_14"
-      }
+      },
+      "ui_summary": "规则说明：费用12金币；药水+1、好感度+1"
     },
     "230": {
       "id": 230,
@@ -3402,7 +3400,7 @@
       "image_path": "pack/4_12",
       "gold": 0,
       "strength": 0,
-      "pot": 3,
+      "pot": 2,
       "gold_pro": 0,
       "str_pro": 0,
       "pot_pro": 0,
@@ -3451,7 +3449,7 @@
       "requires_dlc": [],
       "new_art": true,
       "printed_text": "緊急任務\n遊戲結束時，你每打出 1 張有〔戰力支付圖示〕符號（可以用戰力代替金幣支付該卡的打出費用）的事件卡，就獲得 2 點名聲。（包含此卡）\n所有玩家（包含自己）獲得 1 個秘藥〔秘藥圖示〕。",
-      "ui_summary": "卡面原文摘录：緊急任務\n遊戲結束時，你每打出 1 張有〔戰力支付圖示〕符號（可以用戰力代替金幣支付該卡的打出費用）的事件卡，就獲得 2 點名聲。（包含此卡）\n所有玩家（包含自己）獲得 1 個秘藥〔秘藥圖示〕。；规则说明：费用30金币；药水+3；可用力量折抵金币费用；终局每1张带战力支付图标的正面事件卡获得2声望；所有玩家（含自己）：药水+1"
+      "ui_summary": "卡面原文摘录：緊急任務\n遊戲結束時，你每打出 1 張有〔戰力支付圖示〕符號（可以用戰力代替金幣支付該卡的打出費用）的事件卡，就獲得 2 點名聲。（包含此卡）\n所有玩家（包含自己）獲得 1 個秘藥〔秘藥圖示〕。；规则说明：费用30金币；药水+2；可用力量折抵金币费用；终局每1张带战力支付图标的正面事件卡获得2声望；所有玩家（含自己）：药水+1"
     },
     "23": {
       "id": 23,
@@ -4083,10 +4081,10 @@
       "requires_dlc": [],
       "new_art": true,
       "printed_text": "千本鳥居\n你可以選擇 1 個「深淵洞穴」板塊並將其淨化。\n你可以支付 1～3 個迷宮板塊，每支付 1 個板塊就獲得 5 個金幣〔金幣圖示〕。\n從牌庫抽取 1 張事件卡，並將其加入手牌。",
-      "ui_summary": "卡面原文摘录：千本鳥居\n你可以選擇 1 個「深淵洞穴」板塊並將其淨化。\n你可以支付 1～3 個迷宮板塊，每支付 1 個板塊就獲得 5 個金幣〔金幣圖示〕。\n從牌庫抽取 1 張事件卡，並將其加入手牌。；规则说明：费用10金币；药水+1、金币产能+3；可选：净化一块已公开洞穴 → 可选：支付持有的迷宫板块并结算收益 → 抽牌+1",
       "face_variants": {
         "variable_labyrinth": "pack/9B_7"
-      }
+      },
+      "ui_summary": "卡面原文摘录：千本鳥居\n你可以選擇 1 個「深淵洞穴」板塊並將其淨化。\n你可以支付 1～3 個迷宮板塊，每支付 1 個板塊就獲得 5 個金幣〔金幣圖示〕。\n從牌庫抽取 1 張事件卡，並將其加入手牌。；规则说明：费用10金币；药水+1、金币产能+3；可选：净化一块已公开洞穴 → 可选：支付持有的迷宫板块并结算收益 → 抽牌+1"
     },
     "36": {
       "id": 36,
@@ -4165,10 +4163,10 @@
       "strength": 0,
       "pot": 0,
       "gold_pro": 0,
-      "str_pro": 0,
+      "str_pro": 1,
       "pot_pro": 1,
       "civ": 1,
-      "point": -1,
+      "point": -2,
       "draw": 0,
       "affection": 0,
       "tags": [],
@@ -4191,7 +4189,7 @@
       "required_effects": [],
       "price_verified": true,
       "unavailable_reason": "",
-      "source": "pack/1_12",
+      "source": "pack/9B_8",
       "steps": [
         {
           "op": "supply",
@@ -4201,10 +4199,10 @@
       "requires_dlc": [],
       "new_art": true,
       "printed_text": "獲得 1 個「白框深淵洞穴」板塊（從供應區拿取）。\n【文明值 +1】",
-      "ui_summary": "卡面原文摘录：獲得 1 個「白框深淵洞穴」板塊（從供應區拿取）。\n【文明值 +1】；规则说明：费用13金币；药水产能+1、文明+1、声望-1；另支付2金币产能；从供应堆获得板块",
       "face_variants": {
-        "variable_labyrinth": "pack/9B_8"
-      }
+        "variable_labyrinth": "pack/1_12"
+      },
+      "ui_summary": "卡面原文摘录：獲得 1 個「白框深淵洞穴」板塊（從供應區拿取）。\n【文明值 +1】；规则说明：费用13金币；力量产能+1、药水产能+1、文明+1、声望-2；另支付2金币产能；从供应堆获得板块"
     },
     "41": {
       "id": 41,
@@ -4712,11 +4710,11 @@
       ],
       "requires_dlc": [],
       "new_art": true,
-      "printed_text": "你們快去結婚啦\n你每獲得 1 張成就卡，就獲得 3 個金幣〔金幣圖示〕。",
-      "ui_summary": "卡面原文摘录：你們快去結婚啦\n你每獲得 1 張成就卡，就獲得 3 個金幣〔金幣圖示〕。；规则说明：费用8金币；金币产能+2、声望+1；永久效果 · 完成王权时：金币+3 ",
+      "printed_text": "",
       "face_variants": {
         "solo": "pack/9B_2"
-      }
+      },
+      "ui_summary": "规则说明：费用8金币；金币产能+2、声望+1；执行额外行动；永久效果 · 完成王权时：金币+5 "
     },
     "54": {
       "id": 54,
@@ -5777,10 +5775,10 @@
       "requires_dlc": [],
       "new_art": true,
       "printed_text": "",
-      "ui_summary": "规则说明：费用14金币；药水+1、金币产能+3、声望+1；获得标记：人物；每季特别行动：金币+5、每1文明获得1金币，将事件卡翻至背面",
       "face_variants": {
         "solo": "pack/9B_4"
-      }
+      },
+      "ui_summary": "规则说明：费用14金币；药水+1、金币产能+3、声望+1；获得标记：人物；每季特别行动：金币+5、每1文明获得1金币，将此卡交给左手边玩家"
     },
     "79": {
       "id": 79,
@@ -6318,10 +6316,10 @@
       ],
       "new_art": true,
       "printed_text": "",
-      "ui_summary": "规则说明：费用20金币；力量产能+2、声望+3；获得标记：人物；可用力量折抵金币费用；替换地图板块 → 所有玩家（含自己）：力量产能+1 → 可追加支付1药水，按原卡结算",
       "face_variants": {
         "variable_labyrinth": "pack/9B_12"
-      }
+      },
+      "ui_summary": "规则说明：费用20金币；力量产能+2、声望+3；获得标记：人物；可用力量折抵金币费用；替换地图板块 → 所有玩家（含自己）：力量产能+1 → 可追加支付1药水，按原卡结算"
     },
     "89": {
       "id": 89,
@@ -6491,10 +6489,10 @@
       "requires_dlc": [],
       "new_art": true,
       "printed_text": "",
-      "ui_summary": "规则说明：费用19金币；药水+1、力量产能+2、声望+2；获得标记：人物；终局每1深渊洞穴获得1声望",
       "face_variants": {
         "variable_labyrinth": "pack/9B_5"
-      }
+      },
+      "ui_summary": "规则说明：费用19金币；药水+1、力量产能+2、声望+2；获得标记：人物；终局每1深渊洞穴获得1声望"
     },
     "92": {
       "id": 92,
@@ -7203,14 +7201,13 @@
       ],
       "requires_dlc": [],
       "new_art": true,
-      "steps": [],
       "special": true,
       "archived_print": true,
       "printed_text": "你們快去結婚啦\n你每獲得 1 張成就卡，就獲得 3 個金幣〔金幣圖示〕。",
-      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。",
       "face_variants": {
         "solo": "pack/9B_2"
-      }
+      },
+      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。"
     },
     "104": {
       "id": 104,
@@ -7265,10 +7262,10 @@
       "special": true,
       "archived_print": true,
       "printed_text": "",
-      "ui_summary": "规则说明：费用16金币；+4金币、文明+1、抽牌+2；获得标记：商业、零件；另支付2块迷宫板块；终局每3已打出事件卡获得1声望（最多6分）",
       "face_variants": {
         "solo": "pack/9B_3"
-      }
+      },
+      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。"
     },
     "105": {
       "id": 105,
@@ -7333,10 +7330,10 @@
       "special": true,
       "archived_print": true,
       "printed_text": "",
-      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。",
       "face_variants": {
         "solo": "pack/9B_4"
-      }
+      },
+      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。"
     },
     "106": {
       "id": 106,
@@ -7398,10 +7395,10 @@
       "special": true,
       "archived_print": true,
       "printed_text": "",
-      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。",
       "face_variants": {
         "solo": "pack/9B_1"
-      }
+      },
+      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。"
     },
     "107": {
       "id": 107,
@@ -7472,10 +7469,10 @@
       "special": true,
       "archived_print": true,
       "printed_text": "",
-      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。",
       "face_variants": {
         "variable_labyrinth": "pack/9B_6"
-      }
+      },
+      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。"
     },
     "108": {
       "id": 108,
@@ -7541,10 +7538,10 @@
       "special": true,
       "archived_print": true,
       "printed_text": "千本鳥居\n你可以選擇 1 個「深淵洞穴」板塊並將其淨化。\n你可以支付 1～3 個迷宮板塊，每支付 1 個板塊就獲得 5 個金幣〔金幣圖示〕。\n從牌庫抽取 1 張事件卡，並將其加入手牌。",
-      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。",
       "face_variants": {
         "variable_labyrinth": "pack/9B_7"
-      }
+      },
+      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。"
     },
     "109": {
       "id": 109,
@@ -7557,10 +7554,10 @@
       "strength": 0,
       "pot": 0,
       "gold_pro": 0,
-      "str_pro": 0,
+      "str_pro": 1,
       "pot_pro": 1,
       "civ": 1,
-      "point": -1,
+      "point": -2,
       "draw": 0,
       "affection": 0,
       "tags": [],
@@ -7583,7 +7580,7 @@
       "required_effects": [],
       "price_verified": true,
       "unavailable_reason": "效果已合并到新版印刷卡，不重复加入牌库。",
-      "source": "pack/1_12",
+      "source": "pack/9B_8",
       "steps": [
         {
           "op": "replace",
@@ -7602,10 +7599,10 @@
       "special": true,
       "archived_print": true,
       "printed_text": "獲得 1 個「白框深淵洞穴」板塊（從供應區拿取）。\n【文明值 +1】",
-      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。",
       "face_variants": {
-        "variable_labyrinth": "pack/9B_8"
-      }
+        "variable_labyrinth": "pack/1_12"
+      },
+      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。"
     },
     "110": {
       "id": 110,
@@ -7657,10 +7654,10 @@
       "special": true,
       "archived_print": true,
       "printed_text": "",
-      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。",
       "face_variants": {
         "variable_labyrinth": "pack/9B_9"
-      }
+      },
+      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。"
     },
     "111": {
       "id": 111,
@@ -7715,10 +7712,10 @@
       "special": true,
       "archived_print": true,
       "printed_text": "",
-      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。",
       "face_variants": {
         "variable_labyrinth": "pack/9B_10"
-      }
+      },
+      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。"
     },
     "112": {
       "id": 112,
@@ -7780,10 +7777,10 @@
       "special": true,
       "archived_print": true,
       "printed_text": "",
-      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。",
       "face_variants": {
         "variable_labyrinth": "pack/9B_11"
-      }
+      },
+      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。"
     },
     "113": {
       "id": 113,
@@ -7862,10 +7859,10 @@
       "special": true,
       "archived_print": true,
       "printed_text": "",
-      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。",
       "face_variants": {
         "variable_labyrinth": "pack/9B_12"
-      }
+      },
+      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。"
     },
     "114": {
       "id": 114,
@@ -7934,10 +7931,10 @@
       "special": true,
       "archived_print": true,
       "printed_text": "",
-      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。",
       "face_variants": {
         "variable_labyrinth": "pack/9B_5"
-      }
+      },
+      "ui_summary": "效果已合并到新版印刷卡，不重复加入牌库。"
     },
     "115": {
       "id": 115,
@@ -9691,10 +9688,10 @@
       "requires_dlc": [],
       "new_art": true,
       "printed_text": "",
-      "ui_summary": "规则说明：费用0金币；声望+5；从供应堆获得板块 → 可追加支付40金币，按原卡结算",
       "face_variants": {
         "variable_labyrinth": "pack/9B_6"
-      }
+      },
+      "ui_summary": "规则说明：费用0金币；声望+5；从供应堆获得板块 → 可追加支付40金币，按原卡结算"
     },
     "172": {
       "id": 172,
@@ -9791,10 +9788,10 @@
       "requires_dlc": [],
       "new_art": true,
       "printed_text": "",
-      "ui_summary": "规则说明：费用11金币；金币产能+4、力量产能+1、文明+1、抽牌+1；净化一块已公开洞穴",
       "face_variants": {
         "variable_labyrinth": "pack/9B_10"
-      }
+      },
+      "ui_summary": "规则说明：费用11金币；金币产能+4、力量产能+1、文明+1、抽牌+1；净化一块已公开洞穴"
     },
     "175": {
       "id": 175,
@@ -9956,10 +9953,10 @@
       "requires_dlc": [],
       "new_art": true,
       "printed_text": "",
-      "ui_summary": "规则说明：费用10金币；声望+1、抽牌+2；可用力量折抵金币费用；公开迷宫板块 ×3 → 所有玩家（含自己）：力量+1",
       "face_variants": {
         "variable_labyrinth": "pack/9B_11"
-      }
+      },
+      "ui_summary": "规则说明：费用10金币；声望+1、抽牌+2；可用力量折抵金币费用；公开迷宫板块 ×3 → 所有玩家（含自己）：力量+1"
     },
     "179": {
       "id": 179,
@@ -11373,7 +11370,7 @@
       "strength": 0,
       "pot": 0,
       "gold_pro": 0,
-      "str_pro": 0,
+      "str_pro": 1,
       "pot_pro": 0,
       "civ": 0,
       "point": 0,
@@ -11414,8 +11411,7 @@
       "expansion": "city_events",
       "special": false,
       "archived_print": false,
-      "ui_summary": "费用9金币、前置废品2；获得等同你战力产量一半的战力（向下取整，最多5）",
-      "new_art": true
+      "ui_summary": "规则说明：费用9金币；力量产能+1、每2力量产能获得1力量（最多5）；获得标记：零件"
     },
     "208": {
       "id": 208,
@@ -11424,11 +11420,11 @@
       "kind": "event",
       "image": 208,
       "image_path": "pack/12_4",
-      "gold": 2,
-      "strength": 1,
+      "gold": 0,
+      "strength": 0,
       "pot": 0,
-      "gold_pro": 0,
-      "str_pro": 0,
+      "gold_pro": 2,
+      "str_pro": 1,
       "pot_pro": 0,
       "civ": 0,
       "point": 1,
@@ -11474,8 +11470,7 @@
       "expansion": "city_events",
       "special": false,
       "archived_print": false,
-      "ui_summary": "费用20金币（可用战力支付）；+2金币+1战力；可选择净化1块深渊洞穴；所有玩家（含自己）+1战力；1名声",
-      "new_art": true
+      "ui_summary": "规则说明：费用20金币；金币产能+2、力量产能+1、声望+1；可用力量折抵金币费用；可选：净化一块已公开洞穴 → 所有玩家（含自己）：力量+1"
     },
     "209": {
       "id": 209,
@@ -11528,8 +11523,7 @@
       "expansion": "city_events",
       "special": false,
       "archived_print": false,
-      "ui_summary": "费用22金币、前置生活2；+3金币+1秘药；每持有1个生活标记（含此卡）额外+3金币；文明+1；1名声",
-      "new_art": true
+      "ui_summary": "规则说明：费用22金币；金币+3、药水+1、文明+1、声望+1、每1生活标记获得3金币；获得标记：生活、商业"
     },
     "211": {
       "id": 211,
@@ -11590,8 +11584,7 @@
       "expansion": "city_events",
       "special": false,
       "archived_print": false,
-      "ui_summary": "费用10金币；+2金币；若可派遣冒险者框无标记，再+10金币；1名声",
-      "new_art": true
+      "ui_summary": "规则说明：费用10金币；金币+2、声望+1；获得标记：生活；满足原卡条件时：金币+10 "
     },
     "212": {
       "id": 212,
@@ -11644,8 +11637,7 @@
       "expansion": "city_events",
       "special": false,
       "archived_print": false,
-      "ui_summary": "费用16金币、前置商业3；+5金币+1秘药；文明+1；执行1次据点化；获得1个空白迷宫板块（供应区）；1名声",
-      "new_art": true
+      "ui_summary": "规则说明：费用16金币；金币+5、药水+1、文明+1、声望+1；执行据点化（免基础金币费用） → 从供应堆获得板块"
     },
     "213": {
       "id": 213,
@@ -11704,8 +11696,7 @@
       "expansion": "city_events",
       "special": false,
       "archived_print": false,
-      "ui_summary": "费用8金币、前置商业4或板块5；+3战力；可选择翻1面朝上已打出事件卡；3名声",
-      "new_art": true
+      "ui_summary": "规则说明：费用8金币；力量+3、声望+3；可选：将事件卡翻至背面"
     },
     "214": {
       "id": 214,
@@ -11765,8 +11756,7 @@
       "expansion": "city_events",
       "special": false,
       "archived_print": false,
-      "ui_summary": "费用20金币（可用战力支付）；战力产量+1、+1战力、文明+1；获得1个空白迷宫板块（供应区）；所有玩家（含自己）+1战力；2名声；获得零件标记",
-      "new_art": true
+      "ui_summary": "规则说明：费用20金币；力量+1、力量产能+1、文明+1、声望+2；获得标记：零件；可用力量折抵金币费用；从供应堆获得板块 → 所有玩家（含自己）：力量+1"
     },
     "217": {
       "id": 217,
@@ -12905,8 +12895,7 @@
         }
       ],
       "printed_text": "",
-      "ui_summary": "规则说明：费用1金币；药水+1、声望-3；从供应堆获得板块",
-      "new_art": true
+      "ui_summary": "规则说明：费用1金币；药水+1、声望-3；从供应堆获得板块"
     },
     "325": {
       "id": 325,
@@ -12955,8 +12944,7 @@
       "source": "tts_128_5",
       "expansion": "festival_events",
       "printed_text": "",
-      "ui_summary": "規則說明：費用12金幣；條件：持有4個迷宮板塊；打出時：金幣生產+4、文明值+1、獲得等同持有零件標籤數×3的金幣；獲得標記：生活、零件",
-      "steps": []
+      "ui_summary": "规则说明：费用12金币；金币产能+4、文明+1、声望+2、每1零件标记获得3金币；获得标记：生活、零件"
     },
     "326": {
       "id": 326,
@@ -13070,8 +13058,7 @@
         }
       ],
       "printed_text": "",
-      "ui_summary": "规则说明：费用20金币；力量产能+1、声望+2；可用力量折抵金币费用；公开迷宫板块 ×2 → 所有玩家（含自己）：力量+1、抽牌+1",
-      "new_art": true
+      "ui_summary": "规则说明：费用20金币；力量产能+1、声望+2；可用力量折抵金币费用；公开迷宫板块 ×2 → 所有玩家（含自己）：力量+1、抽牌+1"
     },
     "328": {
       "id": 328,
@@ -13119,8 +13106,7 @@
       "source": "tts_128_8",
       "expansion": "festival_events",
       "printed_text": "",
-      "ui_summary": "规则说明：费用4金币；金币产能+3、文明+1；获得标记：生活、零件；另支付1块迷宫板块",
-      "steps": []
+      "ui_summary": "规则说明：费用4金币；金币产能+3、文明+1；获得标记：生活、零件；另支付1块迷宫板块"
     },
     "331": {
       "id": 331,
@@ -13163,8 +13149,7 @@
       "expansion": "festival_events",
       "build_surcharge_discount": 5,
       "printed_text": "執行「據點化」時，因相鄰據點產生的追加費用-5。",
-      "ui_summary": "規則說明：費用16金幣；條件：生活標籤×2；常時：執行「據點化」時，因相鄰據點產生的追加費用-5；打出時：金幣生產+4、力量+1、抽1張事件卡",
-      "steps": []
+      "ui_summary": "卡面原文摘录：執行「據點化」時，因相鄰據點產生的追加費用-5。；规则说明：费用16金币；力量+1、金币产能+4、声望+1、抽牌+1"
     },
     "333": {
       "id": 333,
@@ -13210,10 +13195,15 @@
       "unavailable_reason": "",
       "source": "tts_128_13",
       "expansion": "festival_events",
-      "zero_five_gold": true,
       "printed_text": "每次你打出成本個位數為「0」或「5」的事件卡，獲得2枚金幣。",
-      "ui_summary": "規則說明：費用7金幣；打出時：金幣生產+2；常時：每次你打出成本個位數為「0」或「5」的事件卡，獲得2枚金幣；獲得標記：金",
-      "steps": []
+      "price_play_bonus": {
+        "modulo": 5,
+        "remainders": [
+          0
+        ],
+        "gold": 2
+      },
+      "ui_summary": "卡面原文摘录：每次你打出成本個位數為「0」或「5」的事件卡，獲得2枚金幣。；规则说明：费用7金币；金币产能+2；获得标记：商业；永久效果 · 打出费用除以5余0的事件卡时，获得2金币"
     },
     "335": {
       "id": 335,
@@ -13272,8 +13262,7 @@
       "source": "tts_128_15",
       "expansion": "festival_events",
       "printed_text": "",
-      "ui_summary": "规则说明：费用5金币；力量+2、金币产能+3、力量产能+1、声望+3；获得标记：生活；另支付2药水；终局每1深渊洞穴获得1声望",
-      "steps": []
+      "ui_summary": "规则说明：费用5金币；力量+2、金币产能+3、力量产能+1、声望+3；获得标记：生活；另支付2药水；终局每1深渊洞穴获得1声望"
     },
     "336": {
       "id": 336,
@@ -13338,7 +13327,7 @@
         }
       ],
       "printed_text": "遊戲結束時，如果你的金幣產量達到「30」以上，獲得2點名聲。持有6個以上的迷宮板塊，再獲得2點名聲。選擇一個「深淵洞穴」板塊淨化。",
-      "ui_summary": "規則說明：費用14金幣＋支付1迷宮板塊；條件：金幣生產≥35 或 持有2個迷宮板塊；打出時：金幣生產+5、秘藥+1、文明值+1、選擇一個「深淵洞穴」板塊淨化；終局：金幣生產≥30獲得名聲2；持有迷宮板塊≥6再獲得名聲2；獲得標記：零件"
+      "ui_summary": "卡面原文摘录：遊戲結束時，如果你的金幣產量達到「30」以上，獲得2點名聲。持有6個以上的迷宮板塊，再獲得2點名聲。選擇一個「深淵洞穴」板塊淨化。；规则说明：费用14金币；药水+1、金币产能+5、文明+1、声望+1；获得标记：零件；另支付1块迷宫板块；终局金币产能至少30时获得2声望；终局持有迷宫板块至少6时获得2声望；净化一块已公开洞穴"
     },
     "337": {
       "id": 337,
@@ -13387,9 +13376,8 @@
       "source": "pack/11_1",
       "expansion": "festival_events",
       "printed_text": "",
-      "ui_summary": "规则说明：费用16金币；条件：已打出4张以上事件卡；打出时：金币+4、抽3张事件卡；获得标记：商业、人物；终局每持有2张有常时效果的事件卡获得1点名声（1+声望）",
       "new_art": true,
-      "steps": []
+      "ui_summary": "规则说明：费用16金币；金币+4、声望+1、抽牌+3；获得标记：商业、人物；终局每2有永久效果的事件获得1声望"
     },
     "329": {
       "id": 329,
@@ -13444,11 +13432,12 @@
       "expansion": "festival_events",
       "steps": [
         {
-          "op": "pen_reveal_use"
+          "op": "draw_use_effect",
+          "count": 2
         }
       ],
       "printed_text": "從牌庫頂翻開2張卡片，選擇其中1張，並使用所選卡「打出時效果」當作是此卡打出時效果。之後，將翻開的卡片丟入棄牌堆。",
-      "ui_summary": "規則說明：費用9金幣；條件：金標籤×3 或 商業×3（二擇一）；打出時：從牌庫頂翻開2張卡片，選擇其中1張，並使用所選卡「打出時效果」當作是此卡打出時效果；之後，將翻開的卡片丟入棄牌堆；獲得標記：生活、金"
+      "ui_summary": "卡面原文摘录：從牌庫頂翻開2張卡片，選擇其中1張，並使用所選卡「打出時效果」當作是此卡打出時效果。之後，將翻開的卡片丟入棄牌堆。；规则说明：费用9金币；获得标记：生活、商业；按原卡执行后续选择 ×2"
     },
     "330": {
       "id": 330,
@@ -13519,7 +13508,7 @@
         }
       ],
       "printed_text": "執行一個額外行動。此時，若選擇「探索」，所需的必要成本-10。此時，若選擇「Pass」，則獲得10金幣，將看板娘翻面，本季無法再行動。",
-      "ui_summary": "規則說明：費用2金幣＋支付1迷宮板塊；條件：持有4個迷宮板塊；打出時：金幣生產+3、文明值+1、選擇其一：①再執行一次行動（此時若選擇「探索」，必要成本-10）／②Pass：獲得10金幣並休店，本季無法再行動；獲得標記：零件"
+      "ui_summary": "卡面原文摘录：執行一個額外行動。此時，若選擇「探索」，所需的必要成本-10。此時，若選擇「Pass」，則獲得10金幣，將看板娘翻面，本季無法再行動。；规则说明：费用2金币；金币产能+3、文明+1、声望+2；获得标记：零件；另支付1块迷宫板块；选择其一：再执行一次行动（选择探索时必要成本-10） / Pass：获得10金币，本季无法再行动"
     },
     "332": {
       "id": 332,
@@ -13567,13 +13556,13 @@
       "unavailable_reason": "",
       "source": "tts_128_12",
       "expansion": "festival_events",
-      "steps": [],
-      "printed_text": "遊戲「結束階段」結束時，獲得10枚金幣，並再執行一次「主要行動」。",
-      "ui_summary": "规则说明：费用9金币＋支付1秘药；打出时：战力产能+1、力量+1；获得标记：生活；常时：游戏结束阶段结束时，获得10金币并再执行一次主要行动",
       "final_bonus": {
         "gold": 10,
         "action": 1
-      }
+      },
+      "steps": [],
+      "printed_text": "遊戲「結束階段」結束時，獲得10枚金幣，並再執行一次「主要行動」。",
+      "ui_summary": "卡面原文摘录：遊戲「結束階段」結束時，獲得10枚金幣，並再執行一次「主要行動」。；规则说明：费用9金币；力量+1、力量产能+1；获得标记：生活；另支付1药水"
     },
     "334": {
       "id": 334,
@@ -13624,9 +13613,8 @@
       "unavailable_reason": "",
       "source": "tts_128_14",
       "expansion": "festival_events",
-      "steps": [],
       "printed_text": "遊戲結束時，指定一張已經打出的事件卡，獲得與該卡「名聲」相同數量的「名聲」（包含因「獲得名聲」或「失去名聲」效果而變動的數值）。",
-      "ui_summary": "规则说明：费用25金币＋支付1个迷宫板块；条件：商业2、生活2、零件2标记；打出时：金币产能+7、战力产能+1、抽1张事件卡、文明+1；获得标记：商业；终局指定一张已打出的正面事件，获得与该卡当前名声相同的名声；0+名声"
+      "ui_summary": "卡面原文摘录：遊戲結束時，指定一張已經打出的事件卡，獲得與該卡「名聲」相同數量的「名聲」（包含因「獲得名聲」或「失去名聲」效果而變動的數值）。；规则说明：费用25金币；金币产能+7、力量产能+1、文明+1、抽牌+1；获得标记：商业；另支付1块迷宫板块；终局指定一张已打出的正面事件，获得与该卡当前名声相同的名声"
     },
     "338": {
       "id": 338,
@@ -13676,7 +13664,7 @@
         }
       ],
       "printed_text": "執行一次「探索」，此時，在計算成本時，目標板塊視為普通迷宮板塊。(BOSS除外，此效果可探索「深淵洞穴」)",
-      "ui_summary": "规则说明：费用11金币＋支付3金币产能；条件：持有2个迷宫板块；打出时：战力产能+2、执行探索（可探索深渊洞穴，按普通迷宫板块计算成本；BOSS除外）；获得标记：人物"
+      "ui_summary": "卡面原文摘录：執行一次「探索」，此時，在計算成本時，目標板塊視為普通迷宮板塊。(BOSS除外，此效果可探索「深淵洞穴」)；规则说明：费用11金币；力量产能+2、声望+2；获得标记：人物；另支付3金币产能；执行探索（可探索深渊洞穴，按普通迷宫板块计算成本；BOSS除外）"
     },
     "303": {
       "id": 303,
@@ -13709,7 +13697,9 @@
       "action": {
         "steps": [
           {
-            "op": "screenshot_lazy_develop"
+            "op": "develop_with_civ_cost",
+            "cost": 5,
+            "civ": 1
           }
         ]
       },
@@ -13726,7 +13716,8 @@
       "unavailable_reason": "",
       "source": "supplied/lazy_life.webp",
       "special": true,
-      "description": "特别行动：支付5＋当前文明值的金币，解锁一个尚未解锁的发展格，把对应冒险者放在本卡上；然后文明增加1。"
+      "description": "特别行动：支付5＋当前文明值的金币，解锁一个尚未解锁的发展格，把对应冒险者放在本卡上；然后文明增加1。",
+      "ui_summary": "规则说明：费用7金币；金币产能+2、文明+1；每季特别行动：按原卡执行后续选择"
     }
   },
   "heroes": {
@@ -15027,7 +15018,9 @@
       "ability": {
         "steps": [
           {
-            "op": "siren_discount"
+            "op": "discount_by_production",
+            "max": 5,
+            "discount_per": 2
           }
         ]
       },
@@ -15041,7 +15034,8 @@
       "upgrade3": {
         "steps": [
           {
-            "op": "refresh_actions"
+            "op": "refresh_actions",
+            "max": 2
           }
         ]
       },
@@ -15086,7 +15080,12 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "played_multiple": {
+          "per": 4,
+          "pot": 1
+        }
+      },
       "upgrade2": {
         "gold_pro": 3,
         "strength": 1,
@@ -15098,7 +15097,8 @@
       "upgrade3": {
         "steps": [
           {
-            "op": "melissa_reveal_play"
+            "op": "draw_play_free",
+            "count": 2
           }
         ]
       },
@@ -15137,7 +15137,8 @@
       "ability": {
         "steps": [
           {
-            "op": "ruby_explore"
+            "op": "explore_discount",
+            "retreat_discount": 10
           }
         ]
       },
@@ -15197,7 +15198,13 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "extra_income": {
+          "season": 0,
+          "round": 2,
+          "gold_cost": 20
+        }
+      },
       "upgrade2": {
         "str_pro": 1
       },
@@ -15238,7 +15245,14 @@
         "civ"
       ],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "double_play": {
+          "excluded_tags": [
+            "character"
+          ],
+          "min_point": 0
+        }
+      },
       "upgrade2": {
         "gold_pro": 3,
         "draw": 1
@@ -15281,7 +15295,13 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "production_bonus": {
+          "resource": "gold_pro",
+          "gold_per": 1,
+          "on_play": true
+        }
+      },
       "upgrade2": {
         "gold_pro": 3
       },
@@ -15389,7 +15409,10 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "private_draw_tag": "gold",
+        "private_draw_per_tag": 1
+      },
       "upgrade2": {
         "gold_pro": 3,
         "tags": [
@@ -15442,7 +15465,9 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "hole_reveal_gold": 3
+      },
       "upgrade2": {
         "gold_pro": 3,
         "tags": [
@@ -15498,7 +15523,9 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "requirements_gold": 2
+      },
       "upgrade2": {
         "gold_pro": 3
       },
@@ -15545,7 +15572,9 @@
       "ability": {
         "steps": [
           {
-            "op": "draw_to_three"
+            "op": "draw_to_three",
+            "hand_size": 3,
+            "gold_per": 2
           }
         ]
       },
@@ -15595,7 +15624,17 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "price_bonus": {
+          "modulo": 10,
+          "remainders": [
+            0,
+            5
+          ],
+          "gold": 2,
+          "private_draw": 1
+        }
+      },
       "upgrade2": {
         "gold_pro": 3,
         "steps": [
@@ -15650,7 +15689,9 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "gold_per_tag": 1
+      },
       "upgrade2": {
         "gold_pro": 3,
         "draw": 1
@@ -15658,7 +15699,8 @@
       "upgrade3": {
         "steps": [
           {
-            "op": "all_tags_gold"
+            "op": "all_tags_gold",
+            "gold_per": 1
           }
         ]
       },
@@ -15696,7 +15738,9 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "explore_min_level": 3
+      },
       "upgrade2": {
         "tags": [
           "civ"
@@ -15754,7 +15798,10 @@
       "ability": {
         "steps": [
           {
-            "op": "vee_build"
+            "op": "build_tag_discount",
+            "tag": "scrap",
+            "discount_per": 3,
+            "max_discount": 15
           }
         ]
       },
@@ -15809,7 +15856,17 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "controlled_milestones": {
+          "counts": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "pot": 1
+        }
+      },
       "upgrade2": {
         "str_pro": 1,
         "steps": [
@@ -15863,7 +15920,9 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "swap_before_explore": true
+      },
       "upgrade2": {
         "str_pro": 1,
         "steps": [
@@ -15917,7 +15976,11 @@
       "ability": {
         "steps": [
           {
-            "op": "hero_sacrifice_play"
+            "op": "sacrifice_tile_play",
+            "costs": {
+              "strength": 1
+            },
+            "price_max": 14
           }
         ]
       },
@@ -15972,7 +16035,13 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "miasma_bonus": {
+          "max_per_action": 3,
+          "gold": 2,
+          "gold_pro": 1
+        }
+      },
       "upgrade2": {
         "str_pro": 1,
         "steps": [
@@ -16042,7 +16111,8 @@
       "ability": {
         "steps": [
           {
-            "op": "hero_tile_discount_play"
+            "op": "play_discount_by_tiles",
+            "discount_per": 3
           }
         ]
       },
@@ -16114,7 +16184,12 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "production_bonus": {
+          "resource": "str_pro",
+          "gold_per": 3
+        }
+      },
       "upgrade2": {
         "str_pro": 2,
         "gold_pro": -4
@@ -16166,7 +16241,9 @@
       "ability": {
         "steps": [
           {
-            "op": "hero_attach_tile"
+            "op": "attach_tile_to_hero",
+            "gold": 8,
+            "strength_if_point": 1
           }
         ]
       },
@@ -16227,7 +16304,9 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "tile_potion_payment": true
+      },
       "upgrade2": {
         "str_pro": 1,
         "pot": 1,
@@ -16278,7 +16357,17 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "printed_tags_bonus": {
+          "tags": [
+            [],
+            [
+              "character"
+            ]
+          ],
+          "gold": 3
+        }
+      },
       "upgrade2": {
         "str_pro": 1
       },
@@ -16324,7 +16413,14 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "printed_tags_bonus": {
+          "tags": [
+            []
+          ],
+          "gold": 3
+        }
+      },
       "upgrade2": {
         "steps": [
           {
@@ -16341,7 +16437,10 @@
       "upgrade3": {
         "steps": [
           {
-            "op": "screenshot_sif_income"
+            "op": "gain_by_untagged",
+            "per_untagged": 3,
+            "gold_per": 2,
+            "tag": "character"
           }
         ]
       },
@@ -16370,10 +16469,10 @@
         81143
       ],
       "gold": 35,
-      "strength": 0,
+      "strength": 1,
       "pot": 0,
       "gold_pro": 19,
-      "str_pro": 0,
+      "str_pro": 1,
       "pot_pro": 0,
       "draw": 0,
       "draw_achievement": 0,
@@ -16389,8 +16488,10 @@
             }
           },
           {
-            "op": "screenshot_recall",
-            "optional": true
+            "op": "recall_tile",
+            "optional": true,
+            "replacement": "tile21",
+            "back_star": 1
           }
         ]
       },
@@ -16398,8 +16499,9 @@
       "upgrade2": {
         "steps": [
           {
-            "op": "screenshot_sif_blank",
-            "optional": true
+            "op": "claim_blank_tile",
+            "optional": true,
+            "tile": "tile21"
           }
         ]
       },
@@ -16447,7 +16549,17 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "price_bonus": {
+          "modulo": 10,
+          "remainders": [
+            3,
+            6,
+            9
+          ],
+          "gold": 3
+        }
+      },
       "upgrade2": {
         "gold_pro": 3,
         "tags": [
@@ -16497,7 +16609,12 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "production_bonus": {
+          "resource": "str_pro",
+          "gold_per": 3
+        }
+      },
       "upgrade2": {
         "gold_pro": -3,
         "str_pro": 2
@@ -16505,7 +16622,10 @@
       "upgrade3": {
         "steps": [
           {
-            "op": "screenshot_frida_strength"
+            "op": "gain_strength_by_region",
+            "min_region": 3,
+            "strength": 1,
+            "region_strength": 3
           }
         ]
       },
@@ -16569,7 +16689,22 @@
       "upgrade3": {
         "steps": [
           {
-            "op": "screenshot_bell_extra"
+            "op": "refresh_ability_then",
+            "steps": [
+              {
+                "op": "pay_resource",
+                "resource": "strength",
+                "min": 1,
+                "max": 2,
+                "per": {
+                  "gold": 8
+                },
+                "optional": true
+              },
+              {
+                "op": "extra_action"
+              }
+            ]
           }
         ]
       },
@@ -16609,7 +16744,9 @@
       "ability": {
         "steps": [
           {
-            "op": "screenshot_attach"
+            "op": "attach_tile_bonus",
+            "gold": 8,
+            "pot_per_point": 1
           }
         ]
       },
@@ -16628,7 +16765,7 @@
       "upgrade3": {
         "steps": [
           {
-            "op": "screenshot_explore",
+            "op": "explore_printed",
             "no_star": true,
             "hole_retry": true,
             "optional": true
@@ -16689,7 +16826,15 @@
         "pot": 1,
         "steps": [
           {
-            "op": "screenshot_lazy_finish"
+            "op": "finish_attached",
+            "card_code": "Z-003",
+            "per_adventurer": {
+              "gold": 15,
+              "draw": 1
+            },
+            "effect": {
+              "civ": -3
+            }
           }
         ]
       },
@@ -16730,7 +16875,7 @@
       "strength": 2,
       "pot": 0,
       "gold_pro": 16,
-      "str_pro": 0,
+      "str_pro": 1,
       "pot_pro": 0,
       "draw": 0,
       "draw_achievement": 0,
@@ -16738,9 +16883,10 @@
       "ability": {
         "steps": [
           {
-            "op": "screenshot_explore",
+            "op": "explore_printed",
             "point_discount": 10,
-            "hole_retry": true
+            "hole_retry": true,
+            "discount_max_region": 2
           }
         ]
       },
@@ -16754,9 +16900,10 @@
       "upgrade3": {
         "steps": [
           {
-            "op": "screenshot_build",
+            "op": "build_region",
             "max": 2,
-            "optional": true
+            "optional": true,
+            "max_region": 2
           }
         ]
       },
@@ -16794,7 +16941,16 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "tag_set_gold": {
+          "tags": [
+            "civ",
+            "gold",
+            "scrap"
+          ],
+          "gold": 8
+        }
+      },
       "upgrade2": {
         "draw": 4,
         "steps": [
@@ -16809,7 +16965,13 @@
       "upgrade3": {
         "steps": [
           {
-            "op": "screenshot_tag_money"
+            "op": "gain_gold_by_tags",
+            "tags": [
+              "civ",
+              "gold",
+              "scrap"
+            ],
+            "max_gold": 30
           }
         ]
       },
@@ -16822,7 +16984,6 @@
         "supplied/horn_revised_white_2.webp",
         "supplied/horn_revised_white_3.webp"
       ],
-      "screenshot_sets": 8,
       "character": "horn_revised",
       "variant": "white",
       "available": true,
@@ -16848,7 +17009,16 @@
       "draw_achievement": 0,
       "tags": [],
       "ability": {},
-      "passive": {},
+      "passive": {
+        "tag_set_gold": {
+          "tags": [
+            "civ",
+            "gold",
+            "scrap"
+          ],
+          "gold": 5
+        }
+      },
       "upgrade2": {
         "draw": 4,
         "steps": [
@@ -16863,7 +17033,13 @@
       "upgrade3": {
         "steps": [
           {
-            "op": "screenshot_tag_money"
+            "op": "gain_gold_by_tags",
+            "tags": [
+              "civ",
+              "gold",
+              "scrap"
+            ],
+            "max_gold": 30
           }
         ]
       },
@@ -16876,7 +17052,6 @@
         "supplied/horn_five_white_2.webp",
         "supplied/horn_five_white_3.webp"
       ],
-      "screenshot_sets": 5,
       "character": "horn_five",
       "variant": "white",
       "available": true,
@@ -16923,8 +17098,9 @@
       "upgrade3": {
         "steps": [
           {
-            "op": "screenshot_horn_flip",
-            "optional": true
+            "op": "play_facedown_discount",
+            "optional": true,
+            "discount": 10
           }
         ]
       },
@@ -16939,7 +17115,8 @@
       ],
       "initial_steps": [
         {
-          "op": "screenshot_horn_start"
+          "op": "draw_keep",
+          "count": 4
         }
       ],
       "character": "horn_revised",
@@ -18995,7 +19172,9 @@
         "gold": 8,
         "steps": [
           {
-            "op": "story_library"
+            "op": "story_library",
+            "count": 2,
+            "gold_pro_per": 1
           }
         ]
       },
@@ -19263,152 +19442,314 @@
     "0": {
       "id": 0,
       "name": "商业2＋生活2",
-      "source": "tts_5_0"
+      "source": "tts_5_0",
+      "requirements": {
+        "tags": {
+          "gold": 2,
+          "civ": 2
+        }
+      }
     },
     "1": {
       "id": 1,
       "name": "商业2＋零件2",
-      "source": "tts_5_1"
+      "source": "tts_5_1",
+      "requirements": {
+        "tags": {
+          "gold": 2,
+          "scrap": 2
+        }
+      }
     },
     "2": {
       "id": 2,
       "name": "生活2＋零件2",
-      "source": "tts_5_2"
+      "source": "tts_5_2",
+      "requirements": {
+        "tags": {
+          "civ": 2,
+          "scrap": 2
+        }
+      }
     },
     "3": {
       "id": 3,
       "name": "商业3",
-      "source": "tts_5_3"
+      "source": "tts_5_3",
+      "requirements": {
+        "tags": {
+          "gold": 3
+        }
+      }
     },
     "4": {
       "id": 4,
       "name": "生活3",
-      "source": "tts_5_4"
+      "source": "tts_5_4",
+      "requirements": {
+        "tags": {
+          "civ": 3
+        }
+      }
     },
     "5": {
       "id": 5,
       "name": "零件3",
-      "source": "tts_5_5"
+      "source": "tts_5_5",
+      "requirements": {
+        "tags": {
+          "scrap": 3
+        }
+      }
     },
     "6": {
       "id": 6,
       "name": "人物1",
-      "source": "tts_5_6"
+      "source": "tts_5_6",
+      "requirements": {
+        "tags": {
+          "character": 1
+        }
+      }
     },
     "7": {
       "id": 7,
       "name": "三种标记各1",
-      "source": "tts_5_7"
+      "source": "tts_5_7",
+      "requirements": {
+        "tags": {
+          "gold": 1,
+          "civ": 1,
+          "scrap": 1
+        }
+      }
     },
     "8": {
       "id": 8,
       "name": "好感度5",
-      "source": "tts_5_8"
+      "source": "tts_5_8",
+      "requirements": {
+        "affection": 5
+      }
     },
     "9": {
       "id": 9,
       "name": "在1分区域建设据点",
-      "source": "tts_5_9"
+      "source": "tts_5_9",
+      "requirements": {
+        "board": {
+          "base": true,
+          "region": 1
+        }
+      }
     },
     "10": {
       "id": 10,
       "name": "据点1＋持有板块2",
-      "source": "tts_5_10"
+      "source": "tts_5_10",
+      "requirements": {
+        "bases": 1,
+        "held_tiles": {
+          "min": 2
+        }
+      }
     },
     "11": {
       "id": 11,
       "name": "力量4",
-      "source": "tts_5_11"
+      "source": "tts_5_11",
+      "requirements": {
+        "strength": 4
+      }
     },
     "12": {
       "id": 12,
       "name": "秘药2",
-      "source": "tts_5_12"
+      "source": "tts_5_12",
+      "requirements": {
+        "pot": 2
+      }
     },
     "13": {
       "id": 13,
       "name": "控制区域5",
-      "source": "tts_5_13"
+      "source": "tts_5_13",
+      "requirements": {
+        "controlled": 5
+      }
     },
     "14": {
       "id": 14,
       "name": "控制区域3",
-      "source": "tts_5_14"
+      "source": "tts_5_14",
+      "requirements": {
+        "controlled": 3
+      }
     },
     "15": {
       "id": 15,
       "name": "控制3分区域1",
-      "source": "tts_5_15"
+      "source": "tts_5_15",
+      "requirements": {
+        "board": {
+          "region": 3
+        }
+      }
     },
     "16": {
       "id": 16,
       "name": "手牌6",
-      "source": "tts_5_16"
+      "source": "tts_5_16",
+      "requirements": {
+        "hand": 6
+      }
     },
     "17": {
       "id": 17,
       "name": "相邻其他公会区域3",
-      "source": "tts_5_17"
+      "source": "tts_5_17",
+      "requirements": {
+        "adjacent_opponents": 3
+      },
+      "allow_solo": false
     },
     "18": {
       "id": 18,
       "name": "永久效果事件3",
-      "source": "tts_5_18"
+      "source": "tts_5_18",
+      "requirements": {
+        "event": {
+          "has_any": [
+            "passive",
+            "triggers",
+            "global_passive"
+          ],
+          "min": 3
+        }
+      }
     },
     "19": {
       "id": 19,
       "name": "所有公会均可达成",
-      "source": "tts_5_19"
+      "source": "tts_5_19",
+      "requirements": {},
+      "allow_solo": false
     },
     "20": {
       "id": 20,
       "name": "文明条件为5的事件1",
-      "source": "tts_5_20"
+      "source": "tts_5_20",
+      "requirements": {
+        "event": {
+          "equals": {
+            "requirements.civ": 5
+          }
+        }
+      }
     },
     "21": {
       "id": 21,
       "name": "消耗金币产能的事件2",
-      "source": "tts_5_21"
+      "source": "tts_5_21",
+      "requirements": {
+        "event": {
+          "at_least": {
+            "costs.gold_pro": 1
+          },
+          "min": 2
+        }
+      }
     },
     "22": {
       "id": 22,
       "name": "可用力量支付的事件1",
-      "source": "tts_5_22"
+      "source": "tts_5_22",
+      "requirements": {
+        "event": {
+          "equals": {
+            "can_trans": true
+          }
+        }
+      }
     },
     "23": {
       "id": 23,
       "name": "完成王权1",
-      "source": "tts_5_23"
+      "source": "tts_5_23",
+      "requirements": {
+        "earned_achievements": 1
+      }
     },
     "24": {
       "id": 24,
       "name": "二星以上板块1",
-      "source": "tts_5_24"
+      "source": "tts_5_24",
+      "requirements": {
+        "held_tiles": {
+          "at_least": {
+            "star": 2
+          }
+        }
+      }
     },
     "25": {
       "id": 25,
       "name": "有声望板块2",
-      "source": "tts_5_25"
+      "source": "tts_5_25",
+      "requirements": {
+        "held_tiles": {
+          "at_least": {
+            "point": 1
+          },
+          "min": 2
+        }
+      }
     },
     "26": {
       "id": 26,
       "name": "没有待命冒险者",
-      "source": "tts_5_26"
+      "source": "tts_5_26",
+      "requirements": {
+        "available": 0
+      }
     },
     "27": {
       "id": 27,
       "name": "???????1",
-      "source": "tts_5_27"
+      "source": "tts_5_27",
+      "requirements": {
+        "event": {
+          "at_least": {
+            "consume_piece": 1
+          }
+        }
+      }
     },
     "28": {
       "id": 28,
       "name": "费用15以上事件3",
-      "source": "tts_5_28"
+      "source": "tts_5_28",
+      "requirements": {
+        "event": {
+          "at_least": {
+            "price": 15
+          },
+          "min": 3
+        }
+      }
     },
     "29": {
       "id": 29,
       "name": "无标记事件2",
-      "source": "tts_5_29"
+      "source": "tts_5_29",
+      "requirements": {
+        "event": {
+          "equals": {
+            "tags": []
+          },
+          "min": 2
+        }
+      }
     }
   },
   "atlas": {
@@ -23432,5 +23773,356 @@
     "scrap": "零件",
     "gold": "商业",
     "character": "人物"
+  },
+  "card_prints": {
+    "solo": {
+      "65": {
+        "id": 65,
+        "name": "老舊的放映機",
+        "price": 16,
+        "kind": "passive",
+        "image": 65,
+        "image_path": "pack/9B_3",
+        "gold": 4,
+        "strength": 0,
+        "pot": 0,
+        "gold_pro": 0,
+        "str_pro": 0,
+        "pot_pro": 0,
+        "civ": 1,
+        "point": 0,
+        "draw": 2,
+        "affection": 0,
+        "tags": [
+          "gold",
+          "scrap"
+        ],
+        "requirements": {
+          "tags": {
+            "gold": 4
+          },
+          "heart": 0,
+          "pieces": 0,
+          "civ": 0,
+          "bases": 0,
+          "cards": 0
+        },
+        "consume_piece": 2,
+        "can_trans": false,
+        "action": {},
+        "costs": {},
+        "conditional": [],
+        "scaled": [],
+        "scoring": [
+          {
+            "stat": "played",
+            "per": 3,
+            "point": 1,
+            "max": 6
+          }
+        ],
+        "available": true,
+        "verified": true,
+        "subtitle": "",
+        "printed_code": "D-002",
+        "required_effects": [
+          "scoring"
+        ],
+        "price_verified": true,
+        "unavailable_reason": "",
+        "source": "pack/9B_3",
+        "new_art": true,
+        "printed_text": "",
+        "ui_summary": "规则说明：费用16金币；金币+4、文明+1、抽牌+2；获得标记：商业、零件；另支付2块迷宫板块；终局每3已打出事件卡获得1声望（最多6分）"
+      },
+      "83": {
+        "id": 83,
+        "name": "大賢者 普雷切爾",
+        "price": 13,
+        "kind": "action",
+        "image": 83,
+        "image_path": "pack/9B_1",
+        "gold": 0,
+        "strength": 0,
+        "pot": 0,
+        "gold_pro": 0,
+        "str_pro": 0,
+        "pot_pro": 0,
+        "civ": 0,
+        "point": 3,
+        "draw": 0,
+        "affection": 0,
+        "tags": [
+          "scrap",
+          "character"
+        ],
+        "requirements": {
+          "tags": {
+            "scrap": 3
+          },
+          "heart": 0,
+          "pieces": 0,
+          "civ": 0,
+          "bases": 0,
+          "cards": 0
+        },
+        "consume_piece": 0,
+        "can_trans": false,
+        "action": {
+          "costs": {
+            "pot": 1
+          },
+          "scaled": [
+            {
+              "resource": "strength",
+              "stat": "tag:scrap",
+              "multiplier": 1,
+              "max": 5
+            }
+          ]
+        },
+        "costs": {
+          "gold_pro": 5
+        },
+        "conditional": [],
+        "scaled": [],
+        "scoring": [],
+        "available": true,
+        "verified": true,
+        "subtitle": "",
+        "printed_code": "E-007",
+        "required_effects": [
+          "action_costs",
+          "scaled"
+        ],
+        "price_verified": true,
+        "unavailable_reason": "",
+        "source": "pack/9B_1",
+        "new_art": true,
+        "printed_text": "",
+        "ui_summary": "规则说明：费用13金币；声望+3；获得标记：零件、人物；每季特别行动：支付1药水，每1零件标记获得1力量（最多5）；另支付5金币产能"
+      },
+      "53": {
+        "id": 53,
+        "name": "完美默契",
+        "price": 8,
+        "kind": "passive",
+        "image": 53,
+        "image_path": "pack/9B_2",
+        "gold": 0,
+        "strength": 0,
+        "pot": 0,
+        "gold_pro": 2,
+        "str_pro": 0,
+        "pot_pro": 0,
+        "civ": 0,
+        "point": 1,
+        "draw": 0,
+        "affection": 0,
+        "tags": [],
+        "requirements": {
+          "heart": 3
+        },
+        "consume_piece": 0,
+        "can_trans": false,
+        "action": {},
+        "costs": {},
+        "conditional": [],
+        "scaled": [],
+        "scoring": [],
+        "available": true,
+        "verified": true,
+        "subtitle": "",
+        "printed_code": "B-017",
+        "required_effects": [],
+        "price_verified": true,
+        "unavailable_reason": "",
+        "source": "pack/9B_2",
+        "triggers": [
+          {
+            "event": "achievement",
+            "effect": {
+              "gold": 3
+            },
+            "condition": {}
+          }
+        ],
+        "steps": [],
+        "requires_dlc": [],
+        "new_art": true,
+        "printed_text": "你們快去結婚啦\n你每獲得 1 張成就卡，就獲得 3 個金幣〔金幣圖示〕。",
+        "ui_summary": "卡面原文摘录：你們快去結婚啦\n你每獲得 1 張成就卡，就獲得 3 個金幣〔金幣圖示〕。；规则说明：费用8金币；金币产能+2、声望+1；永久效果 · 完成王权时：金币+3 "
+      },
+      "77": {
+        "id": 77,
+        "name": "異界穿梭者 庫姬",
+        "price": 14,
+        "kind": "action",
+        "image": 77,
+        "image_path": "pack/9B_4",
+        "gold": 0,
+        "strength": 0,
+        "pot": 1,
+        "gold_pro": 3,
+        "str_pro": 0,
+        "pot_pro": 0,
+        "civ": 0,
+        "point": 1,
+        "draw": 0,
+        "affection": 0,
+        "tags": [
+          "character"
+        ],
+        "requirements": {
+          "tags": {},
+          "heart": 0,
+          "pieces": 0,
+          "civ": 0,
+          "bases": 0,
+          "cards": 0
+        },
+        "consume_piece": 0,
+        "can_trans": false,
+        "action": {
+          "gold": 5,
+          "scaled": [
+            {
+              "resource": "gold",
+              "stat": "civ",
+              "multiplier": 1
+            }
+          ],
+          "steps": [
+            {
+              "op": "flip",
+              "self": true
+            }
+          ]
+        },
+        "costs": {},
+        "conditional": [],
+        "scaled": [],
+        "scoring": [],
+        "available": true,
+        "verified": true,
+        "subtitle": "",
+        "printed_code": "E-001",
+        "required_effects": [],
+        "price_verified": true,
+        "unavailable_reason": "",
+        "source": "pack/9B_4",
+        "requires_dlc": [],
+        "new_art": true,
+        "printed_text": "",
+        "ui_summary": "规则说明：费用14金币；药水+1、金币产能+3、声望+1；获得标记：人物；每季特别行动：金币+5、每1文明获得1金币，将事件卡翻至背面"
+      }
+    },
+    "labyrinth_events": {
+      "38": {
+        "id": 38,
+        "name": "研究人造深淵",
+        "price": 13,
+        "kind": "event",
+        "image": 38,
+        "image_path": "pack/1_12",
+        "gold": 0,
+        "strength": 0,
+        "pot": 0,
+        "gold_pro": 0,
+        "str_pro": 1,
+        "pot_pro": 1,
+        "civ": 1,
+        "point": -2,
+        "draw": 0,
+        "affection": 0,
+        "tags": [],
+        "requirements": {
+          "pieces": 1
+        },
+        "consume_piece": 0,
+        "can_trans": false,
+        "action": {},
+        "costs": {
+          "gold_pro": 2
+        },
+        "conditional": [],
+        "scaled": [],
+        "scoring": [],
+        "available": true,
+        "verified": true,
+        "subtitle": "",
+        "printed_code": "A-083",
+        "required_effects": [],
+        "price_verified": true,
+        "unavailable_reason": "",
+        "source": "pack/1_12",
+        "steps": [
+          {
+            "op": "replace",
+            "concealed": true,
+            "variable": true
+          },
+          {
+            "op": "supply",
+            "tile": "tile14"
+          }
+        ],
+        "requires_dlc": [],
+        "new_art": true,
+        "printed_text": "獲得 1 個「白框深淵洞穴」板塊（從供應區拿取）。\n【文明值 +1】",
+        "ui_summary": "卡面原文摘录：獲得 1 個「白框深淵洞穴」板塊（從供應區拿取）。\n【文明值 +1】；规则说明：费用13金币；力量产能+1、药水产能+1、文明+1、声望-2；另支付2金币产能；替换地图板块 → 从供应堆获得板块"
+      }
+    }
+  },
+  "quest_board": {
+    "completion_contribution": 1,
+    "max_contribution": 9,
+    "slot_rewards": {
+      "6": [
+        {
+          "gold": 3
+        },
+        {},
+        {
+          "strength": 1
+        },
+        {
+          "contribution": 1
+        },
+        {
+          "pot": 1
+        },
+        {
+          "draw": 2
+        }
+      ],
+      "9": [
+        {
+          "gold": 3
+        },
+        {
+          "gold": 3
+        },
+        {},
+        {
+          "strength": 1
+        },
+        {
+          "strength": 1
+        },
+        {
+          "contribution": 1
+        },
+        {
+          "pot": 1
+        },
+        {
+          "pot": 1
+        },
+        {
+          "draw": 2
+        }
+      ]
+    }
   }
 }

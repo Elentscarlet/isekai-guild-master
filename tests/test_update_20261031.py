@@ -61,7 +61,7 @@ class OctoberUpdate(unittest.TestCase):
         e._gain_tags(p,['civ','gold','scrap']);self.assertEqual(p['gold'],before+8)
         e._gain_tags(p,['civ','gold']);self.assertEqual(p['gold'],before+8)
         e._gain_tags(p,['scrap']);self.assertEqual(p['gold'],before+16)
-        self.assertEqual(HEROES['horn_five_white']['screenshot_sets'],5)
+        self.assertEqual(HEROES['horn_five_white']['passive']['tag_set_gold']['gold'],5)
 
     def test_marta_lazy_card_is_private_and_changes_civilization(self):
         e=game('marta_revised_white',solo=True);p=e._player(0)
@@ -70,7 +70,7 @@ class OctoberUpdate(unittest.TestCase):
         p.update(played=[303],card_states=[],available=2)
         e._card_states(p)[0]['adventurers']=2
         previous=p['gold'];civ=e.state['civ']
-        e._enqueue(p,[dict(op='screenshot_lazy_finish')]);e._drain_effects()
+        e._enqueue(p,HEROES[p['hero']]['upgrade3']['steps']);e._drain_effects()
         self.assertEqual(p['gold'],previous+30);self.assertEqual(p['available'],4)
         self.assertTrue(e._card_states(p)[0]['face_down']);self.assertEqual(e.state['civ'],max(1,civ-3))
 
@@ -79,7 +79,12 @@ class OctoberUpdate(unittest.TestCase):
         from guild_content import TILES
         tile=next(k for k,v in TILES.items() if v.get('point',0)>0 and not v.get('boss') and k!='boss')
         p['tiles']=[tile];before=(p['gold'],p['pot'])
-        e._enqueue(p,[dict(op='screenshot_attach')]);e._drain_effects();pick(e,[0]);p=e._player(0)
+        e._enqueue(p,HEROES[p['hero']]['ability']['steps']);e._drain_effects()
+        save = e.export()
+        save.pop('card_step_schema')
+        save['state']['pending']['task']['step'] = {'op': 'attach_tile_bonus'}
+        e = Engine.restore(save)
+        pick(e,[0]);p=e._player(0)
         self.assertEqual(p['gold'],before[0]+8);self.assertEqual(p['pot'],before[1]+TILES[tile]['point'])
         self.assertEqual(p['hero_tiles'],[tile])
 
@@ -109,7 +114,7 @@ class OctoberUpdate(unittest.TestCase):
         e=game('marta_revised_black');p=e._player(0);p['gold']=0
         cells=[c for c in e.state['board'] if not c.get('boss')][:2]
         for c in cells:c.update(owner=0,base=False,region=2)
-        e._enqueue(p,[dict(op='screenshot_build',max=2,optional=True)]);e._drain_effects()
+        e._enqueue(p,HEROES[p['hero']]['upgrade3']['steps']);e._drain_effects()
         pick(e,[c['id'] for c in cells]);p=e._player(0)
         self.assertTrue(all(e._cell(c['id'])['base'] for c in cells));self.assertEqual(p['gold'],0)
 

@@ -59,8 +59,8 @@ func _card_detail(number: int, playable: bool, free: bool):
 	var body = content(frame, Rect2(654, 100, 502, 780))
 	body.add_child(wrapped(data.get("ui_summary", data.get("description", "")), 22))
 	if playable and not me.is_empty() and me.get("hand", []).has(number):
-		if me.get("hero") == "vee_white": body.add_child(ui.button(("● " if card_state.double else "") + "双倍打出 / 薇伊", func(): card_state.double = not card_state.double;card_state.pieces = [];card_state.strength = 0;_card_detail(number, playable, free)))
-		if me.get("hero") == "horn_black": body.add_child(ui.button("● 优先秘药代替板块" if me.get("prefer_pot", false) else "优先使用实际板块", func(): ui.session.action("horn_preference", {"prefer_pot": not me.get("prefer_pot", false)});card_state.pieces = []))
+		if me.get("double_play", false): body.add_child(ui.button(("● " if card_state.double else "") + "双倍打出 / 薇伊", func(): card_state.double = not card_state.double;card_state.pieces = [];card_state.strength = 0;_card_detail(number, playable, free)))
+		if me.get("tile_potion_payment", false): body.add_child(ui.button("● 优先秘药代替板块" if me.get("prefer_pot", false) else "优先使用实际板块", func(): ui.session.action("horn_preference", {"prefer_pot": not me.get("prefer_pot", false)});card_state.pieces = []))
 		body.add_child(ui.box_button("售卖这张事件卡 / +1金币", func(): ui.session.action("sell_event", {"card": number}), ui.session.can_free_action()))
 		body.add_child(wrapped("售卖不消耗回合，闭店后也可以操作。", 19))
 		if data.get("can_trans", false) and not free:
@@ -213,7 +213,7 @@ func expansions():
 	if options.get("guild_board", false): body.add_child(ui.button("公会委托板", quests))
 	if options.get("alchemy", false): body.add_child(ui.button("欧贝拉炼金工房", potions))
 	if int(me.get("gems", 0)) > 0: body.add_child(ui.button("售卖1枚宝石 / +3金币", func(): ui.session.action("sell_gem")))
-	if me.get("hero") == "horn_black": body.add_child(ui.button("● 优先秘药代替板块" if me.get("prefer_pot", false) else "优先实际板块 / 霍伦支付设置", func(): ui.session.action("horn_preference", {"prefer_pot": not me.get("prefer_pot", false)})))
+	if me.get("tile_potion_payment", false): body.add_child(ui.button("● 优先秘药代替板块" if me.get("prefer_pot", false) else "优先实际板块 / 霍伦支付设置", func(): ui.session.action("horn_preference", {"prefer_pot": not me.get("prefer_pot", false)})))
 
 func special_actions(): expansions()
 
@@ -360,6 +360,45 @@ func abilities():
 		body.add_child(wrapped(data.get("ui_summary", data.get("description", "")), 21))
 		body.add_child(ui.button("使用特别行动", func(): ui.session.action("card_action", {"card": number}), ui.session.can_act() and int(state.get("used_round", 0)) != int(ui.session.game.round)))
 
+func sell_potions() -> void:
+	var stock := int(ui.session.me().get("pot", 0))
+	if not ui.session.can_free_action() or stock < 1:
+		return
+	var frame := overlay("售卖药水", Vector2(620, 260), "sell_potions")
+	var body := content(frame, Rect2(30, 91, 560, 148))
+	var amount := integer_row(body, "售卖数量", stock, 1, "pot")
+	amount.name = "PotionSaleAmount"
+	amount.update_on_text_changed = true
+	var gold: Label = ui.label("", 24, ui.GOLD)
+	gold.name = "PotionSaleGold"
+	gold.custom_minimum_size.x = 196.0
+	gold.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	amount.get_parent().add_child(gold)
+	var confirm: Button = ui.button("确认售卖", func():
+		amount.apply()
+		var count := int(amount.value)
+		if ui.session.can_free_action() and count > 0 and count <= int(ui.session.me().get("pot", 0)):
+			submit("exchange", {"amount": count}), true, true)
+	confirm.name = "PotionSaleConfirm"
+	body.add_child(confirm)
+	amount.value_changed.connect(func(_value): _refresh_potion_sale())
+	_refresh_potion_sale()
+
+func _refresh_potion_sale() -> void:
+	var amount := ui.dialog.find_child("PotionSaleAmount", true, false) as SpinBox
+	var gold := ui.dialog.find_child("PotionSaleGold", true, false) as Label
+	var confirm := ui.dialog.find_child("PotionSaleConfirm", true, false) as Button
+	var stock := maxi(0, int(ui.session.me().get("pot", 0)))
+	var enabled: bool = ui.session.can_free_action() and stock > 0
+	amount.set_block_signals(true)
+	amount.min_value = 0 if stock == 0 else 1
+	amount.max_value = stock
+	amount.set_block_signals(false)
+	amount.editable = enabled
+	confirm.disabled = not enabled
+	var rate := int(ui.session.game.get("exchange_rate", 3))
+	gold.text = GuildLang.t("可获得 %s 金币" % (int(amount.value) * rate))
+
 func market():
 	var me = ui.session.me(); var frame = overlay("售卖卡牌 / 自由行动", Vector2(1380, 900), "market")
 	GuildTableWidgets.caption(ui, frame, "金币 %s / 事件手牌 1金 / 私人王权卡 %s金 / 不消耗回合，闭店后仍可售卖" % [int(me.get("gold", 0)), int(ui.session.game.get("rules", {}).get("discard_achievement_gold", 5))], Rect2(32, 94, 1312, 32), 23, ui.GOLD)
@@ -479,14 +518,20 @@ func quests():
 	if not slots is Array: slots = []
 	var frame = overlay("公会委托", Vector2(1360, 1000), "quests")
 	var body = content(frame, Rect2(32, 103, 1296, 850))
-	var rewards = ["金币+3", "无额外奖励", "力量+1", "额外贡献+1", "秘药+1", "抽牌+2"] if slots.size() == 6 else ["金币+3", "金币+3", "无额外奖励", "力量+1", "力量+1", "额外贡献+1", "秘药+1", "秘药+1", "抽牌+2"]
+	var rewards: Array = ui.store.catalog.get("quest_board", {}).get("slot_rewards", {}).get(str(slots.size()), [])
+	var reward_names := {"gold": "金币", "strength": "力量", "pot": "秘药", "draw": "抽牌", "contribution": "额外贡献"}
 	body.add_child(wrapped("3×3 委托板 · 金色外框＝当前公会长已满足条件，本季结算时可完成。", 22, ui.MUTED))
 	var center = CenterContainer.new();body.add_child(center)
 	var grid = GridContainer.new();grid.columns = 3;grid.name = "QuestBoardGrid";grid.add_theme_constant_override("h_separation", 22);grid.add_theme_constant_override("v_separation", 16);center.add_child(grid)
 	var solo = bool(game.get("options", {}).get("solo", false))
 	for index in range(9):
 		var item = slots[index] if index < slots.size() else null
-		var reward = rewards[index] if index < rewards.size() else "—"
+		var reward := "—"
+		if index < rewards.size():
+			var parts := PackedStringArray()
+			for key in rewards[index]:
+				parts.append("%s+%s" % [reward_names.get(key, key), int(rewards[index][key])])
+			reward = "、".join(parts) if not parts.is_empty() else "无额外奖励"
 		if item is Dictionary:
 			var data = ui.store.catalog.quests.get(str(int(item.get("card", 0))), {});var source = data.get("source", "")
 			var done = bool(item.get("done", false));var ready = bool(item.get("ready", false)) and not done
@@ -827,7 +872,11 @@ func player_detail(player: Dictionary):
 	var frame = overlay(player.name + " / 公会总览", Vector2(1310, 990), "player"); var body = content(frame, Rect2(32, 98, 1246, 820))
 	body.add_child(wrapped("当前声望 %s    手牌 %s / 已打出 %s / 撤退 %s" % [int(player.get("score", 0)), int(player.get("hand_count", 0)), player.get("played", []).size(), int(player.get("retreat", 0))], 30))
 	var top = HBoxContainer.new();body.add_child(top); var hero = ui.store.catalog.heroes.get(player.hero, {})
-	top.add_child(ui.card(hero.get("source", [""])[0], Vector2(294, 210), func(): hero_detail(player)))
+	var affection := int(player.get("affection", 0))
+	var rank := 2 if affection >= 5 else 1 if affection >= 2 else 0
+	var sources: Array = hero.get("source", [])
+	if not sources.is_empty():
+		top.add_child(ui.card(sources[mini(rank, sources.size() - 1)], Vector2(294, 210), func(): hero_detail(player, rank)))
 	var stocks = VBoxContainer.new();top.add_child(stocks);stocks.add_child(GuildTableWidgets.resources(ui, player, false));stocks.add_child(GuildTableWidgets.resources(ui, player, true))
 	var tags = HBoxContainer.new();tags.add_theme_constant_override("separation", 36);top.add_child(tags)
 	var marks = VBoxContainer.new();marks.add_theme_constant_override("separation", 6);tags.add_child(marks)
@@ -1082,6 +1131,7 @@ func game_log():
 func refresh_snapshot():
 	if not is_instance_valid(ui): return
 	if ui.modal_key == "market": market()
+	elif ui.modal_key == "sell_potions": _refresh_potion_sale()
 	elif ui.modal_key == "potions": _potions()
 	elif ui.modal_key == "develop": _develop()
 	elif ui.modal_key == "achievements": _achievements()
