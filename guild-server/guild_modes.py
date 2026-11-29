@@ -14,8 +14,9 @@ OPTION_LABELS = {
     'alchemy':'欧贝拉炼金工房', 'monster_quests':'魔兽讨伐任务', 'dragon':'潜行之龙',
     'forest':'魔之森', 'festival_preparation':'庆典准备',
     'force_large':'强制大地图','all_potions':'开放所有人数的秘药行动','action_timer':'行动倒计时',
+    'test_mode':'测试模式',
 }
-DEFAULT_OPTIONS = dict({k:False for k in OPTION_LABELS}, prefer_large=True, setup_draft=True,
+DEFAULT_OPTIONS = dict({k:False for k in OPTION_LABELS}, prefer_large=True,
     map_type='normal', hero_draw=2, solo=False, solo_difficulty='beginner', start_player='auto',
     base_seconds=30, reserve_seconds=120, disconnect_seconds=30,initial_civ=None,initial_miasma=None)
 MAP_LABELS = dict(normal='一般迷宫',deep='大深度迷宫',training='训练迷宫')

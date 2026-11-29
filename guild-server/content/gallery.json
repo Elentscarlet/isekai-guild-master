@@ -1,115 +1,115 @@
 {
   "atlas": {
     "tts_216_0": {
-      "path": "images/tts/216.webp",
+      "path": "royal_cards/216.webp",
       "box": [
         94,
         74,
-        375,
-        523
+        631,
+        854
       ]
     },
     "tts_216_1": {
-      "path": "images/tts/216.webp",
+      "path": "royal_cards/216.webp",
       "box": [
-        522,
+        778,
         74,
-        375,
-        523
+        631,
+        854
       ]
     },
     "tts_216_2": {
-      "path": "images/tts/216.webp",
+      "path": "royal_cards/216.webp",
       "box": [
-        950,
+        1462,
         74,
-        375,
-        523
+        631,
+        854
       ]
     },
     "tts_216_3": {
-      "path": "images/tts/216.webp",
+      "path": "royal_cards/216.webp",
       "box": [
         94,
-        640,
-        375,
-        523
+        953,
+        631,
+        885
       ]
     },
     "tts_216_4": {
-      "path": "images/tts/216.webp",
+      "path": "royal_cards/216.webp",
       "box": [
-        522,
-        640,
-        375,
-        523
+        778,
+        953,
+        631,
+        885
       ]
     },
     "tts_216_5": {
-      "path": "images/tts/216.webp",
+      "path": "royal_cards/216.webp",
       "box": [
-        950,
-        640,
-        375,
-        523
+        1462,
+        953,
+        631,
+        885
       ]
     },
     "tts_217_0": {
-      "path": "images/tts/217.webp",
+      "path": "royal_cards/217.webp",
       "box": [
         94,
         74,
-        375,
-        523
+        631,
+        854
       ]
     },
     "tts_217_1": {
-      "path": "images/tts/217.webp",
+      "path": "royal_cards/217.webp",
       "box": [
-        522,
+        778,
         74,
-        375,
-        523
+        631,
+        854
       ]
     },
     "tts_217_2": {
-      "path": "images/tts/217.webp",
+      "path": "royal_cards/217.webp",
       "box": [
-        950,
+        1462,
         74,
-        375,
-        523
+        631,
+        854
       ]
     },
     "tts_217_3": {
-      "path": "images/tts/217.webp",
+      "path": "royal_cards/217.webp",
       "box": [
         94,
-        640,
-        375,
-        523
+        953,
+        631,
+        885
       ]
     },
     "tts_217_4": {
-      "path": "images/tts/217.webp",
+      "path": "royal_cards/217.webp",
       "box": [
-        522,
-        640,
-        375,
-        523
+        778,
+        953,
+        631,
+        885
       ]
     },
     "tts_217_5": {
-      "path": "images/tts/217.webp",
+      "path": "royal_cards/217.webp",
       "box": [
-        950,
-        640,
-        375,
-        523
+        1462,
+        953,
+        631,
+        885
       ]
     },
     "tts_5_0": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         5971,
         1539,
@@ -118,7 +118,7 @@
       ]
     },
     "tts_5_1": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         7165,
         769,
@@ -127,7 +127,7 @@
       ]
     },
     "tts_5_2": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         1194,
         1539,
@@ -136,7 +136,7 @@
       ]
     },
     "tts_5_3": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         4777,
         1539,
@@ -145,7 +145,7 @@
       ]
     },
     "tts_5_4": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         5971,
         769,
@@ -154,7 +154,7 @@
       ]
     },
     "tts_5_5": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         0,
         1539,
@@ -163,7 +163,7 @@
       ]
     },
     "tts_5_6": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         2388,
         1539,
@@ -172,7 +172,7 @@
       ]
     },
     "tts_5_7": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         3582,
         1539,
@@ -181,7 +181,7 @@
       ]
     },
     "tts_5_8": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         7165,
         2308,
@@ -190,7 +190,7 @@
       ]
     },
     "tts_5_9": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         0,
         2308,
@@ -199,7 +199,7 @@
       ]
     },
     "tts_5_10": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         2388,
         2308,
@@ -208,7 +208,7 @@
       ]
     },
     "tts_5_11": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         4777,
         2308,
@@ -217,7 +217,7 @@
       ]
     },
     "tts_5_12": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         7165,
         1539,
@@ -226,7 +226,7 @@
       ]
     },
     "tts_5_13": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         1194,
         2308,
@@ -235,7 +235,7 @@
       ]
     },
     "tts_5_14": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         3582,
         2308,
@@ -244,7 +244,7 @@
       ]
     },
     "tts_5_15": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         5971,
         2308,
@@ -253,7 +253,7 @@
       ]
     },
     "tts_5_16": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         5971,
         0,
@@ -262,7 +262,7 @@
       ]
     },
     "tts_5_17": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         1194,
         3078,
@@ -271,7 +271,7 @@
       ]
     },
     "tts_5_18": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         2388,
         0,
@@ -280,7 +280,7 @@
       ]
     },
     "tts_5_19": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         3582,
         0,
@@ -289,7 +289,7 @@
       ]
     },
     "tts_5_20": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         0,
         3078,
@@ -298,7 +298,7 @@
       ]
     },
     "tts_5_21": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         0,
         0,
@@ -307,7 +307,7 @@
       ]
     },
     "tts_5_22": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         1194,
         0,
@@ -316,7 +316,7 @@
       ]
     },
     "tts_5_23": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         4777,
         0,
@@ -325,7 +325,7 @@
       ]
     },
     "tts_5_24": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         7165,
         0,
@@ -334,7 +334,7 @@
       ]
     },
     "tts_5_25": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         1194,
         769,
@@ -343,7 +343,7 @@
       ]
     },
     "tts_5_26": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         3582,
         769,
@@ -352,7 +352,7 @@
       ]
     },
     "tts_5_27": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         0,
         769,
@@ -361,7 +361,7 @@
       ]
     },
     "tts_5_28": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         2388,
         769,
@@ -370,7 +370,7 @@
       ]
     },
     "tts_5_29": {
-      "path": "images/tts/packquest.webp",
+      "path": "quests/packquest.webp",
       "box": [
         4777,
         769,
@@ -379,7 +379,7 @@
       ]
     },
     "tts_42_0": {
-      "path": "images/tts/042.webp",
+      "path": "event_cards/042.webp",
       "box": [
         0,
         0,
@@ -388,7 +388,7 @@
       ]
     },
     "tts_42_1": {
-      "path": "images/tts/042.webp",
+      "path": "event_cards/042.webp",
       "box": [
         640,
         0,
@@ -397,7 +397,7 @@
       ]
     },
     "tts_42_2": {
-      "path": "images/tts/042.webp",
+      "path": "event_cards/042.webp",
       "box": [
         1280,
         0,
@@ -406,7 +406,7 @@
       ]
     },
     "tts_42_3": {
-      "path": "images/tts/042.webp",
+      "path": "event_cards/042.webp",
       "box": [
         1920,
         0,
@@ -415,7 +415,7 @@
       ]
     },
     "tts_42_4": {
-      "path": "images/tts/042.webp",
+      "path": "event_cards/042.webp",
       "box": [
         2560,
         0,
@@ -424,7 +424,7 @@
       ]
     },
     "tts_42_5": {
-      "path": "images/tts/042.webp",
+      "path": "event_cards/042.webp",
       "box": [
         0,
         459,
@@ -433,7 +433,7 @@
       ]
     },
     "tts_42_6": {
-      "path": "images/tts/042.webp",
+      "path": "event_cards/042.webp",
       "box": [
         640,
         459,
@@ -442,7 +442,7 @@
       ]
     },
     "tts_42_8": {
-      "path": "images/tts/042.webp",
+      "path": "event_cards/042.webp",
       "box": [
         1920,
         459,
@@ -451,7 +451,7 @@
       ]
     },
     "tts_42_9": {
-      "path": "images/tts/042.webp",
+      "path": "event_cards/042.webp",
       "box": [
         2560,
         459,
@@ -460,7 +460,7 @@
       ]
     },
     "tts_42_10": {
-      "path": "images/tts/042.webp",
+      "path": "event_cards/042.webp",
       "box": [
         0,
         918,
@@ -469,7 +469,7 @@
       ]
     },
     "tts_42_12": {
-      "path": "images/tts/042.webp",
+      "path": "event_cards/042.webp",
       "box": [
         1280,
         918,
@@ -478,7 +478,7 @@
       ]
     },
     "tts_42_13": {
-      "path": "images/tts/042.webp",
+      "path": "event_cards/042.webp",
       "box": [
         1920,
         918,
@@ -487,7 +487,7 @@
       ]
     },
     "tts_44_0": {
-      "path": "images/tts/044.webp",
+      "path": "event_cards/044.webp",
       "box": [
         0,
         0,
@@ -496,7 +496,7 @@
       ]
     },
     "tts_44_1": {
-      "path": "images/tts/044.webp",
+      "path": "event_cards/044.webp",
       "box": [
         1038,
         0,
@@ -505,7 +505,7 @@
       ]
     },
     "tts_44_2": {
-      "path": "images/tts/044.webp",
+      "path": "event_cards/044.webp",
       "box": [
         0,
         742,
@@ -514,7 +514,7 @@
       ]
     },
     "tts_44_3": {
-      "path": "images/tts/044.webp",
+      "path": "event_cards/044.webp",
       "box": [
         1038,
         742,
@@ -523,7 +523,7 @@
       ]
     },
     "tts_44_4": {
-      "path": "images/tts/044.webp",
+      "path": "event_cards/044.webp",
       "box": [
         0,
         1484,
@@ -532,7 +532,7 @@
       ]
     },
     "tts_44_5": {
-      "path": "images/tts/044.webp",
+      "path": "event_cards/044.webp",
       "box": [
         1038,
         1484,
@@ -541,7 +541,7 @@
       ]
     },
     "tts_186_3": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         0,
         457,
@@ -550,7 +550,7 @@
       ]
     },
     "tts_186_4": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         637,
         457,
@@ -559,7 +559,7 @@
       ]
     },
     "tts_186_5": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         1275,
         457,
@@ -568,7 +568,7 @@
       ]
     },
     "tts_186_6": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         0,
         914,
@@ -577,7 +577,7 @@
       ]
     },
     "tts_186_7": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         637,
         914,
@@ -586,7 +586,7 @@
       ]
     },
     "tts_186_8": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         1275,
         914,
@@ -595,7 +595,7 @@
       ]
     },
     "tts_186_9": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         0,
         1371,
@@ -604,7 +604,7 @@
       ]
     },
     "tts_186_10": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         637,
         1371,
@@ -613,7 +613,7 @@
       ]
     },
     "tts_186_11": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         1275,
         1371,
@@ -622,7 +622,7 @@
       ]
     },
     "tts_186_18": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         0,
         2742,
@@ -631,7 +631,7 @@
       ]
     },
     "tts_186_19": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         637,
         2742,
@@ -640,7 +640,7 @@
       ]
     },
     "tts_186_20": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         1275,
         2742,
@@ -649,7 +649,7 @@
       ]
     },
     "tts_188_0": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         0,
         0,
@@ -658,7 +658,7 @@
       ]
     },
     "tts_188_1": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         637,
         0,
@@ -667,7 +667,7 @@
       ]
     },
     "tts_188_2": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         1274,
         0,
@@ -676,7 +676,7 @@
       ]
     },
     "tts_188_3": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         0,
         457,
@@ -685,7 +685,7 @@
       ]
     },
     "tts_188_4": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         637,
         457,
@@ -694,7 +694,7 @@
       ]
     },
     "tts_188_5": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         1274,
         457,
@@ -703,7 +703,7 @@
       ]
     },
     "tts_188_6": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         0,
         914,
@@ -712,7 +712,7 @@
       ]
     },
     "tts_188_7": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         637,
         914,
@@ -721,7 +721,7 @@
       ]
     },
     "tts_188_8": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         1274,
         914,
@@ -730,7 +730,7 @@
       ]
     },
     "tts_188_9": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         0,
         1371,
@@ -739,7 +739,7 @@
       ]
     },
     "tts_188_10": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         637,
         1371,
@@ -748,7 +748,7 @@
       ]
     },
     "tts_188_11": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         1274,
         1371,
@@ -757,7 +757,7 @@
       ]
     },
     "tts_188_12": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         0,
         1828,
@@ -766,7 +766,7 @@
       ]
     },
     "tts_188_13": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         637,
         1828,
@@ -775,7 +775,7 @@
       ]
     },
     "tts_188_14": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         1274,
         1828,
@@ -784,7 +784,7 @@
       ]
     },
     "tts_188_15": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         0,
         2285,
@@ -793,7 +793,7 @@
       ]
     },
     "tts_188_16": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         637,
         2285,
@@ -802,7 +802,7 @@
       ]
     },
     "tts_188_17": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         1274,
         2285,
@@ -811,7 +811,7 @@
       ]
     },
     "tts_188_18": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         0,
         2742,
@@ -820,7 +820,7 @@
       ]
     },
     "tts_188_19": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         637,
         2742,
@@ -829,7 +829,7 @@
       ]
     },
     "tts_188_20": {
-      "path": "images/tts/188.webp",
+      "path": "character_cards/188.webp",
       "box": [
         1274,
         2742,
@@ -838,7 +838,7 @@
       ]
     },
     "tts_186_12": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         0,
         1828,
@@ -847,7 +847,7 @@
       ]
     },
     "tts_186_13": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         637,
         1828,
@@ -856,7 +856,7 @@
       ]
     },
     "tts_186_14": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         1275,
         1828,
@@ -865,7 +865,7 @@
       ]
     },
     "tts_186_15": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         0,
         2285,
@@ -874,7 +874,7 @@
       ]
     },
     "tts_186_16": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         637,
         2285,
@@ -883,7 +883,7 @@
       ]
     },
     "tts_186_17": {
-      "path": "images/tts/186.webp",
+      "path": "character_cards/186.webp",
       "box": [
         1275,
         2285,
@@ -892,7 +892,7 @@
       ]
     },
     "tts_27_28": {
-      "path": "images/tts/027.webp",
+      "path": "event_cards/027.webp",
       "box": [
         0,
         2558,
@@ -901,7 +901,7 @@
       ]
     },
     "tts_143_0": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         0,
         0,
@@ -910,7 +910,7 @@
       ]
     },
     "tts_143_5": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         0,
         460,
@@ -919,7 +919,7 @@
       ]
     },
     "tts_143_10": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         0,
         920,
@@ -928,7 +928,7 @@
       ]
     },
     "tts_143_1": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         640,
         0,
@@ -937,7 +937,7 @@
       ]
     },
     "tts_143_6": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         640,
         460,
@@ -946,7 +946,7 @@
       ]
     },
     "tts_143_11": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         640,
         920,
@@ -955,7 +955,7 @@
       ]
     },
     "tts_143_2": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         1280,
         0,
@@ -964,7 +964,7 @@
       ]
     },
     "tts_143_7": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         1280,
         460,
@@ -973,7 +973,7 @@
       ]
     },
     "tts_143_12": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         1280,
         920,
@@ -982,7 +982,7 @@
       ]
     },
     "tts_143_3": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         1920,
         0,
@@ -991,7 +991,7 @@
       ]
     },
     "tts_143_8": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         1920,
         460,
@@ -1000,7 +1000,7 @@
       ]
     },
     "tts_143_13": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         1920,
         920,
@@ -1009,7 +1009,7 @@
       ]
     },
     "tts_143_4": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         2560,
         0,
@@ -1018,7 +1018,7 @@
       ]
     },
     "tts_143_9": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         2560,
         460,
@@ -1027,7 +1027,7 @@
       ]
     },
     "tts_143_14": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         2560,
         920,
@@ -1036,7 +1036,7 @@
       ]
     },
     "tts_143_15": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         0,
         1380,
@@ -1045,7 +1045,7 @@
       ]
     },
     "tts_143_20": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         0,
         1840,
@@ -1054,7 +1054,7 @@
       ]
     },
     "tts_143_25": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         0,
         2300,
@@ -1063,7 +1063,7 @@
       ]
     },
     "tts_143_16": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         640,
         1380,
@@ -1072,7 +1072,7 @@
       ]
     },
     "tts_143_21": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         640,
         1840,
@@ -1081,7 +1081,7 @@
       ]
     },
     "tts_143_26": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         640,
         2300,
@@ -1090,7 +1090,7 @@
       ]
     },
     "tts_143_17": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         1280,
         1380,
@@ -1099,7 +1099,7 @@
       ]
     },
     "tts_143_22": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         1280,
         1840,
@@ -1108,7 +1108,7 @@
       ]
     },
     "tts_143_27": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         1280,
         2300,
@@ -1117,7 +1117,7 @@
       ]
     },
     "tts_143_18": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         1920,
         1380,
@@ -1126,7 +1126,7 @@
       ]
     },
     "tts_143_23": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         1920,
         1840,
@@ -1135,7 +1135,7 @@
       ]
     },
     "tts_143_28": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         1920,
         2300,
@@ -1144,7 +1144,7 @@
       ]
     },
     "tts_143_19": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         2560,
         1380,
@@ -1153,7 +1153,7 @@
       ]
     },
     "tts_143_24": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         2560,
         1840,
@@ -1162,7 +1162,7 @@
       ]
     },
     "tts_143_29": {
-      "path": "images/tts/143.webp",
+      "path": "character_cards/143.webp",
       "box": [
         2560,
         2300,
@@ -1171,7 +1171,7 @@
       ]
     },
     "tts_144_10": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         0,
         920,
@@ -1180,7 +1180,7 @@
       ]
     },
     "tts_144_5": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         0,
         460,
@@ -1189,7 +1189,7 @@
       ]
     },
     "tts_144_0": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         0,
         0,
@@ -1198,7 +1198,7 @@
       ]
     },
     "tts_144_11": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         640,
         920,
@@ -1207,7 +1207,7 @@
       ]
     },
     "tts_144_6": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         640,
         460,
@@ -1216,7 +1216,7 @@
       ]
     },
     "tts_144_1": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         640,
         0,
@@ -1225,7 +1225,7 @@
       ]
     },
     "tts_144_12": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         1280,
         920,
@@ -1234,7 +1234,7 @@
       ]
     },
     "tts_144_7": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         1280,
         460,
@@ -1243,7 +1243,7 @@
       ]
     },
     "tts_144_2": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         1280,
         0,
@@ -1252,7 +1252,7 @@
       ]
     },
     "tts_144_13": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         1920,
         920,
@@ -1261,7 +1261,7 @@
       ]
     },
     "tts_144_8": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         1920,
         460,
@@ -1270,7 +1270,7 @@
       ]
     },
     "tts_144_3": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         1920,
         0,
@@ -1279,7 +1279,7 @@
       ]
     },
     "tts_144_14": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         2560,
         920,
@@ -1288,7 +1288,7 @@
       ]
     },
     "tts_144_9": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         2560,
         460,
@@ -1297,7 +1297,7 @@
       ]
     },
     "tts_144_4": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         2560,
         0,
@@ -1306,7 +1306,7 @@
       ]
     },
     "tts_144_25": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         0,
         2300,
@@ -1315,7 +1315,7 @@
       ]
     },
     "tts_144_20": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         0,
         1840,
@@ -1324,7 +1324,7 @@
       ]
     },
     "tts_144_15": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         0,
         1380,
@@ -1333,7 +1333,7 @@
       ]
     },
     "tts_144_26": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         640,
         2300,
@@ -1342,7 +1342,7 @@
       ]
     },
     "tts_144_21": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         640,
         1840,
@@ -1351,7 +1351,7 @@
       ]
     },
     "tts_144_16": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         640,
         1380,
@@ -1360,7 +1360,7 @@
       ]
     },
     "tts_144_27": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         1280,
         2300,
@@ -1369,7 +1369,7 @@
       ]
     },
     "tts_144_22": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         1280,
         1840,
@@ -1378,7 +1378,7 @@
       ]
     },
     "tts_144_17": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         1280,
         1380,
@@ -1387,7 +1387,7 @@
       ]
     },
     "tts_144_28": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         1920,
         2300,
@@ -1396,7 +1396,7 @@
       ]
     },
     "tts_144_23": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         1920,
         1840,
@@ -1405,7 +1405,7 @@
       ]
     },
     "tts_144_18": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         1920,
         1380,
@@ -1414,7 +1414,7 @@
       ]
     },
     "tts_144_29": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         2560,
         2300,
@@ -1423,7 +1423,7 @@
       ]
     },
     "tts_144_24": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         2560,
         1840,
@@ -1432,7 +1432,7 @@
       ]
     },
     "tts_144_19": {
-      "path": "images/tts/144.webp",
+      "path": "character_cards/144.webp",
       "box": [
         2560,
         1380,
@@ -1441,174 +1441,147 @@
       ]
     },
     "tts_128_0": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack15.webp",
       "box": [
         0,
         0,
-        457,
-        639
+        719,
+        1024
       ]
     },
     "tts_128_1": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack15.webp",
       "box": [
-        457,
+        719,
         0,
-        457,
-        639
+        720,
+        1024
       ]
     },
     "tts_128_2": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack15.webp",
       "box": [
-        914,
+        1439,
         0,
-        457,
-        639
+        719,
+        1024
       ]
     },
     "tts_128_3": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack15.webp",
       "box": [
-        1371,
+        2158,
         0,
-        457,
-        639
-      ]
-    },
-    "tts_128_4": {
-      "path": "images/tts/128.webp",
-      "box": [
-        1828,
-        0,
-        457,
-        639
+        720,
+        1024
       ]
     },
     "tts_128_5": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack15.webp",
       "box": [
-        2285,
+        2878,
         0,
-        457,
-        639
+        720,
+        1024
       ]
     },
     "tts_128_6": {
-      "path": "images/tts/128.webp",
-      "box": [
-        2742,
-        0,
-        458,
-        639
-      ]
-    },
-    "tts_128_7": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack15.webp",
       "box": [
         0,
-        639,
-        457,
-        640
+        1024,
+        719,
+        1024
       ]
     },
     "tts_128_8": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack15.webp",
       "box": [
-        457,
-        639,
-        457,
-        640
+        719,
+        1024,
+        720,
+        1024
       ]
     },
     "tts_128_11": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack16.webp",
       "box": [
-        1828,
-        639,
-        457,
-        640
+        0,
+        0,
+        719,
+        1024
       ]
     },
     "tts_128_13": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack16.webp",
       "box": [
-        2742,
-        639,
-        458,
-        640
+        1439,
+        0,
+        719,
+        1024
       ]
     },
     "tts_128_15": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack16.webp",
       "box": [
-        457,
-        1279,
-        457,
-        640
+        2878,
+        0,
+        720,
+        1024
       ]
     },
     "tts_128_16": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack16.webp",
       "box": [
-        914,
-        1279,
-        457,
-        640
-      ]
-    },
-    "tts_128_17": {
-      "path": "images/tts/128.webp",
-      "box": [
-        1371,
-        1279,
-        457,
-        640
+        0,
+        1024,
+        719,
+        1024
       ]
     },
     "tts_128_9": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack15.webp",
       "box": [
-        914,
-        639,
-        457,
-        640
+        1439,
+        1024,
+        719,
+        1024
       ]
     },
     "tts_128_10": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack15.webp",
       "box": [
-        1371,
-        639,
-        457,
-        640
+        2158,
+        1024,
+        720,
+        1024
       ]
     },
     "tts_128_12": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack16.webp",
       "box": [
-        2285,
-        639,
-        457,
-        640
+        719,
+        0,
+        720,
+        1024
       ]
     },
     "tts_128_14": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack16.webp",
       "box": [
+        2158,
         0,
-        1279,
-        457,
-        640
+        720,
+        1024
       ]
     },
     "tts_128_18": {
-      "path": "images/tts/128.webp",
+      "path": "event_cards/pack16.webp",
       "box": [
-        1828,
-        1279,
-        457,
-        640
+        719,
+        1024,
+        720,
+        1024
       ]
     }
   },

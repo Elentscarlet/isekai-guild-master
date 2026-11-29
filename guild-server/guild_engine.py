@@ -44,6 +44,13 @@ LABELS = {'gold': '金币', 'strength': '力量', 'pot': '秘药', 'gold_pro': '
           'territory': '控制区域', 'cards': '事件卡'}
 RULES = getattr(_content, "RULES", {})
 TAG_NAMES = getattr(_content, "TAG_NAMES", {})
+TEST_GRANT_LIMIT = 9999
+TEST_GRANTS = {
+    'gold': '金币', 'strength': '战力',
+    **{f'tag:{tag}': f'{label}标记' for tag, label in TAG_NAMES.items()},
+    'wisdom': '睿智标记', 'flash': '一闪标记', 'contribution': '贡献标记',
+    'festival_tokens': '庆典碎片', 'monster_tokens': '魔兽讨伐标记', 'gems': '宝石',
+}
 STARTING_RESOURCES = getattr(_content, "starting_resources", None)
 
 DEFAULT_RULES = {
@@ -2430,6 +2437,9 @@ class Engine:
 
     def _apply(self,player_id,action):
         kind=action['type'];p=self._player(player_id)
+        if kind in ('test_add_card', 'test_grant'):
+            self._test_action(p, action)
+            return
         if kind=='choose_face':
             from guild_face_select import choose
             choose(self,p,action)
@@ -2455,6 +2465,32 @@ class Engine:
             p['gems']-=1;p['gold']+=3;self.state['gems_supply']+=1
             self._log('%s售卖宝石，金币+3。'%p['name'],p);return
         self._hero__apply(player_id,action)
+
+    def _test_action(self, p, action):
+        if not self.rules['options'].get('test_mode', False):
+            raise ValueError('房间未开启测试模式。')
+        if (self.state['phase'] not in ('research', 'action', 'final')
+                or self.state.get('pending') or p.get('withdrawn')):
+            raise ValueError('当前阶段无法使用测试工具。')
+        if action['type'] == 'test_add_card':
+            card_id = action.get('card')
+            card = self.cards.get(card_id, {}) if type(card_id) is int else {}
+            if not card.get('available', False) or card.get('archived_print'):
+                raise ValueError('请选择可用的事件卡。')
+            p['hand'].append(card_id)
+            self._log('%s通过测试模式加入了一张事件卡。' % p['name'], p)
+            return
+
+        key, amount = action.get('resource'), action.get('amount')
+        if not isinstance(key, str) or key not in TEST_GRANTS:
+            raise ValueError('请选择可获取的资源或标记。')
+        if type(amount) is not int or not 1 <= amount <= TEST_GRANT_LIMIT:
+            raise ValueError('获取数量须为 1–%s 的整数。' % TEST_GRANT_LIMIT)
+        if key.startswith('tag:'):
+            p['tags'].extend([key[4:]] * amount)
+        else:
+            p[key] = p.get(key, 0) + amount
+        self._log('%s通过测试模式获得%s ×%s。' % (p['name'], TEST_GRANTS[key], amount), p)
 
     def _complete_action_frame(self):
         if self.state.get('pending') or self.state.get('effects'):
@@ -2808,6 +2844,11 @@ class Engine:
                 c['image']=17 if c.get('boss') else 1083 if c.get('back_star')==2 else 2
                 c['back_source']=('images/piece_png/17.png' if c.get('back_star')==3 else asset(87 if c.get('back_star')==2 else 88)) if c.get('boss') else asset(83) if c.get('back_star')==2 else 'images/piece_png/2.png'
         view['options']=deepcopy(self.rules['options'])
+        if player_id is not None and view['options'].get('test_mode'):
+            view['test_grants'] = {
+                'maximum': TEST_GRANT_LIMIT,
+                'items': [{'key': key, 'label': label} for key, label in TEST_GRANTS.items()],
+            }
         return view
 
     def _resolution_init(self):

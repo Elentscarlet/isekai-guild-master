@@ -6,8 +6,7 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| `GuildMaster-Godot-src/` | Godot 客户端源码（GDScript + 场景 + 样式资源） |
-| `GuildMaster-Godot/` | 打包后的客户端资源（art/rules/runtime/LICENSES），缺 exe 与 Python 运行时 |
+| `GuildMaster-Godot-src/` | Godot 客户端源码（GDScript + 场景 + 样式资源 + `art/`、`rules/`、`runtime/`） |
 | `guild-server/` | 服务器：权威规则引擎、大厅、回放站、官网，纯标准库 |
 | `tools/` | 构建、发布、素材与语音脚本 |
 | `tests/` | 服务器与素材回归测试（`python -m unittest discover -s tests`） |
@@ -164,19 +163,35 @@ Python 解释 `steps` 中的 `op` 并执行结算。
 | 某个弹窗的内容 | `dialogs_overlay.gd`（参考版式）或 `dialogs.gd`（简单弹窗） |
 | 控件外观 | `ui_kit.gd` |
 | 卡牌效果、角色能力、王权条件 | `guild-server/content/` 对应模块，离线客户端运行 `python tools/prepare_update.py --rules-only` 同步 |
-| 替换某块迷宫板块整图 | 所有板块统一放 `GuildMaster-Godot-src/art/images/piece_png/<编号>.png`（普通 1–22、变动 068–082、魔王 240/258 等）；不再读 `data/card_layouts.json`，自动去透明边、居中并识别尖顶/平顶 |
+| 替换某块迷宫板块整图 | 所有板块统一放 `GuildMaster-Godot-src/art/tiles/<编号>.png`（普通 1–22、变动 068–082、魔王 240/258 等）；不再读 `data/card_layouts.json`，自动去透明边、居中并识别尖顶/平顶 |
 | 联机协议 | `session.gd` 与 `guild_network.py`（版本号必须一致） |
+
+### 美术目录
+
+`GuildMaster-Godot-src/art/` 按用途分目录：
+
+| 目录 | 内容 |
+| --- | --- |
+| `character_portraits/` | 角色肖像（同一角色的各版本共用） |
+| `character_cards/` | 角色能力卡/角色卡面 |
+| `event_cards/` | 事件卡 |
+| `royal_cards/` | 王权卡 |
+| `quests/` | 公会委托 |
+| `tiles/` | 迷宫板块 |
+| `prologues/` | 序章 |
+| `card_components/` | 卡牌合成用纸底/图标组件 |
+| `ui/`、`sound/` | 界面与音效资源 |
 
 ### 板块图
 
-- 所有迷宫板块统一放在 `art/images/piece_png/`，文件名使用原板块编号：
+- 所有迷宫板块统一放在 `art/tiles/`，文件名使用原板块编号：
   - 普通：`1.png` … `22.png`
   - 变动：`068.png` … `082.png`
   - 变动背面：`083.png`
   - 魔王背面：`087.png`、`088.png`
   - 魔王正面：`240.png`、`258.png`
   - 阻挡：`063.png`
-- `art/images/piece_png/<编号>.png` 就是唯一来源；客户端不再加载 `card_layouts.json`。
+- `art/tiles/<编号>.png` 就是唯一来源；客户端不再加载 `card_layouts.json`。
 - `tile_angle()` 按尖顶/平顶自动决定绘制角度；`tile_texture()` 自动去透明边、居中并套六角遮罩。
 - 换图后需重启客户端；已打包的 exe 需要重新构建。
 

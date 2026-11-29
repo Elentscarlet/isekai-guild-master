@@ -259,7 +259,12 @@ func room_options():
 			rule_draft[key] = false
 			card.tooltip_text = GuildLang.t("禁止区域仅支持 1–3 人。" if forbidden_locked else "单人规则不使用侦查队、魔兽讨伐与庆典准备。")
 		_style_plaque(card, bool(rule_draft.get(key, false)))
-		toggle_cards[key] = card;grid.add_child(card)
+		toggle_cards[key] = card
+		if key == "test_mode":
+			body.add_child(card)
+			body.move_child(card, body.get_node("Bottom").get_index())
+		else:
+			grid.add_child(card)
 	_bind_rule_stepper(body.get_node("Seconds/BaseSeconds"), "base_seconds", 1, 3600)
 	_bind_rule_stepper(body.get_node("Seconds/ReserveSeconds"), "reserve_seconds", 0, 7200)
 	_bind_rule_stepper(body.get_node("Seconds/DisconnectSeconds"), "disconnect_seconds", 1, 3600)
@@ -1132,6 +1137,12 @@ func refresh_snapshot():
 	if not is_instance_valid(ui): return
 	if ui.modal_key == "market": market()
 	elif ui.modal_key == "sell_potions": _refresh_potion_sale()
+	elif ui.modal_key == "test_tools":
+		var enabled: bool = ui.session.can_use_test_tools()
+		for name in ["TestToolCards", "TestToolConfirm"]:
+			var button = ui.dialog.find_child(name, true, false) as Button
+			if button != null:
+				button.disabled = not enabled
 	elif ui.modal_key == "potions": _potions()
 	elif ui.modal_key == "develop": _develop()
 	elif ui.modal_key == "achievements": _achievements()

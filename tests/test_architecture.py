@@ -21,6 +21,60 @@ def make_engine(*heroes, **options):
 
 
 class MatchRules(unittest.TestCase):
+    def test_setup_draft_is_off_unless_enabled(self):
+        players = [dict(id=0, name='A', hero='bai_white'), dict(id=1, name='B', hero='alicia_white')]
+        self.assertEqual(Engine(players, seed=18).state['phase'], 'research')
+        self.assertEqual(Engine(players, seed=18, options={'setup_draft': True}).state['phase'], 'draft')
+
+    def test_test_mode_adds_an_event_to_the_requesting_players_hand_only(self):
+        normal = make_engine('bai_white', 'alicia_white')
+        action = dict(type='test_add_card', card=38, player_id=0)
+        with self.assertRaisesRegex(ValueError, '未开启测试模式'):
+            normal.apply(1, action)
+
+        match = make_engine('bai_white', 'alicia_white', test_mode=True)
+        before = match.export()['state']
+        with self.assertRaises(ValueError):
+            match.apply(1, dict(action, card='38'))
+        with self.assertRaises(ValueError):
+            match.apply(1, dict(action, card=99999))
+        self.assertEqual(match.export()['state'], before)
+
+        match.apply(1, action)
+        self.assertEqual(match._player(1)['hand'], before['players'][1]['hand'] + [38])
+        self.assertEqual(match._player(0)['hand'], before['players'][0]['hand'])
+        self.assertEqual(match._player(1)['gold'], before['players'][1]['gold'])
+        self.assertEqual(match.state['deck'], before['deck'])
+        self.assertEqual(match.state['turn'], before['turn'])
+        self.assertNotIn('hand', match.view(0)['players'][1])
+    def test_test_mode_grants_resources_and_markers_without_spending_a_turn(self):
+        normal = make_engine('bai_white', 'alicia_white')
+        request = dict(type='test_grant', resource='gold', amount=25)
+        with self.assertRaisesRegex(ValueError, '未开启测试模式'):
+            normal.apply(1, request)
+        self.assertNotIn('test_grants', normal.view(0))
+
+        match = make_engine('bai_white', 'alicia_white', test_mode=True)
+        before = match.export()['state']
+        controls = match.view(1)['test_grants']
+        self.assertNotIn('test_grants', match.view(None))
+        for invalid in (dict(amount=-1), dict(amount=True), dict(amount=controls['maximum'] + 1),
+                        dict(amount=1.5), dict(resource='civ'), dict(resource=['gold'])):
+            with self.assertRaises(ValueError):
+                match.apply(1, dict(request, **invalid))
+        self.assertEqual(match.export()['state'], before)
+
+        for key, amount in [('gold', 25), ('strength', 6), ('tag:scrap', 3), ('wisdom', 2)]:
+            match.apply(1, dict(request, resource=key, amount=amount))
+
+        player = match._player(1)
+        self.assertEqual(player['gold'], before['players'][1]['gold'] + 25)
+        self.assertEqual(player['strength'], before['players'][1]['strength'] + 6)
+        self.assertEqual(player['tags'], before['players'][1]['tags'] + ['scrap'] * 3)
+        self.assertEqual(player['wisdom'], before['players'][1]['wisdom'] + 2)
+        self.assertEqual(match._player(0), before['players'][0])
+        self.assertEqual(match.state['turn'], before['turn'])
+
     def test_necromancer_army_scores_printed_strength_payment_icons(self):
         engine = make_engine('bai_white', solo=True)
         player = engine.state['players'][0]

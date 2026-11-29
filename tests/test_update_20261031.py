@@ -41,7 +41,7 @@ class OctoberUpdate(unittest.TestCase):
         self.assertEqual(len(added),11)
         for key,h in added:
             self.assertEqual(CHARACTERS[h['character']]['variants'][h['variant']],key)
-            self.assertTrue(all((Path(__file__).resolve().parents[1]/'GuildMaster-Godot/art'/s).is_file() for s in h['source']))
+            self.assertTrue(all((Path(__file__).resolve().parents[1]/'GuildMaster-Godot-src/art'/s).is_file() for s in h['source']))
 
     def test_frida_strength_production_reward_includes_upgrade(self):
         e=game('frida_revised_black');p=e._player(0);before=p['gold']

@@ -3,7 +3,7 @@ from pathlib import Path
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-ART = ROOT / 'GuildMaster-Godot/art/characters'
+ART = ROOT / 'GuildMaster-Godot-src/art/character_portraits'
 
 
 class CharacterPortraits(unittest.TestCase):
@@ -18,7 +18,7 @@ class CharacterPortraits(unittest.TestCase):
         for key, source in self.record['sources'].items():
             with self.subTest(hero=key):
                 character = self.catalog['heroes'][key]['character'].split('_')[0]
-                self.assertEqual(source, 'images/characters/%s.webp' % character)
+                self.assertEqual(source, 'character_portraits/%s.webp' % character)
                 self.assertNotIn(source, cards)
                 self.assertNotIn(source, self.catalog['atlas'])
                 self.assertTrue((ART / (character + '.webp')).is_file())
@@ -26,10 +26,10 @@ class CharacterPortraits(unittest.TestCase):
     def test_deprecated_portrait_folder_is_gone(self):
         for key, source in self.record['sources'].items():
             with self.subTest(hero=key):
-                self.assertNotIn('images/portraits/', source)
+                self.assertNotIn('images/characters/', source)
                 self.assertNotIn('images/standalone/', source)
-        for folder in ('GuildMaster-Godot/art/portraits', 'GuildMaster-Godot-src/art/portraits',
-                       'GuildMaster-Godot/art/standalone', 'GuildMaster-Godot-src/art/standalone'):
+        for folder in ('GuildMaster-Godot-src/art/portraits',
+                       'GuildMaster-Godot-src/art/standalone'):
             with self.subTest(folder=folder):
                 self.assertFalse((ROOT / folder).exists())
 
@@ -38,3 +38,4 @@ class CharacterPortraits(unittest.TestCase):
         referenced = {source.rsplit('/', 1)[1] for source in sources.values()}
         packaged = {path.name for path in ART.glob('*.webp')}
         self.assertTrue(referenced <= packaged, referenced - packaged)
+

@@ -128,7 +128,7 @@ func draw_static(canvas: Control):
 	for cell in cells:
 		if not unrevealed.get(cell.id, false): continue
 		var p = points[cell.id]
-		var back_source = str(cell.get("back_source", "images/piece_png/2.png"))
+		var back_source = str(cell.get("back_source", "tiles/2.png"))
 		var back = store.tile_texture(back_source)
 		if back:
 			canvas.draw_set_transform(p, store.tile_angle(back_source), Vector2.ONE)

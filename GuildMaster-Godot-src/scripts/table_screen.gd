@@ -106,6 +106,10 @@ func _bind_header() -> void:
 	wire_button("Header/BtnMarket", func(): ui.dialogs.market(), ui.session.can_free_action())
 	wire_button("Header/BtnTreasures", func(): ui.dialogs.treasures())
 	wire_button("Header/BtnLeave", func(): ui.dialogs.leave())
+	var test_tools: bool = ui.session.shows_test_tools()
+	wire_button("Header/BtnTest", func(): ui.dialogs.test_tools(), ui.session.can_use_test_tools())
+	$Header/BtnTest.visible = test_tools
+	$Header/FlagRewards.position.x = 1538.0 if test_tools else 1502.0
 	# 观战者没有撤回与售牌入口：隐藏后把右侧按钮左移，和原来的排法一致。
 	var spectator = ui.session.role != "player"
 	header.get_node("BtnUndo").visible = not spectator

@@ -27,7 +27,7 @@ def main():
     package=json.loads((ROOT/'qa/package-bilingual/voice-results.json').read_text('utf8'))
     if not package['passed'] or not package.get('package_passed') or package['manifest_sha256']!=manifest_sha or package['clips']!=1134 or set(package['languages'])!={'ja','zh_CN'}:
         raise RuntimeError('The exported bilingual client has not passed its checks')
-    pck_sha=sha(ROOT/'GuildMaster-Godot/GuildMaster.pck')
+    pck_sha=sha(ROOT/'dist/GuildMasterClient/GuildMaster.pck')
     connection=json.loads((ROOT/'qa/public-client/connection-results.json').read_text('utf8'))
     if not connection.get('passed') or connection.get('pck_sha256')!=pck_sha or package.get('pck_sha256')!=pck_sha:
         raise RuntimeError('This exported client must pass package and actual public connection checks')

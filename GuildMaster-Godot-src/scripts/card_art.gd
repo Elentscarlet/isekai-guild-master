@@ -33,7 +33,7 @@ func _draw():
 	var shade = StyleBoxFlat.new();shade.bg_color = Color("070f14")
 	shade.shadow_color = Color(0, 0, 0, 0.4);shade.shadow_size = 10;shade.shadow_offset = Vector2(0, 5)
 	shade.set_corner_radius_all(7);draw_style_box(shade, area)
-	# 卡面一律使用扫描图；迷宫板块统一从 art/images/piece_png 读取。
+	# 卡面一律使用扫描图；迷宫板块统一从 art/tiles 读取。
 	if store.is_tile(source):
 		var tile_tex = store.tile_texture(source, clampi(int(maxf(size.x, size.y) * 2.0), 160, 750))
 		if tile_tex:

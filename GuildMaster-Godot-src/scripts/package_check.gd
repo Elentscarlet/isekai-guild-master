@@ -91,8 +91,8 @@ func run(client):
 	for key in ui.store.catalog.heroes:
 		var source = ui.store.portrait_source(key)
 		check(ui.store.portrait(key) != null and ui.store.portrait_bust(key) != null, "portrait and bust load for every print: " + key)
-		if source.begins_with("images/characters/"): portrait_count += 1
-	check(portrait_count == ui.store.catalog.heroes.size(), "every print uses the character art in art/characters")
+		if source.begins_with("character_portraits/"): portrait_count += 1
+	check(portrait_count == ui.store.catalog.heroes.size(), "every print uses the character art in art/character_portraits")
 	var voice_result = load("res://scripts/voice_check.gd").new().run(ui)
 	check(voice_result.passed, "all character voices decode and trigger in the exported client")
 	if not output.is_empty():
@@ -117,9 +117,9 @@ func run(client):
 	ui.prefs.language = "zh_CN";ui.apply_language(false);ui.rerender()
 	await frames()
 	var missing_tiles = ui.store.tile_paths.filter( func(path): return ui.store.tile_texture(path) == null)
-	check(ui.store.tile_paths.size() == 43 and missing_tiles.is_empty(), "43 tile images load from art/images/piece_png")
+	check(ui.store.tile_paths.size() == 43 and missing_tiles.is_empty(), "43 tile images load from art/tiles")
 	var card = ui.store.card(1)
-	for back_source in ["images/piece_png/2.png", "images/piece_png/17.png", "images/tts/083.webp", "images/tts/087.webp", "images/tts/088.webp"]:
+	for back_source in ["tiles/2.png", "tiles/17.png", "tiles/083.png", "tiles/087.png", "tiles/088.png"]:
 		check(ui.store.tile_texture(back_source) != null, "maze back tile loads from unified art: " + back_source)
 	var baked_icons = load("res://scripts/hex_map.gd").new();baked_icons.store = ui.store
 	check(baked_icons.icon("star") != null and baked_icons.icon("dot_dark") != null and baked_icons.icon("dot_light") != null, "hex map bakes anti-aliased star and score dot icons")
@@ -232,8 +232,8 @@ func run(client):
 				check(ui.dialog != null and not ui.dialog.is_queued_for_deletion(), "quest settlement announcement renders")
 				await capture("quest-report");ui.close_dialog(false)
 				var fake_pending = {"id": 99001, "player": 0, "title": "选择加入手牌", "options": [
-					{"value": 0, "card": 1, "label": "选项一", "image": "images/new_art/847200.webp"},
-					{"value": 1, "card": 2, "label": "选项二", "image": "images/new_art/847201.webp"}], "min": 1, "max": 1, "payment": {}}
+					{"value": 0, "card": 1, "label": "选项一", "image": "event_cards/847200.webp"},
+					{"value": 1, "card": 2, "label": "选项二", "image": "event_cards/847201.webp"}], "min": 1, "max": 1, "payment": {}}
 				ui.dialogs.pending(fake_pending); await frames()
 				var choice_art = ui.dialog.find_child("ChoiceCard0", true, false)
 				check(choice_art != null and str(choice_art.source) == str(ui.store.card(1).source), "pending card options fall back to catalog faces")
@@ -289,10 +289,10 @@ func run(client):
 				await frames()
 				var deep_map = ui.find_child("TableMap", true, false)
 				check(deep_map != null and str(ui.session.game.get("rules", {}).get("options", {}).get("map_type", "")) == "deep", "deep map renders the deep board")
-				var known_backs = ["images/piece_png/2.png", "images/piece_png/17.png", "images/tts/083.webp", "images/tts/087.webp", "images/tts/088.webp"]
+				var known_backs = ["tiles/2.png", "tiles/17.png", "tiles/083.png", "tiles/087.png", "tiles/088.png"]
 				var down_cells = ui.session.game.get("board", []).filter( func(cell): return cell.get("owner") == null and not cell.get("revealed", false) and not cell.get("blocked", false))
 				check( not down_cells.is_empty() and down_cells.all( func(cell): return known_backs.has(str(cell.get("back_source", "")))), "every unrevealed cell carries a real back source")
-				var variable_backs = down_cells.filter( func(cell): return str(cell.get("back_source", "")).ends_with("083.webp"))
+				var variable_backs = down_cells.filter( func(cell): return str(cell.get("back_source", "")).ends_with("083.png"))
 				check( not variable_backs.is_empty(), "variable maze tiles expose the blue back source")
 				await capture("map-deep")
 	ui.session.leave_room();ui.close_dialog(); await frames()

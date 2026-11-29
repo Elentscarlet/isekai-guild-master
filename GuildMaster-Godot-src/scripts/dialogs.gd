@@ -159,15 +159,54 @@ func choose_hand(title: String, minimum: int, maximum: int, callback: Callable):
 		for i in selected: cards.append(int(hand[i]))
 		callback.call(cards), true, true))
 
-func gallery():
-	var body = ui.open_dialog("卡牌图鉴", Vector2(1170, 860))
+func test_tools() -> void:
+	if not ui.session.can_use_test_tools():
+		return
+	var body = ui.open_dialog("测试", Vector2(610, 265), "test_tools")
+	var cards: Button = ui.button("选择卡牌加入手牌", func(): gallery(true))
+	cards.name = "TestToolCards"
+	body.add_child(cards)
+
+	var config: Dictionary = ui.session.game.get("test_grants", {})
+	var entries: Array = config.get("items", [])
+	if entries.is_empty():
+		return
+	var row = HBoxContainer.new()
+	body.add_child(row)
+	row.add_child(ui.label("获取类型", 19))
+	var resource = OptionButton.new()
+	resource.name = "TestToolResource"
+	resource.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	for entry in entries:
+		resource.add_item(GuildLang.t(entry["label"]))
+	row.add_child(resource)
+
+	var amount = integer_row(body, "获取数量", int(config["maximum"]), 1)
+	amount.name = "TestToolAmount"
+	amount.min_value = 1
+	amount.update_on_text_changed = true
+	var confirm: Button = ui.button("确认获取", func():
+		if ui.session.can_use_test_tools():
+			amount.apply()
+			ui.session.action("test_grant", {"resource": entries[resource.selected]["key"], "amount": int(amount.value)}),
+		true, true)
+	confirm.name = "TestToolConfirm"
+	body.add_child(confirm)
+
+func gallery(add_to_hand: bool = false):
+	if add_to_hand and not ui.session.can_use_test_tools():
+		return
+	var body = ui.open_dialog("选择事件卡加入手牌" if add_to_hand else "卡牌图鉴",
+		Vector2(1170, minf(860, ui.size.y - 32) if add_to_hand else 860))
 	var search = LineEdit.new()
 	search.placeholder_text = GuildLang.t("搜索卡名、编号或关键词")
 	body.add_child(search)
-	var category = OptionButton.new()
-	for title in ["事件卡", "看板娘", "王权", "迷宫板块", "委托", "序章"]:
-		category.add_item(GuildLang.t(title))
-	body.add_child(category)
+	var category: OptionButton
+	if not add_to_hand:
+		category = OptionButton.new()
+		for title in ["事件卡", "看板娘", "王权", "迷宫板块", "委托", "序章"]:
+			category.add_item(GuildLang.t(title))
+		body.add_child(category)
 	var grid = GridContainer.new()
 	grid.columns = 5
 	body.add_child(ui.scroll(grid))
@@ -183,10 +222,19 @@ func gallery():
 			var item = state.items[i]
 			var column = VBoxContainer.new()
 			grid.add_child(column)
-			column.add_child(ui.card(item.source, Vector2(210, 290), func():
-				if category.selected == 0: ui.dialogs.card_detail(int(item.key))
-				else: ui.dialogs.art_detail(item.source, item.name)))
+			var select = func():
+				if add_to_hand:
+					if ui.session.can_use_test_tools():
+						ui.close_dialog(false)
+						ui.session.action("test_add_card", {"card": int(item.key)})
+				elif category.selected == 0:
+					ui.dialogs.card_detail(int(item.key))
+				else:
+					ui.dialogs.art_detail(item.source, item.name)
+			column.add_child(ui.card(item.source, Vector2(210, 290), select))
 			column.add_child(wrapped(item.name, 17, ui.INK))
+			if add_to_hand:
+				column.add_child(ui.button("加入手牌", select))
 		page_label.text = "%s 张卡 · 第 %s / %s 页" % [state.items.size(), int(state.page) + 1, max(1, ceili(float(state.items.size()) / 15))]
 	page_bar.add_child(ui.button("上一页", func(): state.page -= 1;redraw.call()))
 	page_bar.add_child(page_label)
@@ -194,20 +242,22 @@ func gallery():
 	var filter = func():
 		state.items = []
 		state.page = 0
-		var collection = collections[category.selected]
+		var selected = 0 if add_to_hand else category.selected
+		var collection = collections[selected]
 		for key in collection:
-			var data = collection[key]
-			if not data.get("available", true): continue
-			var index = data.get("name", "") + data.get("printed_code", "") + data.get("ui_summary", "") + data.get("description", "")
+			var data = ui.store.card(int(key)) if add_to_hand else collection[key]
+			if not data.get("available", true) or (add_to_hand and data.get("archived_print", false)): continue
+			var index = str(key) + " " + data.get("name", "") + data.get("printed_code", "") + data.get("ui_summary", "") + data.get("description", "")
 			if not search.text.is_empty() and not search.text in index: continue
 			var sources = data.get("source", "")
 			if sources is String: sources = [sources]
-			if category.selected == 0: sources = [ui.store.card_face(data)]
+			if selected == 0: sources = [ui.store.card_face(data)]
 			for i in range(sources.size()):
-				state.items.append({"key": key, "name": data.get("name", key) + (" / " + data.get("subtitle", "") + " / 等级" + str(i + 1) if category.selected == 1 else ""), "source": sources[i]})
+				state.items.append({"key": key, "name": data.get("name", key) + (" / " + data.get("subtitle", "") + " / 等级" + str(i + 1) if selected == 1 else ""), "source": sources[i]})
 		redraw.call()
 	search.text_changed.connect( func(_text): filter.call())
-	category.item_selected.connect( func(_index): filter.call())
+	if not add_to_hand:
+		category.item_selected.connect( func(_index): filter.call())
 	filter.call()
 
 # ---------------------------------------------------------------- 共用设置

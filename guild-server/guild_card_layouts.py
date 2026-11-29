@@ -12,6 +12,14 @@ INDEX = Path(__file__).with_name('guild_card_layouts.json')
 LAYOUTS = json.loads(INDEX.read_text(encoding='utf-8')) if INDEX.is_file() else {}
 
 
+def _new_art_path(number):
+    if 841600 <= number < 841700 or 843400 <= number < 843500 or 847500 <= number < 847600:
+        return 'character_cards/%s.webp' % number
+    if 845600 <= number < 845700:
+        return 'royal_cards/%s.webp' % number
+    return 'event_cards/%s.webp' % number
+
+
 def authoring_sources():
     import guild_content as c
     from guild_content import PROLOGUES, asset, NEW_ART_IDS
@@ -23,7 +31,7 @@ def authoring_sources():
         numbers.update(range(first,last+1))
     numbers.update((847001,847002,847005,847006,847007,847008,847009,847010,
                     847600,848000,848200))
-    result={'images/new_art/%s.webp'%n:'card' for n in numbers if n in NEW_ART_IDS}
+    result={_new_art_path(n):'card' for n in numbers if n in NEW_ART_IDS}
     for data in c.CARDS.values():
         source=data.get('source','')
         if source.startswith('tts_128_') and data['id']!=337:
@@ -35,7 +43,7 @@ def authoring_sources():
     for data in c.TILES.values():
         result[data['source']]='tile'
     for number in range(1,23):
-        result['images/piece_png/%s.png'%number]='tile'
+        result['tiles/%s.png'%number]='tile'
     for number in (63,83,87,88):
         result[asset(number)]='tile'
     return result
@@ -43,7 +51,9 @@ def authoring_sources():
 
 def excluded_faces():
     from guild_content import ATLAS
-    paths={source for source in LAYOUTS if source.startswith('images/')}
+    prefixes = ('images/', 'portraits/', 'character_cards/', 'event_cards/',
+                'royal_cards/', 'tiles/', 'prologues/', 'quests/')
+    paths={source for source in LAYOUTS if source.startswith(prefixes)}
     for path in {data['path'] for key,data in ATLAS.items() if key in LAYOUTS}:
         names={key for key,data in ATLAS.items() if data['path']==path}
         if names<=LAYOUTS.keys():

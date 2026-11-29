@@ -80,7 +80,7 @@
 6. 執行 `GuildMaster.exe` 即可開始遊戲。
 
 ### 若要在Godot中執行測試(按F5)
-如果要在 Godot Editor 內直接按 F5 執行測試，請將 GuildMaster-Godot/ 裡面的 art、rules、runtime 資料夾複製（或建立軟連結）到 GuildMaster-Godot-src/ 底下即可。
+如果要在 Godot Editor 內直接按 F5 執行測試，`GuildMaster-Godot-src/` 已经包含 `art/`、`rules/`、`runtime/`，直接打开项目即可。
 
 ### 開發者構建 (From Source)
 * 本專案源碼使用 **Godot 4.7.2** 製作，可使用 Godot Editor 開啟 `GuildMaster-Godot-src/project.godot`。

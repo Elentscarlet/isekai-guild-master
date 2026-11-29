@@ -15,7 +15,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/1.png",
+      "source": "tiles/1.png",
       "verified": true
     },
     "tile3": {
@@ -33,7 +33,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/3.png",
+      "source": "tiles/3.png",
       "verified": true
     },
     "tile4": {
@@ -51,7 +51,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/4.png",
+      "source": "tiles/4.png",
       "verified": true
     },
     "tile5": {
@@ -69,7 +69,7 @@
       "tags": [],
       "treasure": true,
       "ishole": false,
-      "source": "images/piece_png/5.png",
+      "source": "tiles/5.png",
       "verified": true
     },
     "tile6": {
@@ -90,7 +90,7 @@
       ],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/6.png",
+      "source": "tiles/6.png",
       "verified": true
     },
     "tile7": {
@@ -108,7 +108,7 @@
       "tags": [],
       "treasure": true,
       "ishole": false,
-      "source": "images/piece_png/7.png",
+      "source": "tiles/7.png",
       "verified": true
     },
     "tile8": {
@@ -128,7 +128,7 @@
       ],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/8.png",
+      "source": "tiles/8.png",
       "verified": true
     },
     "tile9": {
@@ -146,7 +146,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/9.png",
+      "source": "tiles/9.png",
       "verified": true
     },
     "tile10": {
@@ -164,7 +164,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/10.png",
+      "source": "tiles/10.png",
       "verified": true
     },
     "tile11": {
@@ -184,7 +184,7 @@
       ],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/11.png",
+      "source": "tiles/11.png",
       "verified": true
     },
     "tile12": {
@@ -204,7 +204,7 @@
       ],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/12.png",
+      "source": "tiles/12.png",
       "verified": true
     },
     "tile13": {
@@ -224,7 +224,7 @@
       ],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/13.png",
+      "source": "tiles/13.png",
       "verified": true
     },
     "tile14": {
@@ -242,7 +242,7 @@
       "tags": [],
       "treasure": false,
       "ishole": true,
-      "source": "images/piece_png/14.png",
+      "source": "tiles/14.png",
       "verified": true
     },
     "tile21": {
@@ -260,7 +260,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/21.png",
+      "source": "tiles/21.png",
       "verified": true
     },
     "tile22": {
@@ -278,7 +278,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/22.png",
+      "source": "tiles/22.png",
       "verified": true
     },
     "boss": {
@@ -296,7 +296,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/18.png",
+      "source": "tiles/18.png",
       "verified": true,
       "back_image": 17,
       "default_star": 3,
@@ -317,7 +317,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/068.webp",
+      "source": "tiles/068.webp",
       "verified": true,
       "default_star": 2,
       "variable": true,
@@ -344,7 +344,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/069.webp",
+      "source": "tiles/069.webp",
       "verified": true,
       "default_star": 2,
       "variable": true
@@ -364,7 +364,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/070.webp",
+      "source": "tiles/070.webp",
       "verified": true,
       "default_star": 2,
       "variable": true
@@ -384,7 +384,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/071.webp",
+      "source": "tiles/071.webp",
       "verified": true,
       "default_star": 2,
       "variable": true
@@ -404,7 +404,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/072.webp",
+      "source": "tiles/072.webp",
       "verified": true,
       "default_star": 2,
       "variable": true
@@ -426,7 +426,7 @@
       ],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/073.webp",
+      "source": "tiles/073.webp",
       "verified": true,
       "default_star": 2,
       "variable": true
@@ -446,7 +446,7 @@
       "tags": [],
       "treasure": true,
       "ishole": false,
-      "source": "images/tts/074.webp",
+      "source": "tiles/074.webp",
       "verified": true,
       "default_star": 2,
       "variable": true
@@ -469,7 +469,7 @@
       ],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/075.webp",
+      "source": "tiles/075.webp",
       "verified": true,
       "default_star": 2,
       "variable": true
@@ -489,7 +489,7 @@
       "tags": [],
       "treasure": true,
       "ishole": false,
-      "source": "images/tts/076.webp",
+      "source": "tiles/076.webp",
       "verified": true,
       "default_star": 2,
       "variable": true
@@ -511,7 +511,7 @@
       ],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/077.webp",
+      "source": "tiles/077.webp",
       "verified": true,
       "default_star": 2,
       "variable": true
@@ -534,7 +534,7 @@
       ],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/078.webp",
+      "source": "tiles/078.webp",
       "verified": true,
       "default_star": 2,
       "variable": true
@@ -554,7 +554,7 @@
       "tags": [],
       "treasure": false,
       "ishole": true,
-      "source": "images/tts/079.webp",
+      "source": "tiles/079.webp",
       "verified": true,
       "default_star": 2,
       "variable": true
@@ -574,7 +574,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/080.webp",
+      "source": "tiles/080.webp",
       "verified": true,
       "default_star": 2,
       "variable": true
@@ -594,7 +594,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/081.webp",
+      "source": "tiles/081.webp",
       "verified": true,
       "default_star": 2,
       "variable": true
@@ -614,7 +614,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/082.webp",
+      "source": "tiles/082.webp",
       "verified": true,
       "default_star": 2,
       "variable": true
@@ -634,7 +634,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/258.webp",
+      "source": "tiles/258.webp",
       "verified": true,
       "default_star": 2,
       "variable": false,
@@ -655,7 +655,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/240.webp",
+      "source": "tiles/240.webp",
       "verified": true,
       "default_star": 4,
       "variable": false,
@@ -676,7 +676,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/tts/063.webp",
+      "source": "tiles/063.webp",
       "verified": true,
       "blocked": true
     }
@@ -685,7 +685,7 @@
     "1": {
       "id": 1,
       "image": 1,
-      "image_path": "images/piece_png/1.png",
+      "image_path": "tiles/1.png",
       "name": "迷宫板块1",
       "available": true,
       "unavailable_reason": "",
@@ -701,14 +701,14 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/1.png",
+      "source": "tiles/1.png",
       "verified": true,
       "tile": "tile1"
     },
     "2": {
       "id": 2,
       "image": 2,
-      "image_path": "images/piece_png/2.png",
+      "image_path": "tiles/2.png",
       "name": "板块扫描 2",
       "available": false,
       "unavailable_reason": "背面或其他首领难度图，不加入当前奖励表。"
@@ -716,7 +716,7 @@
     "3": {
       "id": 3,
       "image": 3,
-      "image_path": "images/piece_png/3.png",
+      "image_path": "tiles/3.png",
       "name": "迷宫板块3",
       "available": true,
       "unavailable_reason": "",
@@ -732,14 +732,14 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/3.png",
+      "source": "tiles/3.png",
       "verified": true,
       "tile": "tile3"
     },
     "4": {
       "id": 4,
       "image": 4,
-      "image_path": "images/piece_png/4.png",
+      "image_path": "tiles/4.png",
       "name": "迷宫板块4",
       "available": true,
       "unavailable_reason": "",
@@ -755,14 +755,14 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/4.png",
+      "source": "tiles/4.png",
       "verified": true,
       "tile": "tile4"
     },
     "5": {
       "id": 5,
       "image": 5,
-      "image_path": "images/piece_png/5.png",
+      "image_path": "tiles/5.png",
       "name": "迷宫板块5",
       "available": true,
       "unavailable_reason": "",
@@ -778,14 +778,14 @@
       "tags": [],
       "treasure": true,
       "ishole": false,
-      "source": "images/piece_png/5.png",
+      "source": "tiles/5.png",
       "verified": true,
       "tile": "tile5"
     },
     "6": {
       "id": 6,
       "image": 6,
-      "image_path": "images/piece_png/6.png",
+      "image_path": "tiles/6.png",
       "name": "迷宫板块6",
       "available": true,
       "unavailable_reason": "",
@@ -804,14 +804,14 @@
       ],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/6.png",
+      "source": "tiles/6.png",
       "verified": true,
       "tile": "tile6"
     },
     "7": {
       "id": 7,
       "image": 7,
-      "image_path": "images/piece_png/7.png",
+      "image_path": "tiles/7.png",
       "name": "迷宫板块7",
       "available": true,
       "unavailable_reason": "",
@@ -827,14 +827,14 @@
       "tags": [],
       "treasure": true,
       "ishole": false,
-      "source": "images/piece_png/7.png",
+      "source": "tiles/7.png",
       "verified": true,
       "tile": "tile7"
     },
     "8": {
       "id": 8,
       "image": 8,
-      "image_path": "images/piece_png/8.png",
+      "image_path": "tiles/8.png",
       "name": "迷宫板块8",
       "available": true,
       "unavailable_reason": "",
@@ -852,14 +852,14 @@
       ],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/8.png",
+      "source": "tiles/8.png",
       "verified": true,
       "tile": "tile8"
     },
     "9": {
       "id": 9,
       "image": 9,
-      "image_path": "images/piece_png/9.png",
+      "image_path": "tiles/9.png",
       "name": "迷宫板块9",
       "available": true,
       "unavailable_reason": "",
@@ -875,14 +875,14 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/9.png",
+      "source": "tiles/9.png",
       "verified": true,
       "tile": "tile9"
     },
     "10": {
       "id": 10,
       "image": 10,
-      "image_path": "images/piece_png/10.png",
+      "image_path": "tiles/10.png",
       "name": "迷宫板块10",
       "available": true,
       "unavailable_reason": "",
@@ -898,14 +898,14 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/10.png",
+      "source": "tiles/10.png",
       "verified": true,
       "tile": "tile10"
     },
     "11": {
       "id": 11,
       "image": 11,
-      "image_path": "images/piece_png/11.png",
+      "image_path": "tiles/11.png",
       "name": "迷宫板块11",
       "available": true,
       "unavailable_reason": "",
@@ -923,14 +923,14 @@
       ],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/11.png",
+      "source": "tiles/11.png",
       "verified": true,
       "tile": "tile11"
     },
     "12": {
       "id": 12,
       "image": 12,
-      "image_path": "images/piece_png/12.png",
+      "image_path": "tiles/12.png",
       "name": "迷宫板块12",
       "available": true,
       "unavailable_reason": "",
@@ -948,14 +948,14 @@
       ],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/12.png",
+      "source": "tiles/12.png",
       "verified": true,
       "tile": "tile12"
     },
     "13": {
       "id": 13,
       "image": 13,
-      "image_path": "images/piece_png/13.png",
+      "image_path": "tiles/13.png",
       "name": "迷宫板块13",
       "available": true,
       "unavailable_reason": "",
@@ -973,14 +973,14 @@
       ],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/13.png",
+      "source": "tiles/13.png",
       "verified": true,
       "tile": "tile13"
     },
     "14": {
       "id": 14,
       "image": 14,
-      "image_path": "images/piece_png/14.png",
+      "image_path": "tiles/14.png",
       "name": "深渊洞穴",
       "available": true,
       "unavailable_reason": "",
@@ -996,14 +996,14 @@
       "tags": [],
       "treasure": false,
       "ishole": true,
-      "source": "images/piece_png/14.png",
+      "source": "tiles/14.png",
       "verified": true,
       "tile": "tile14"
     },
     "15": {
       "id": 15,
       "image": 15,
-      "image_path": "images/piece_png/15.png",
+      "image_path": "tiles/15.png",
       "name": "板块扫描 15",
       "available": false,
       "unavailable_reason": "背面或其他首领难度图，不加入当前奖励表。"
@@ -1011,7 +1011,7 @@
     "16": {
       "id": 16,
       "image": 16,
-      "image_path": "images/piece_png/16.png",
+      "image_path": "tiles/16.png",
       "name": "板块扫描 16",
       "available": false,
       "unavailable_reason": "背面或其他首领难度图，不加入当前奖励表。"
@@ -1019,7 +1019,7 @@
     "17": {
       "id": 17,
       "image": 17,
-      "image_path": "images/piece_png/17.png",
+      "image_path": "tiles/17.png",
       "name": "板块扫描 17",
       "available": false,
       "unavailable_reason": "背面或其他首领难度图，不加入当前奖励表。"
@@ -1027,7 +1027,7 @@
     "18": {
       "id": 18,
       "image": 18,
-      "image_path": "images/piece_png/18.png",
+      "image_path": "tiles/18.png",
       "name": "迷宫首领",
       "available": true,
       "unavailable_reason": "",
@@ -1043,7 +1043,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/18.png",
+      "source": "tiles/18.png",
       "verified": true,
       "back_image": 17,
       "default_star": 3,
@@ -1052,7 +1052,7 @@
     "19": {
       "id": 19,
       "image": 19,
-      "image_path": "images/piece_png/19.png",
+      "image_path": "tiles/19.png",
       "name": "板块扫描 19",
       "available": false,
       "unavailable_reason": "背面或其他首领难度图，不加入当前奖励表。"
@@ -1060,7 +1060,7 @@
     "20": {
       "id": 20,
       "image": 20,
-      "image_path": "images/piece_png/20.png",
+      "image_path": "tiles/20.png",
       "name": "板块扫描 20",
       "available": false,
       "unavailable_reason": "背面或其他首领难度图，不加入当前奖励表。"
@@ -1068,7 +1068,7 @@
     "21": {
       "id": 21,
       "image": 21,
-      "image_path": "images/piece_png/21.png",
+      "image_path": "tiles/21.png",
       "name": "空白迷宫",
       "available": true,
       "unavailable_reason": "",
@@ -1084,14 +1084,14 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/21.png",
+      "source": "tiles/21.png",
       "verified": true,
       "tile": "tile21"
     },
     "22": {
       "id": 22,
       "image": 22,
-      "image_path": "images/piece_png/22.png",
+      "image_path": "tiles/22.png",
       "name": "迷宫板块22",
       "available": true,
       "unavailable_reason": "",
@@ -1107,7 +1107,7 @@
       "tags": [],
       "treasure": false,
       "ishole": false,
-      "source": "images/piece_png/22.png",
+      "source": "tiles/22.png",
       "verified": true,
       "tile": "tile22"
     }

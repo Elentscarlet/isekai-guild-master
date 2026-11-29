@@ -533,13 +533,15 @@ class RealEngineIntegrationTests(SocketCase):
         self.assertEqual(game['players'][0]['hero'], 'bai_white')
 
     def two_players(self):
-        server, host, guest = super().two_players()
-        self.research_snapshots = {}
-        for step in range(1,8):
-            for client in (host,guest):
-                client.send(dict(type='action',action=dict(type='draft_pick',draft_step=step,index=0)))
-            for client in (host,guest):
-                self.research_snapshots[client] = self.snapshot(client,lambda m:m['game'] and m['game'].get('draft_step',0)>step)
+        server = self.room()
+        host = self.joined(server, 'Host', host_token=server.host_token)
+        guest = self.joined(server, 'Guest')
+        initial = self.start(server, [host, guest])
+        self.assertEqual(initial['game']['phase'], 'research')
+        self.research_snapshots = {
+            host: initial,
+            guest: self.snapshot(guest, lambda m: m['game'] and m['game']['phase'] == 'research'),
+        }
         return server, host, guest
 
     def test_undo_is_authorized_by_seat_and_invalidated_by_other_player(self):

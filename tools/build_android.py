@@ -1,4 +1,4 @@
-"""Export the touch client and embed the shared offline rules in a signed APK."""
+﻿"""Export the touch client and embed the shared offline rules in a signed APK."""
 from pathlib import Path
 import argparse
 import json
@@ -11,7 +11,6 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / 'GuildMaster-Godot-src'
-PACK = ROOT / 'GuildMaster-Godot'
 SDK = Path(os.environ.get('ANDROID_SDK_ROOT', ROOT.parent / '.qa-runtime/android-sdk'))
 BUILD = Path(os.environ.get('GUILD_ANDROID_BUILD', Path.home() / '.codex/build/guild-android'))
 EDITOR = Path(os.environ.get('GODOT_BIN', ROOT.parent / '.qa-runtime/godot-sdk/editor/Godot_v4.7.2-stable_win64_console.exe'))
@@ -39,7 +38,7 @@ def main():
         with zipfile.ZipFile(ROOT.parent / '.qa-runtime/godot-sdk/templates/android_source.zip') as archive:
             archive.extractall(BUILD)
     subprocess.run([sys.executable, str(ROOT / 'tools/prepare_update.py')], check=True)
-    for path in (PACK / 'rules').glob('*.py'):
+    for path in (SRC / 'rules').glob('*.py'):
         shutil.copy2(path, SRC / 'rules' / path.name)
     # Generated template changes are recreated from these small, tracked inputs.
     with zipfile.ZipFile(ROOT.parent / '.qa-runtime/godot-sdk/templates/android_source.zip') as archive:
@@ -58,18 +57,18 @@ def main():
     shutil.copy2(ROOT / 'mobile/android/GuildOfflinePlugin.java', java)
     rules = BUILD / 'src/main/python'
     rules.mkdir(parents=True, exist_ok=True)
-    for path in (PACK / 'rules').glob('*.py'): shutil.copy2(path, rules / path.name)
+    for path in (SRC / 'rules').glob('*.py'): shutil.copy2(path, rules / path.name)
     shutil.copy2(ROOT / 'mobile/android/mobile_bridge.py', rules / 'mobile_bridge.py')
-    for path in (PACK / 'rules').glob('*.json'): shutil.copy2(path, rules / path.name)
+    for path in (SRC / 'rules').glob('*.json'): shutil.copy2(path, rules / path.name)
     (BUILD / 'local.properties').write_text('sdk.dir=' + SDK.as_posix() + '\n', 'utf-8')
     with zipfile.ZipFile(ROOT.parent / '.qa-runtime/godot-sdk/templates/android_source.zip') as archive:
         properties = archive.read('gradle.properties').decode()
     properties += '\nexport_enabled_abis=arm64-v8a|x86_64\nexport_package_name=cn.guildmaster.game\nexport_version_code=' + str(version_code) + '\nexport_version_name=' + version + '\nperform_signing=true\nperform_zipalign=true\ndoNotStrip=true\nandroid.suppressUnsupportedCompileSdk=36\norg.gradle.jvmargs=-Xmx4096m -Dfile.encoding=UTF-8\n'
     (BUILD / 'gradle.properties').write_text(properties, 'utf-8')
     # Reuse a single project signing identity across mobile rebuilds.
-    (BUILD / 'res/values/strings.xml').write_text('<resources><string name="godot_project_name_string" translatable="false">异世界公会长</string></resources>', 'utf-8')
+    (BUILD / 'res/values/strings.xml').write_text('<resources><string name="godot_project_name_string" translatable="false">寮備笘鐣屽叕浼氶暱</string></resources>', 'utf-8')
     for path in (BUILD / 'res').glob('values*/godot_project_name_string.xml'):
-        path.write_text('<resources><string name="godot_project_name_string" translatable="false">异世界公会长</string></resources>', 'utf-8')
+        path.write_text('<resources><string name="godot_project_name_string" translatable="false">寮備笘鐣屽叕浼氶暱</string></resources>', 'utf-8')
     (BUILD / 'res/values/strings.xml').unlink(missing_ok=True)
     from PIL import Image
     icon = Image.open(SRC / 'ui/app_icon.png').convert('RGBA')
@@ -83,9 +82,9 @@ def main():
         report = (ROOT / 'qa/android-export.log').read_text('utf-8')
         if 'SCRIPT ERROR' in report: raise RuntimeError(report[-4000:])
         with zipfile.ZipFile(export) as archive: archive.extractall(assets)
-        for path in (PACK / 'art').rglob('*'):
+        for path in (SRC / 'art').rglob('*'):
             if path.is_file() and path.suffix.lower() in ('.png', '.jpg', '.jpeg', '.webp'):
-                target = assets / 'art' / path.relative_to(PACK / 'art')
+                target = assets / 'art' / path.relative_to(SRC / 'art')
                 target.parent.mkdir(parents=True, exist_ok=True);shutil.copy2(path, target)
     print('Building Android APK with offline CPython', flush=True)
     run([str(BUILD / 'gradlew.bat'), '--project-dir', str(BUILD), '--no-daemon', '--console=plain', 'assembleStandardDebug'], ROOT / 'qa/android-gradle.log')
@@ -103,3 +102,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

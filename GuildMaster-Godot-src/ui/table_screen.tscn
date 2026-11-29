@@ -253,6 +253,22 @@ theme_override_styles/hover = ExtResource("6_paper_button_hover")
 theme_override_styles/disabled = ExtResource("7_paper_button_disabled")
 text = "离开"
 
+[node name="BtnTest" type="Button" parent="Header"]
+visible = false
+layout_mode = 0
+offset_left = 1472.0
+offset_top = 10.0
+offset_right = 1532.0
+offset_bottom = 59.0
+theme_override_colors/font_color = Color(0.203922, 0.192157, 0.2, 1)
+theme_override_fonts/font = ExtResource("3_SourceHanSansLite")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = ExtResource("4_paper_button_normal")
+theme_override_styles/pressed = ExtResource("5_paper_button_pressed")
+theme_override_styles/hover = ExtResource("6_paper_button_hover")
+theme_override_styles/disabled = ExtResource("7_paper_button_disabled")
+text = "测试"
+
 [node name="FlagRewards" type="Control" parent="Header"]
 layout_mode = 0
 offset_left = 1502.0

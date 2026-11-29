@@ -48,18 +48,18 @@ func _init():
 	portrait_sources = JSON.parse_string(FileAccess.get_file_as_string("res://data/portraits.json")).sources
 	_scan_tiles()
 
-# 所有迷宫板块统一放在 art/images/piece_png/<编号>.png；不再读 card_layouts.json。
+# 所有迷宫板块统一放在 art/tiles/<编号>.png；不再读 card_layouts.json。
 func _scan_tiles():
 	tile_ids.clear();tile_paths.clear()
 	var root = ProjectSettings.globalize_path("res://") if OS.has_feature("editor") else OS.get_executable_path().get_base_dir()
-	var access = DirAccess.open(root.path_join("art/images/piece_png"))
+	var access = DirAccess.open(root.path_join("art/tiles"))
 	if access == null: return
 	for file in access.get_files():
 		if file.get_extension().to_lower() != "png": continue
 		var number = file.get_basename()
 		if not number.is_valid_int(): continue
 		tile_ids[number] = true
-		tile_paths.append("images/piece_png/" + file)
+		tile_paths.append("tiles/" + file)
 
 func texture(source: String) -> Texture2D:
 	if source.is_empty(): return null
@@ -77,6 +77,8 @@ func texture(source: String) -> Texture2D:
 	var path = root.path_join("art").path_join(source)
 	if not FileAccess.file_exists(path) and source.begins_with("images/"):
 		path = root.path_join("art").path_join(source.trim_prefix("images/"))
+	if not FileAccess.file_exists(path) and source.get_extension().to_lower() == "webp":
+		path = root.path_join("art").path_join(source.get_basename() + ".png")
 	if not FileAccess.file_exists(path): return null
 	var bitmap = Image.load_from_file(path)
 	if bitmap == null or bitmap.is_empty(): return null
@@ -84,11 +86,13 @@ func texture(source: String) -> Texture2D:
 	return remember(source, result)
 
 func is_tile(source: String) -> bool:
-	if not (source.begins_with("images/piece_png/") or source.begins_with("images/tts/")): return false
-	return tile_ids.has(source.get_file().get_basename())
+	if not (source.begins_with("tiles/") or source.begins_with("images/tiles/") or source.begins_with("images/tts/") or source.begins_with("images/piece_png/")): return false
+	return true
 
 func tile_path(source: String) -> String:
-	return "images/piece_png/" + source.get_file().get_basename() + ".png"
+	var name = source.get_file()
+	if name.get_extension().is_empty(): name += ".png"
+	return "tiles/" + name
 
 func natural_size(source: String) -> Vector2:
 	if is_tile(source): return Vector2(750, 750)
@@ -120,7 +124,7 @@ func portrait_source(hero_key: String) -> String:
 	return str(portrait_sources.get(hero_key, ""))
 
 func portrait(hero_key: String, _affection: int = 0) -> Texture2D:
-	# Every print resolves to its character illustration under art/characters.
+	# Every print resolves to its character illustration under art/character_portraits.
 	return texture(portrait_source(hero_key))
 
 func portrait_bust(hero_key: String, affection: int = 0) -> Texture2D:
@@ -206,7 +210,7 @@ func tile_angle(source: String) -> float:
 var tile_pointy = {}
 var custom_tile_cache = {}
 
-# 统一板块素材：art/images/piece_png/<编号>.png。
+# 统一板块素材：art/tiles/<编号>.png。
 # 自动去透明边、居中、识别尖顶/平顶；绘制角度由 tile_angle() 返回。
 func _custom_tile_image(path: String) -> Image:
 	if custom_tile_cache.has(path): return custom_tile_cache[path]

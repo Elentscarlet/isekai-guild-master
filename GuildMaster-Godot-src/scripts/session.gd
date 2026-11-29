@@ -330,6 +330,12 @@ func can_choose() -> bool:
 func can_free_action() -> bool:
 	return not game.is_empty() and game.get("phase", "") not in ["finished", "draft", "face"] and role == "player" and active and synchronized and room_connected
 
+func shows_test_tools() -> bool:
+	return role == "player" and game.get("options", {}).get("test_mode", false) and game.get("phase", "") in ["research", "action", "final"]
+
+func can_use_test_tools() -> bool:
+	return shows_test_tools() and can_free_action() and not me().is_empty() and not me().get("withdrawn", false) and game.get("pending") == null and not room.get("paused", false)
+
 func reconnect():
 	if local_mode: return
 	var restore = {"type": "enter_room", "room_id": room_id, "password": password, "role": role, "resume_token": resume_token}

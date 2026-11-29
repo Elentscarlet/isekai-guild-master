@@ -1,8 +1,8 @@
-"""Convert the full-size character illustrations into packaged portrait art.
+"""Convert the full-size character illustrations into source portrait art.
 
-Source illustrations live in ``GuildMaster-Godot-src/art/characters`` (very large
+Source illustrations live in ``GuildMaster-Godot-src/art/character_portraits`` (very large
 PNG, excluded from the repository).  The game loads portraits through
-``data/portraits.json`` from ``art/characters`` in the packaged client, so this
+``data/portraits.json`` from ``art/character_portraits`` in the source tree, so this
 script halves the working resolution and re-encodes every illustration as WebP.
 """
 from pathlib import Path
@@ -10,8 +10,8 @@ import sys
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = ROOT / 'GuildMaster-Godot-src/art/characters'
-PACK = ROOT / 'GuildMaster-Godot/art/characters'
+PACK = ROOT / 'GuildMaster-Godot-src/art/portraits'
+SRC = PACK
 SIZE = (1080, 1920)
 QUALITY = 86
 # The supplied illustration for Ayaka carries a stray trailing underscore.
@@ -40,3 +40,4 @@ def main():
 
 if __name__ == '__main__':
     sys.exit(main())
+

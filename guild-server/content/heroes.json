@@ -53,9 +53,9 @@
       },
       "verified": true,
       "source": [
-        "images/new_art/841615.webp",
-        "images/new_art/841616.webp",
-        "images/new_art/841617.webp"
+        "character_cards/841615.webp",
+        "character_cards/841616.webp",
+        "character_cards/841617.webp"
       ],
       "character": "bai",
       "variant": "white",
@@ -101,9 +101,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/843417.webp",
-        "images/new_art/843416.webp",
-        "images/new_art/843415.webp"
+        "character_cards/843417.webp",
+        "character_cards/843416.webp",
+        "character_cards/843415.webp"
       ],
       "character": "bai",
       "variant": "black",
@@ -157,9 +157,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/841603.webp",
-        "images/new_art/841604.webp",
-        "images/new_art/841605.webp"
+        "character_cards/841603.webp",
+        "character_cards/841604.webp",
+        "character_cards/841605.webp"
       ],
       "character": "hainie",
       "variant": "white",
@@ -205,9 +205,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/843411.webp",
-        "images/new_art/843410.webp",
-        "images/new_art/843409.webp"
+        "character_cards/843411.webp",
+        "character_cards/843410.webp",
+        "character_cards/843409.webp"
       ],
       "initial_development": "cards",
       "character": "hainie",
@@ -270,9 +270,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/841606.webp",
-        "images/new_art/841607.webp",
-        "images/new_art/841608.webp"
+        "character_cards/841606.webp",
+        "character_cards/841607.webp",
+        "character_cards/841608.webp"
       ],
       "triggers": [
         {
@@ -332,9 +332,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/841612.webp",
-        "images/new_art/841613.webp",
-        "images/new_art/841614.webp"
+        "character_cards/841612.webp",
+        "character_cards/841613.webp",
+        "character_cards/841614.webp"
       ],
       "triggers": [
         {
@@ -394,9 +394,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/841609.webp",
-        "images/new_art/841610.webp",
-        "images/new_art/841611.webp"
+        "character_cards/841609.webp",
+        "character_cards/841610.webp",
+        "character_cards/841611.webp"
       ],
       "requires_dlc": [],
       "character": "shion",
@@ -445,9 +445,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/841600.webp",
-        "images/new_art/841601.webp",
-        "images/new_art/841602.webp"
+        "character_cards/841600.webp",
+        "character_cards/841601.webp",
+        "character_cards/841602.webp"
       ],
       "triggers": [
         {
@@ -1028,9 +1028,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/847502.webp",
-        "images/new_art/847501.webp",
-        "images/new_art/847500.webp"
+        "character_cards/847502.webp",
+        "character_cards/847501.webp",
+        "character_cards/847500.webp"
       ],
       "requires_dlc": [],
       "character": "elu",
@@ -1091,9 +1091,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/847511.webp",
-        "images/new_art/847510.webp",
-        "images/new_art/847509.webp"
+        "character_cards/847511.webp",
+        "character_cards/847510.webp",
+        "character_cards/847509.webp"
       ],
       "initial_special": "絲卡蒂傭兵團",
       "requires_dlc": [],
@@ -1138,9 +1138,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/847508.webp",
-        "images/new_art/847507.webp",
-        "images/new_art/847506.webp"
+        "character_cards/847508.webp",
+        "character_cards/847507.webp",
+        "character_cards/847506.webp"
       ],
       "flash": 1,
       "requires_dlc": [],
@@ -1197,9 +1197,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/847505.webp",
-        "images/new_art/847504.webp",
-        "images/new_art/847503.webp"
+        "character_cards/847505.webp",
+        "character_cards/847504.webp",
+        "character_cards/847503.webp"
       ],
       "triggers": [],
       "requires_dlc": [],
@@ -1255,9 +1255,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/847517.webp",
-        "images/new_art/847516.webp",
-        "images/new_art/847515.webp"
+        "character_cards/847517.webp",
+        "character_cards/847516.webp",
+        "character_cards/847515.webp"
       ],
       "initial_steps": [
         {
@@ -1320,9 +1320,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/847514.webp",
-        "images/new_art/847513.webp",
-        "images/new_art/847512.webp"
+        "character_cards/847514.webp",
+        "character_cards/847513.webp",
+        "character_cards/847512.webp"
       ],
       "initial_steps": [
         {
@@ -1375,9 +1375,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/843420.webp",
-        "images/new_art/843419.webp",
-        "images/new_art/843418.webp"
+        "character_cards/843420.webp",
+        "character_cards/843419.webp",
+        "character_cards/843418.webp"
       ],
       "initial_steps": [
         {
@@ -1430,9 +1430,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/843414.webp",
-        "images/new_art/843413.webp",
-        "images/new_art/843412.webp"
+        "character_cards/843414.webp",
+        "character_cards/843413.webp",
+        "character_cards/843412.webp"
       ],
       "triggers": [
         {
@@ -1484,9 +1484,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/843405.webp",
-        "images/new_art/843404.webp",
-        "images/new_art/843403.webp"
+        "character_cards/843405.webp",
+        "character_cards/843404.webp",
+        "character_cards/843403.webp"
       ],
       "triggers": [
         {
@@ -1543,9 +1543,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/843408.webp",
-        "images/new_art/843407.webp",
-        "images/new_art/843406.webp"
+        "character_cards/843408.webp",
+        "character_cards/843407.webp",
+        "character_cards/843406.webp"
       ],
       "requires_dlc": [],
       "character": "alicia",
@@ -1731,9 +1731,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/843402.webp",
-        "images/new_art/843401.webp",
-        "images/new_art/843400.webp"
+        "character_cards/843402.webp",
+        "character_cards/843401.webp",
+        "character_cards/843400.webp"
       ],
       "character": "ruby",
       "variant": "black",
@@ -1776,9 +1776,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "images/new_art/847520.webp",
-        "images/new_art/847519.webp",
-        "images/new_art/847518.webp"
+        "character_cards/847520.webp",
+        "character_cards/847519.webp",
+        "character_cards/847518.webp"
       ],
       "character": "peria",
       "variant": "black",
@@ -1832,7 +1832,7 @@
         "tts_143_5",
         "tts_143_10"
       ],
-      "portrait": "images/tts/165.webp",
+      "portrait": "character_cards/165.webp",
       "available": true,
       "character": "vee",
       "variant": "white",
@@ -1887,7 +1887,7 @@
         "tts_143_6",
         "tts_143_11"
       ],
-      "portrait": "images/tts/163.webp",
+      "portrait": "character_cards/163.webp",
       "available": true,
       "character": "olivia",
       "variant": "white",
@@ -1946,7 +1946,7 @@
         "tts_143_7",
         "tts_143_12"
       ],
-      "portrait": "images/tts/161.webp",
+      "portrait": "character_cards/161.webp",
       "available": true,
       "character": "chris",
       "variant": "white",
@@ -2002,7 +2002,7 @@
         "tts_143_13"
       ],
       "private_deck": 10,
-      "portrait": "images/tts/159.webp",
+      "portrait": "character_cards/159.webp",
       "available": true,
       "character": "shuri",
       "variant": "white",
@@ -2060,7 +2060,7 @@
         "tts_143_14"
       ],
       "initial_special": "聖女的遺痕",
-      "portrait": "images/tts/157.webp",
+      "portrait": "character_cards/157.webp",
       "available": true,
       "character": "macaron",
       "variant": "white",
@@ -2107,7 +2107,7 @@
         "tts_143_20",
         "tts_143_25"
       ],
-      "portrait": "images/tts/155.webp",
+      "portrait": "character_cards/155.webp",
       "available": true,
       "character": "sif",
       "variant": "white",
@@ -2161,7 +2161,7 @@
         "tts_143_21",
         "tts_143_26"
       ],
-      "portrait": "images/tts/153.webp",
+      "portrait": "character_cards/153.webp",
       "available": true,
       "character": "frida",
       "variant": "white",
@@ -2226,7 +2226,7 @@
         "tts_143_27"
       ],
       "private_deck": 5,
-      "portrait": "images/tts/151.webp",
+      "portrait": "character_cards/151.webp",
       "available": true,
       "character": "bell",
       "variant": "white",
@@ -2275,7 +2275,7 @@
         "tts_143_23",
         "tts_143_28"
       ],
-      "portrait": "images/tts/149.webp",
+      "portrait": "character_cards/149.webp",
       "available": true,
       "character": "horn",
       "variant": "white",
@@ -2331,7 +2331,7 @@
         "tts_143_29"
       ],
       "initial_development": "territory",
-      "portrait": "images/tts/147.webp",
+      "portrait": "character_cards/147.webp",
       "available": true,
       "character": "marta",
       "variant": "white",
@@ -2393,7 +2393,7 @@
         "tts_144_5",
         "tts_144_0"
       ],
-      "portrait": "images/tts/166.webp",
+      "portrait": "character_cards/166.webp",
       "available": true,
       "character": "vee",
       "variant": "black",
@@ -2457,7 +2457,7 @@
         "tts_144_1"
       ],
       "special_adventurer": true,
-      "portrait": "images/tts/164.webp",
+      "portrait": "character_cards/164.webp",
       "available": true,
       "character": "olivia",
       "variant": "black",
@@ -2511,7 +2511,7 @@
         "tts_144_7",
         "tts_144_2"
       ],
-      "portrait": "images/tts/162.webp",
+      "portrait": "character_cards/162.webp",
       "available": true,
       "character": "chris",
       "variant": "black",
@@ -2572,7 +2572,7 @@
         "tts_144_8",
         "tts_144_3"
       ],
-      "portrait": "images/tts/160.webp",
+      "portrait": "character_cards/160.webp",
       "available": true,
       "character": "shuri",
       "variant": "black",
@@ -2646,7 +2646,7 @@
           "count": 2
         }
       ],
-      "portrait": "images/tts/158.webp",
+      "portrait": "character_cards/158.webp",
       "available": true,
       "character": "macaron",
       "variant": "black",
@@ -2721,7 +2721,7 @@
         "tts_144_20",
         "tts_144_15"
       ],
-      "portrait": "images/tts/156.webp",
+      "portrait": "character_cards/156.webp",
       "available": true,
       "character": "sif",
       "variant": "black",
@@ -2776,7 +2776,7 @@
         "tts_144_21",
         "tts_144_16"
       ],
-      "portrait": "images/tts/154.webp",
+      "portrait": "character_cards/154.webp",
       "available": true,
       "character": "frida",
       "variant": "black",
@@ -2841,7 +2841,7 @@
         "tts_144_22",
         "tts_144_17"
       ],
-      "portrait": "images/tts/152.webp",
+      "portrait": "character_cards/152.webp",
       "available": true,
       "character": "bell",
       "variant": "black",
@@ -2894,7 +2894,7 @@
         "tts_144_23",
         "tts_144_18"
       ],
-      "portrait": "images/tts/150.webp",
+      "portrait": "character_cards/150.webp",
       "available": true,
       "character": "horn",
       "variant": "black",
@@ -2950,7 +2950,7 @@
         "tts_144_24",
         "tts_144_19"
       ],
-      "portrait": "images/tts/148.webp",
+      "portrait": "character_cards/148.webp",
       "available": true,
       "character": "marta",
       "variant": "black",
@@ -3011,9 +3011,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/sif_revised_white_1.webp",
-        "supplied/sif_revised_white_2.webp",
-        "supplied/sif_revised_white_3.webp"
+        "character_cards/sif_revised_white_1.webp",
+        "character_cards/sif_revised_white_2.webp",
+        "character_cards/sif_revised_white_3.webp"
       ],
       "character": "sif_revised",
       "variant": "white",
@@ -3082,9 +3082,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/sif_revised_black_1.webp",
-        "supplied/sif_revised_black_2.webp",
-        "supplied/sif_revised_black_3.webp"
+        "character_cards/sif_revised_black_1.webp",
+        "character_cards/sif_revised_black_2.webp",
+        "character_cards/sif_revised_black_3.webp"
       ],
       "character": "sif_revised",
       "variant": "black",
@@ -3142,9 +3142,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/frida_revised_white_1.webp",
-        "supplied/frida_revised_white_2.webp",
-        "supplied/frida_revised_white_3.webp"
+        "character_cards/frida_revised_white_1.webp",
+        "character_cards/frida_revised_white_2.webp",
+        "character_cards/frida_revised_white_3.webp"
       ],
       "character": "frida_revised",
       "variant": "white",
@@ -3196,9 +3196,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/frida_revised_black_1.webp",
-        "supplied/frida_revised_black_2.webp",
-        "supplied/frida_revised_black_3.webp"
+        "character_cards/frida_revised_black_1.webp",
+        "character_cards/frida_revised_black_2.webp",
+        "character_cards/frida_revised_black_3.webp"
       ],
       "character": "frida_revised",
       "variant": "black",
@@ -3275,9 +3275,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/bell_revised_white_1.webp",
-        "supplied/bell_revised_white_2.webp",
-        "supplied/bell_revised_white_3.webp"
+        "character_cards/bell_revised_white_1.webp",
+        "character_cards/bell_revised_white_2.webp",
+        "character_cards/bell_revised_white_3.webp"
       ],
       "character": "bell_revised",
       "variant": "white",
@@ -3339,9 +3339,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/bell_revised_black_1.webp",
-        "supplied/bell_revised_black_2.webp",
-        "supplied/bell_revised_black_3.webp"
+        "character_cards/bell_revised_black_1.webp",
+        "character_cards/bell_revised_black_2.webp",
+        "character_cards/bell_revised_black_3.webp"
       ],
       "initial_steps": [
         {
@@ -3405,9 +3405,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/marta_revised_white_1.webp",
-        "supplied/marta_revised_white_2.webp",
-        "supplied/marta_revised_white_3.webp"
+        "character_cards/marta_revised_white_1.webp",
+        "character_cards/marta_revised_white_2.webp",
+        "character_cards/marta_revised_white_3.webp"
       ],
       "initial_special": "懒散生活",
       "initial_steps": [
@@ -3474,9 +3474,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/marta_revised_black_1.webp",
-        "supplied/marta_revised_black_2.webp",
-        "supplied/marta_revised_black_3.webp"
+        "character_cards/marta_revised_black_1.webp",
+        "character_cards/marta_revised_black_2.webp",
+        "character_cards/marta_revised_black_3.webp"
       ],
       "character": "marta_revised",
       "variant": "black",
@@ -3542,9 +3542,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/horn_revised_white_1.webp",
-        "supplied/horn_revised_white_2.webp",
-        "supplied/horn_revised_white_3.webp"
+        "character_cards/horn_revised_white_1.webp",
+        "character_cards/horn_revised_white_2.webp",
+        "character_cards/horn_revised_white_3.webp"
       ],
       "character": "horn_revised",
       "variant": "white",
@@ -3610,9 +3610,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/horn_five_white_1.webp",
-        "supplied/horn_five_white_2.webp",
-        "supplied/horn_five_white_3.webp"
+        "character_cards/horn_five_white_1.webp",
+        "character_cards/horn_five_white_2.webp",
+        "character_cards/horn_five_white_3.webp"
       ],
       "character": "horn_five",
       "variant": "white",
@@ -3671,9 +3671,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/horn_revised_black_1.webp",
-        "supplied/horn_revised_black_2.webp",
-        "supplied/horn_revised_black_3.webp"
+        "character_cards/horn_revised_black_1.webp",
+        "character_cards/horn_revised_black_2.webp",
+        "character_cards/horn_revised_black_3.webp"
       ],
       "initial_steps": [
         {
@@ -3926,7 +3926,7 @@
     "1": {
       "id": 1,
       "image": 1,
-      "image_path": "images/new_art/841605.webp",
+      "image_path": "event_cards/841605.webp",
       "name": "海涅",
       "available": true,
       "verified": true,
@@ -3941,7 +3941,7 @@
     "2": {
       "id": 2,
       "image": 2,
-      "image_path": "images/new_art/841604.webp",
+      "image_path": "event_cards/841604.webp",
       "name": "海涅",
       "available": true,
       "verified": true,
@@ -3956,7 +3956,7 @@
     "3": {
       "id": 3,
       "image": 3,
-      "image_path": "images/new_art/841603.webp",
+      "image_path": "event_cards/841603.webp",
       "name": "海涅",
       "available": true,
       "verified": true,
@@ -3971,7 +3971,7 @@
     "4": {
       "id": 4,
       "image": 4,
-      "image_path": "images/new_art/841617.webp",
+      "image_path": "event_cards/841617.webp",
       "name": "白",
       "available": true,
       "verified": true,
@@ -3986,7 +3986,7 @@
     "5": {
       "id": 5,
       "image": 5,
-      "image_path": "images/new_art/841616.webp",
+      "image_path": "event_cards/841616.webp",
       "name": "白",
       "available": true,
       "verified": true,
@@ -4001,7 +4001,7 @@
     "6": {
       "id": 6,
       "image": 6,
-      "image_path": "images/new_art/841615.webp",
+      "image_path": "event_cards/841615.webp",
       "name": "白",
       "available": true,
       "verified": true,
@@ -4016,7 +4016,7 @@
     "7": {
       "id": 7,
       "image": 7,
-      "image_path": "images/new_art/841608.webp",
+      "image_path": "event_cards/841608.webp",
       "name": "米夏",
       "available": true,
       "verified": true,
@@ -4031,7 +4031,7 @@
     "8": {
       "id": 8,
       "image": 8,
-      "image_path": "images/new_art/841607.webp",
+      "image_path": "event_cards/841607.webp",
       "name": "米夏",
       "available": true,
       "verified": true,
@@ -4046,7 +4046,7 @@
     "9": {
       "id": 9,
       "image": 9,
-      "image_path": "images/new_art/841606.webp",
+      "image_path": "event_cards/841606.webp",
       "name": "米夏",
       "available": true,
       "verified": true,
@@ -4061,7 +4061,7 @@
     "10": {
       "id": 10,
       "image": 10,
-      "image_path": "images/new_art/841614.webp",
+      "image_path": "event_cards/841614.webp",
       "name": "索菲亚",
       "available": true,
       "verified": true,
@@ -4076,7 +4076,7 @@
     "11": {
       "id": 11,
       "image": 11,
-      "image_path": "images/new_art/841613.webp",
+      "image_path": "event_cards/841613.webp",
       "name": "索菲亚",
       "available": true,
       "verified": true,
@@ -4091,7 +4091,7 @@
     "12": {
       "id": 12,
       "image": 12,
-      "image_path": "images/new_art/841612.webp",
+      "image_path": "event_cards/841612.webp",
       "name": "索菲亚",
       "available": true,
       "verified": true,
@@ -4106,7 +4106,7 @@
     "13": {
       "id": 13,
       "image": 13,
-      "image_path": "images/new_art/841611.webp",
+      "image_path": "event_cards/841611.webp",
       "name": "诗音",
       "available": true,
       "verified": true,
@@ -4121,7 +4121,7 @@
     "14": {
       "id": 14,
       "image": 14,
-      "image_path": "images/new_art/841610.webp",
+      "image_path": "event_cards/841610.webp",
       "name": "诗音",
       "available": true,
       "verified": true,
@@ -4136,7 +4136,7 @@
     "15": {
       "id": 15,
       "image": 15,
-      "image_path": "images/new_art/841609.webp",
+      "image_path": "event_cards/841609.webp",
       "name": "诗音",
       "available": true,
       "verified": true,
@@ -4151,7 +4151,7 @@
     "16": {
       "id": 16,
       "image": 16,
-      "image_path": "images/new_art/841602.webp",
+      "image_path": "event_cards/841602.webp",
       "name": "艾莉西亚",
       "available": true,
       "verified": true,
@@ -4166,7 +4166,7 @@
     "17": {
       "id": 17,
       "image": 17,
-      "image_path": "images/new_art/841601.webp",
+      "image_path": "event_cards/841601.webp",
       "name": "艾莉西亚",
       "available": true,
       "verified": true,
@@ -4181,7 +4181,7 @@
     "18": {
       "id": 18,
       "image": 18,
-      "image_path": "images/new_art/841600.webp",
+      "image_path": "event_cards/841600.webp",
       "name": "艾莉西亚",
       "available": true,
       "verified": true,
@@ -4196,7 +4196,7 @@
     "25": {
       "id": 25,
       "image": 25,
-      "image_path": "tts_186_11",
+      "image_path": "character_cards/186.webp",
       "name": "丝卡迪",
       "available": true,
       "verified": true,
@@ -4210,7 +4210,7 @@
     "26": {
       "id": 26,
       "image": 26,
-      "image_path": "tts_186_10",
+      "image_path": "character_cards/186.webp",
       "name": "丝卡迪",
       "available": true,
       "verified": true,
@@ -4224,7 +4224,7 @@
     "27": {
       "id": 27,
       "image": 27,
-      "image_path": "tts_186_9",
+      "image_path": "character_cards/186.webp",
       "name": "丝卡迪",
       "available": true,
       "verified": true,
@@ -4238,7 +4238,7 @@
     "28": {
       "id": 28,
       "image": 28,
-      "image_path": "tts_188_2",
+      "image_path": "character_cards/188.webp",
       "name": "露比",
       "available": true,
       "verified": true,
@@ -4252,7 +4252,7 @@
     "29": {
       "id": 29,
       "image": 29,
-      "image_path": "tts_188_1",
+      "image_path": "character_cards/188.webp",
       "name": "露比",
       "available": true,
       "verified": true,
@@ -4266,7 +4266,7 @@
     "30": {
       "id": 30,
       "image": 30,
-      "image_path": "tts_188_0",
+      "image_path": "character_cards/188.webp",
       "name": "露比",
       "available": true,
       "verified": true,
@@ -4280,7 +4280,7 @@
     "31": {
       "id": 31,
       "image": 31,
-      "image_path": "tts_186_20",
+      "image_path": "character_cards/186.webp",
       "name": "皮耶利亚",
       "available": true,
       "verified": true,
@@ -4294,7 +4294,7 @@
     "32": {
       "id": 32,
       "image": 32,
-      "image_path": "tts_186_19",
+      "image_path": "character_cards/186.webp",
       "name": "皮耶利亚",
       "available": true,
       "verified": true,
@@ -4308,7 +4308,7 @@
     "33": {
       "id": 33,
       "image": 33,
-      "image_path": "tts_186_18",
+      "image_path": "character_cards/186.webp",
       "name": "皮耶利亚",
       "available": true,
       "verified": true,
@@ -4322,7 +4322,7 @@
     "37": {
       "id": 37,
       "image": 37,
-      "image_path": "tts_186_8",
+      "image_path": "character_cards/186.webp",
       "name": "绫香",
       "available": true,
       "verified": true,
@@ -4336,7 +4336,7 @@
     "38": {
       "id": 38,
       "image": 38,
-      "image_path": "tts_186_7",
+      "image_path": "character_cards/186.webp",
       "name": "绫香",
       "available": true,
       "verified": true,
@@ -4350,7 +4350,7 @@
     "39": {
       "id": 39,
       "image": 39,
-      "image_path": "tts_186_6",
+      "image_path": "character_cards/186.webp",
       "name": "绫香",
       "available": true,
       "verified": true,
@@ -4364,7 +4364,7 @@
     "40": {
       "id": 40,
       "image": 40,
-      "image_path": "tts_186_5",
+      "image_path": "character_cards/186.webp",
       "name": "艾露",
       "available": true,
       "verified": true,
@@ -4378,7 +4378,7 @@
     "41": {
       "id": 41,
       "image": 41,
-      "image_path": "tts_186_4",
+      "image_path": "character_cards/186.webp",
       "name": "艾露",
       "available": true,
       "verified": true,
@@ -4392,7 +4392,7 @@
     "42": {
       "id": 42,
       "image": 42,
-      "image_path": "tts_186_3",
+      "image_path": "character_cards/186.webp",
       "name": "艾露",
       "available": true,
       "verified": true,
@@ -4406,7 +4406,7 @@
     "49": {
       "id": 49,
       "image": 49,
-      "image_path": "images/new_art/847502.webp",
+      "image_path": "character_cards/847502.webp",
       "name": "艾露",
       "available": false,
       "verified": true,
@@ -4421,7 +4421,7 @@
     "50": {
       "id": 50,
       "image": 50,
-      "image_path": "images/new_art/847501.webp",
+      "image_path": "character_cards/847501.webp",
       "name": "艾露",
       "available": false,
       "verified": true,
@@ -4436,7 +4436,7 @@
     "51": {
       "id": 51,
       "image": 51,
-      "image_path": "images/new_art/847500.webp",
+      "image_path": "character_cards/847500.webp",
       "name": "艾露",
       "available": false,
       "verified": true,
@@ -4451,7 +4451,7 @@
     "52": {
       "id": 52,
       "image": 52,
-      "image_path": "images/new_art/847511.webp",
+      "image_path": "event_cards/847511.webp",
       "name": "丝卡迪",
       "available": true,
       "verified": true,
@@ -4466,7 +4466,7 @@
     "53": {
       "id": 53,
       "image": 53,
-      "image_path": "images/new_art/847510.webp",
+      "image_path": "event_cards/847510.webp",
       "name": "丝卡迪",
       "available": true,
       "verified": true,
@@ -4481,7 +4481,7 @@
     "54": {
       "id": 54,
       "image": 54,
-      "image_path": "images/new_art/847509.webp",
+      "image_path": "event_cards/847509.webp",
       "name": "丝卡迪",
       "available": true,
       "verified": true,
@@ -4496,7 +4496,7 @@
     "55": {
       "id": 55,
       "image": 55,
-      "image_path": "images/new_art/847508.webp",
+      "image_path": "event_cards/847508.webp",
       "name": "绫香",
       "available": true,
       "verified": true,
@@ -4511,7 +4511,7 @@
     "56": {
       "id": 56,
       "image": 56,
-      "image_path": "images/new_art/847507.webp",
+      "image_path": "event_cards/847507.webp",
       "name": "绫香",
       "available": true,
       "verified": true,
@@ -4526,7 +4526,7 @@
     "57": {
       "id": 57,
       "image": 57,
-      "image_path": "images/new_art/847506.webp",
+      "image_path": "event_cards/847506.webp",
       "name": "绫香",
       "available": true,
       "verified": true,
@@ -4541,7 +4541,7 @@
     "58": {
       "id": 58,
       "image": 58,
-      "image_path": "images/new_art/847505.webp",
+      "image_path": "event_cards/847505.webp",
       "name": "艾露",
       "available": true,
       "verified": true,
@@ -4556,7 +4556,7 @@
     "59": {
       "id": 59,
       "image": 59,
-      "image_path": "images/new_art/847504.webp",
+      "image_path": "event_cards/847504.webp",
       "name": "艾露",
       "available": true,
       "verified": true,
@@ -4571,7 +4571,7 @@
     "60": {
       "id": 60,
       "image": 60,
-      "image_path": "images/new_art/847503.webp",
+      "image_path": "event_cards/847503.webp",
       "name": "艾露",
       "available": true,
       "verified": true,
@@ -4586,7 +4586,7 @@
     "64": {
       "id": 64,
       "image": 64,
-      "image_path": "images/new_art/847517.webp",
+      "image_path": "event_cards/847517.webp",
       "name": "梅莉莎",
       "available": true,
       "verified": true,
@@ -4601,7 +4601,7 @@
     "65": {
       "id": 65,
       "image": 65,
-      "image_path": "images/new_art/847516.webp",
+      "image_path": "event_cards/847516.webp",
       "name": "梅莉莎",
       "available": true,
       "verified": true,
@@ -4616,7 +4616,7 @@
     "66": {
       "id": 66,
       "image": 66,
-      "image_path": "images/new_art/847515.webp",
+      "image_path": "event_cards/847515.webp",
       "name": "梅莉莎",
       "available": true,
       "verified": true,
@@ -4631,7 +4631,7 @@
     "67": {
       "id": 67,
       "image": 67,
-      "image_path": "images/new_art/847514.webp",
+      "image_path": "event_cards/847514.webp",
       "name": "赛莲",
       "available": true,
       "verified": true,
@@ -4646,7 +4646,7 @@
     "68": {
       "id": 68,
       "image": 68,
-      "image_path": "images/new_art/847513.webp",
+      "image_path": "event_cards/847513.webp",
       "name": "赛莲",
       "available": true,
       "verified": true,
@@ -4661,7 +4661,7 @@
     "69": {
       "id": 69,
       "image": 69,
-      "image_path": "images/new_art/847512.webp",
+      "image_path": "event_cards/847512.webp",
       "name": "赛莲",
       "available": true,
       "verified": true,
@@ -4676,7 +4676,7 @@
     "73": {
       "id": 73,
       "image": 73,
-      "image_path": "images/new_art/843411.webp",
+      "image_path": "event_cards/843411.webp",
       "name": "海涅",
       "available": true,
       "verified": true,
@@ -4691,7 +4691,7 @@
     "74": {
       "id": 74,
       "image": 74,
-      "image_path": "images/new_art/843410.webp",
+      "image_path": "event_cards/843410.webp",
       "name": "海涅",
       "available": true,
       "verified": true,
@@ -4706,7 +4706,7 @@
     "75": {
       "id": 75,
       "image": 75,
-      "image_path": "images/new_art/843409.webp",
+      "image_path": "event_cards/843409.webp",
       "name": "海涅",
       "available": true,
       "verified": true,
@@ -4721,7 +4721,7 @@
     "76": {
       "id": 76,
       "image": 76,
-      "image_path": "images/new_art/843417.webp",
+      "image_path": "event_cards/843417.webp",
       "name": "白",
       "available": true,
       "verified": true,
@@ -4736,7 +4736,7 @@
     "77": {
       "id": 77,
       "image": 77,
-      "image_path": "images/new_art/843416.webp",
+      "image_path": "event_cards/843416.webp",
       "name": "白",
       "available": true,
       "verified": true,
@@ -4751,7 +4751,7 @@
     "78": {
       "id": 78,
       "image": 78,
-      "image_path": "images/new_art/843415.webp",
+      "image_path": "event_cards/843415.webp",
       "name": "白",
       "available": true,
       "verified": true,
@@ -4766,7 +4766,7 @@
     "79": {
       "id": 79,
       "image": 79,
-      "image_path": "images/new_art/843420.webp",
+      "image_path": "event_cards/843420.webp",
       "name": "米夏",
       "available": true,
       "verified": true,
@@ -4781,7 +4781,7 @@
     "80": {
       "id": 80,
       "image": 80,
-      "image_path": "images/new_art/843419.webp",
+      "image_path": "event_cards/843419.webp",
       "name": "米夏",
       "available": true,
       "verified": true,
@@ -4796,7 +4796,7 @@
     "81": {
       "id": 81,
       "image": 81,
-      "image_path": "images/new_art/843418.webp",
+      "image_path": "event_cards/843418.webp",
       "name": "米夏",
       "available": true,
       "verified": true,
@@ -4811,7 +4811,7 @@
     "82": {
       "id": 82,
       "image": 82,
-      "image_path": "images/new_art/843414.webp",
+      "image_path": "event_cards/843414.webp",
       "name": "索菲亚",
       "available": true,
       "verified": true,
@@ -4826,7 +4826,7 @@
     "83": {
       "id": 83,
       "image": 83,
-      "image_path": "images/new_art/843413.webp",
+      "image_path": "event_cards/843413.webp",
       "name": "索菲亚",
       "available": true,
       "verified": true,
@@ -4841,7 +4841,7 @@
     "84": {
       "id": 84,
       "image": 84,
-      "image_path": "images/new_art/843412.webp",
+      "image_path": "event_cards/843412.webp",
       "name": "索菲亚",
       "available": true,
       "verified": true,
@@ -4856,7 +4856,7 @@
     "85": {
       "id": 85,
       "image": 85,
-      "image_path": "images/new_art/843405.webp",
+      "image_path": "event_cards/843405.webp",
       "name": "诗音",
       "available": true,
       "verified": true,
@@ -4871,7 +4871,7 @@
     "86": {
       "id": 86,
       "image": 86,
-      "image_path": "images/new_art/843404.webp",
+      "image_path": "event_cards/843404.webp",
       "name": "诗音",
       "available": true,
       "verified": true,
@@ -4886,7 +4886,7 @@
     "87": {
       "id": 87,
       "image": 87,
-      "image_path": "images/new_art/843403.webp",
+      "image_path": "event_cards/843403.webp",
       "name": "诗音",
       "available": true,
       "verified": true,
@@ -4901,7 +4901,7 @@
     "88": {
       "id": 88,
       "image": 88,
-      "image_path": "images/new_art/843408.webp",
+      "image_path": "event_cards/843408.webp",
       "name": "艾莉西亚",
       "available": true,
       "verified": true,
@@ -4916,7 +4916,7 @@
     "89": {
       "id": 89,
       "image": 89,
-      "image_path": "images/new_art/843407.webp",
+      "image_path": "event_cards/843407.webp",
       "name": "艾莉西亚",
       "available": true,
       "verified": true,
@@ -4931,7 +4931,7 @@
     "90": {
       "id": 90,
       "image": 90,
-      "image_path": "images/new_art/843406.webp",
+      "image_path": "event_cards/843406.webp",
       "name": "艾莉西亚",
       "available": true,
       "verified": true,
@@ -5005,7 +5005,7 @@
       "id": 14592,
       "hero": "siren_white",
       "level": 1,
-      "image_path": "tts_186_12"
+      "image_path": "character_cards/186.webp"
     },
     "14593": {
       "name": "赛莲",
@@ -5069,7 +5069,7 @@
       "id": 14593,
       "hero": "siren_white",
       "level": 2,
-      "image_path": "tts_186_13"
+      "image_path": "character_cards/186.webp"
     },
     "14594": {
       "name": "赛莲",
@@ -5133,7 +5133,7 @@
       "id": 14594,
       "hero": "siren_white",
       "level": 3,
-      "image_path": "tts_186_14"
+      "image_path": "character_cards/186.webp"
     },
     "14595": {
       "name": "梅莉莎",
@@ -5186,7 +5186,7 @@
       "id": 14595,
       "hero": "melissa_white",
       "level": 1,
-      "image_path": "tts_186_15"
+      "image_path": "character_cards/186.webp"
     },
     "14596": {
       "name": "梅莉莎",
@@ -5239,7 +5239,7 @@
       "id": 14596,
       "hero": "melissa_white",
       "level": 2,
-      "image_path": "tts_186_16"
+      "image_path": "character_cards/186.webp"
     },
     "14597": {
       "name": "梅莉莎",
@@ -5292,7 +5292,7 @@
       "id": 14597,
       "hero": "melissa_white",
       "level": 3,
-      "image_path": "tts_186_17"
+      "image_path": "character_cards/186.webp"
     },
     "14612": {
       "name": "莎菲亚",
@@ -5357,7 +5357,7 @@
       "id": 14612,
       "hero": "ruby_black",
       "level": 1,
-      "image_path": "images/new_art/843402.webp",
+      "image_path": "event_cards/843402.webp",
       "new_art": true
     },
     "14611": {
@@ -5423,7 +5423,7 @@
       "id": 14611,
       "hero": "ruby_black",
       "level": 2,
-      "image_path": "images/new_art/843401.webp",
+      "image_path": "event_cards/843401.webp",
       "new_art": true
     },
     "14610": {
@@ -5489,7 +5489,7 @@
       "id": 14610,
       "hero": "ruby_black",
       "level": 3,
-      "image_path": "images/new_art/843400.webp",
+      "image_path": "event_cards/843400.webp",
       "new_art": true
     },
     "14570": {
@@ -5532,7 +5532,7 @@
       "id": 14570,
       "hero": "peria_black",
       "level": 1,
-      "image_path": "images/new_art/847520.webp",
+      "image_path": "event_cards/847520.webp",
       "new_art": true
     },
     "14569": {
@@ -5575,7 +5575,7 @@
       "id": 14569,
       "hero": "peria_black",
       "level": 2,
-      "image_path": "images/new_art/847519.webp",
+      "image_path": "event_cards/847519.webp",
       "new_art": true
     },
     "14568": {
@@ -5618,7 +5618,7 @@
       "id": 14568,
       "hero": "peria_black",
       "level": 3,
-      "image_path": "images/new_art/847518.webp",
+      "image_path": "event_cards/847518.webp",
       "new_art": true
     },
     "7290": {
@@ -5660,7 +5660,7 @@
         "tts_143_5",
         "tts_143_10"
       ],
-      "portrait": "images/tts/165.webp",
+      "portrait": "character_cards/165.webp",
       "available": true,
       "character": "vee",
       "variant": "white",
@@ -5668,7 +5668,7 @@
       "id": 7290,
       "hero": "vee_white",
       "level": 1,
-      "image_path": "tts_143_0"
+      "image_path": "character_cards/143.webp"
     },
     "7295": {
       "name": "薇伊",
@@ -5709,7 +5709,7 @@
         "tts_143_5",
         "tts_143_10"
       ],
-      "portrait": "images/tts/165.webp",
+      "portrait": "character_cards/165.webp",
       "available": true,
       "character": "vee",
       "variant": "white",
@@ -5717,7 +5717,7 @@
       "id": 7295,
       "hero": "vee_white",
       "level": 2,
-      "image_path": "tts_143_5"
+      "image_path": "character_cards/143.webp"
     },
     "7300": {
       "name": "薇伊",
@@ -5758,7 +5758,7 @@
         "tts_143_5",
         "tts_143_10"
       ],
-      "portrait": "images/tts/165.webp",
+      "portrait": "character_cards/165.webp",
       "available": true,
       "character": "vee",
       "variant": "white",
@@ -5766,7 +5766,7 @@
       "id": 7300,
       "hero": "vee_white",
       "level": 3,
-      "image_path": "tts_143_10"
+      "image_path": "character_cards/143.webp"
     },
     "7291": {
       "name": "奥莉维亚",
@@ -5811,7 +5811,7 @@
         "tts_143_6",
         "tts_143_11"
       ],
-      "portrait": "images/tts/163.webp",
+      "portrait": "character_cards/163.webp",
       "available": true,
       "character": "olivia",
       "variant": "white",
@@ -5819,7 +5819,7 @@
       "id": 7291,
       "hero": "olivia_white",
       "level": 1,
-      "image_path": "tts_143_1"
+      "image_path": "character_cards/143.webp"
     },
     "7296": {
       "name": "奥莉维亚",
@@ -5864,7 +5864,7 @@
         "tts_143_6",
         "tts_143_11"
       ],
-      "portrait": "images/tts/163.webp",
+      "portrait": "character_cards/163.webp",
       "available": true,
       "character": "olivia",
       "variant": "white",
@@ -5872,7 +5872,7 @@
       "id": 7296,
       "hero": "olivia_white",
       "level": 2,
-      "image_path": "tts_143_6"
+      "image_path": "character_cards/143.webp"
     },
     "7301": {
       "name": "奥莉维亚",
@@ -5917,7 +5917,7 @@
         "tts_143_6",
         "tts_143_11"
       ],
-      "portrait": "images/tts/163.webp",
+      "portrait": "character_cards/163.webp",
       "available": true,
       "character": "olivia",
       "variant": "white",
@@ -5925,7 +5925,7 @@
       "id": 7301,
       "hero": "olivia_white",
       "level": 3,
-      "image_path": "tts_143_11"
+      "image_path": "character_cards/143.webp"
     },
     "7292": {
       "name": "克莉丝",
@@ -5980,7 +5980,7 @@
         "tts_143_7",
         "tts_143_12"
       ],
-      "portrait": "images/tts/161.webp",
+      "portrait": "character_cards/161.webp",
       "available": true,
       "character": "chris",
       "variant": "white",
@@ -5988,7 +5988,7 @@
       "id": 7292,
       "hero": "chris_white",
       "level": 1,
-      "image_path": "tts_143_2"
+      "image_path": "character_cards/143.webp"
     },
     "7297": {
       "name": "克莉丝",
@@ -6043,7 +6043,7 @@
         "tts_143_7",
         "tts_143_12"
       ],
-      "portrait": "images/tts/161.webp",
+      "portrait": "character_cards/161.webp",
       "available": true,
       "character": "chris",
       "variant": "white",
@@ -6051,7 +6051,7 @@
       "id": 7297,
       "hero": "chris_white",
       "level": 2,
-      "image_path": "tts_143_7"
+      "image_path": "character_cards/143.webp"
     },
     "7302": {
       "name": "克莉丝",
@@ -6106,7 +6106,7 @@
         "tts_143_7",
         "tts_143_12"
       ],
-      "portrait": "images/tts/161.webp",
+      "portrait": "character_cards/161.webp",
       "available": true,
       "character": "chris",
       "variant": "white",
@@ -6114,7 +6114,7 @@
       "id": 7302,
       "hero": "chris_white",
       "level": 3,
-      "image_path": "tts_143_12"
+      "image_path": "character_cards/143.webp"
     },
     "7293": {
       "name": "舒莉",
@@ -6163,7 +6163,7 @@
         "tts_143_13"
       ],
       "private_deck": 10,
-      "portrait": "images/tts/159.webp",
+      "portrait": "character_cards/159.webp",
       "available": true,
       "character": "shuri",
       "variant": "white",
@@ -6171,7 +6171,7 @@
       "id": 7293,
       "hero": "shuri_white",
       "level": 1,
-      "image_path": "tts_143_3"
+      "image_path": "character_cards/143.webp"
     },
     "7298": {
       "name": "舒莉",
@@ -6220,7 +6220,7 @@
         "tts_143_13"
       ],
       "private_deck": 10,
-      "portrait": "images/tts/159.webp",
+      "portrait": "character_cards/159.webp",
       "available": true,
       "character": "shuri",
       "variant": "white",
@@ -6228,7 +6228,7 @@
       "id": 7298,
       "hero": "shuri_white",
       "level": 2,
-      "image_path": "tts_143_8"
+      "image_path": "character_cards/143.webp"
     },
     "7303": {
       "name": "舒莉",
@@ -6277,7 +6277,7 @@
         "tts_143_13"
       ],
       "private_deck": 10,
-      "portrait": "images/tts/159.webp",
+      "portrait": "character_cards/159.webp",
       "available": true,
       "character": "shuri",
       "variant": "white",
@@ -6285,7 +6285,7 @@
       "id": 7303,
       "hero": "shuri_white",
       "level": 3,
-      "image_path": "tts_143_13"
+      "image_path": "character_cards/143.webp"
     },
     "7294": {
       "name": "玛卡洛吉",
@@ -6337,7 +6337,7 @@
         "tts_143_14"
       ],
       "initial_special": "圣女的遗痕",
-      "portrait": "images/tts/157.webp",
+      "portrait": "character_cards/157.webp",
       "available": true,
       "character": "macaron",
       "variant": "white",
@@ -6345,7 +6345,7 @@
       "id": 7294,
       "hero": "macaron_white",
       "level": 1,
-      "image_path": "tts_143_4"
+      "image_path": "character_cards/143.webp"
     },
     "7299": {
       "name": "玛卡洛吉",
@@ -6397,7 +6397,7 @@
         "tts_143_14"
       ],
       "initial_special": "圣女的遗痕",
-      "portrait": "images/tts/157.webp",
+      "portrait": "character_cards/157.webp",
       "available": true,
       "character": "macaron",
       "variant": "white",
@@ -6405,7 +6405,7 @@
       "id": 7299,
       "hero": "macaron_white",
       "level": 2,
-      "image_path": "tts_143_9"
+      "image_path": "character_cards/143.webp"
     },
     "7304": {
       "name": "玛卡洛吉",
@@ -6457,7 +6457,7 @@
         "tts_143_14"
       ],
       "initial_special": "圣女的遗痕",
-      "portrait": "images/tts/157.webp",
+      "portrait": "character_cards/157.webp",
       "available": true,
       "character": "macaron",
       "variant": "white",
@@ -6465,7 +6465,7 @@
       "id": 7304,
       "hero": "macaron_white",
       "level": 3,
-      "image_path": "tts_143_14"
+      "image_path": "character_cards/143.webp"
     },
     "7305": {
       "name": "希芙",
@@ -6506,7 +6506,7 @@
         "tts_143_20",
         "tts_143_25"
       ],
-      "portrait": "images/tts/155.webp",
+      "portrait": "character_cards/155.webp",
       "available": true,
       "character": "sif",
       "variant": "white",
@@ -6514,7 +6514,7 @@
       "id": 7305,
       "hero": "sif_white",
       "level": 1,
-      "image_path": "tts_143_15"
+      "image_path": "character_cards/143.webp"
     },
     "7310": {
       "name": "希芙",
@@ -6555,7 +6555,7 @@
         "tts_143_20",
         "tts_143_25"
       ],
-      "portrait": "images/tts/155.webp",
+      "portrait": "character_cards/155.webp",
       "available": true,
       "character": "sif",
       "variant": "white",
@@ -6563,7 +6563,7 @@
       "id": 7310,
       "hero": "sif_white",
       "level": 2,
-      "image_path": "tts_143_20"
+      "image_path": "character_cards/143.webp"
     },
     "7315": {
       "name": "希芙",
@@ -6604,7 +6604,7 @@
         "tts_143_20",
         "tts_143_25"
       ],
-      "portrait": "images/tts/155.webp",
+      "portrait": "character_cards/155.webp",
       "available": true,
       "character": "sif",
       "variant": "white",
@@ -6612,7 +6612,7 @@
       "id": 7315,
       "hero": "sif_white",
       "level": 3,
-      "image_path": "tts_143_25"
+      "image_path": "character_cards/143.webp"
     },
     "7306": {
       "name": "芙莉达",
@@ -6660,7 +6660,7 @@
         "tts_143_21",
         "tts_143_26"
       ],
-      "portrait": "images/tts/153.webp",
+      "portrait": "character_cards/153.webp",
       "available": true,
       "character": "frida",
       "variant": "white",
@@ -6668,7 +6668,7 @@
       "id": 7306,
       "hero": "frida_white",
       "level": 1,
-      "image_path": "tts_143_16"
+      "image_path": "character_cards/143.webp"
     },
     "7311": {
       "name": "芙莉达",
@@ -6716,7 +6716,7 @@
         "tts_143_21",
         "tts_143_26"
       ],
-      "portrait": "images/tts/153.webp",
+      "portrait": "character_cards/153.webp",
       "available": true,
       "character": "frida",
       "variant": "white",
@@ -6724,7 +6724,7 @@
       "id": 7311,
       "hero": "frida_white",
       "level": 2,
-      "image_path": "tts_143_21"
+      "image_path": "character_cards/143.webp"
     },
     "7316": {
       "name": "芙莉达",
@@ -6772,7 +6772,7 @@
         "tts_143_21",
         "tts_143_26"
       ],
-      "portrait": "images/tts/153.webp",
+      "portrait": "character_cards/153.webp",
       "available": true,
       "character": "frida",
       "variant": "white",
@@ -6780,7 +6780,7 @@
       "id": 7316,
       "hero": "frida_white",
       "level": 3,
-      "image_path": "tts_143_26"
+      "image_path": "character_cards/143.webp"
     },
     "7307": {
       "name": "蓓儿",
@@ -6831,7 +6831,7 @@
         "tts_143_27"
       ],
       "private_deck": 5,
-      "portrait": "images/tts/151.webp",
+      "portrait": "character_cards/151.webp",
       "available": true,
       "character": "bell",
       "variant": "white",
@@ -6839,7 +6839,7 @@
       "id": 7307,
       "hero": "bell_white",
       "level": 1,
-      "image_path": "tts_143_17"
+      "image_path": "character_cards/143.webp"
     },
     "7312": {
       "name": "蓓儿",
@@ -6890,7 +6890,7 @@
         "tts_143_27"
       ],
       "private_deck": 5,
-      "portrait": "images/tts/151.webp",
+      "portrait": "character_cards/151.webp",
       "available": true,
       "character": "bell",
       "variant": "white",
@@ -6898,7 +6898,7 @@
       "id": 7312,
       "hero": "bell_white",
       "level": 2,
-      "image_path": "tts_143_22"
+      "image_path": "character_cards/143.webp"
     },
     "7317": {
       "name": "蓓儿",
@@ -6949,7 +6949,7 @@
         "tts_143_27"
       ],
       "private_deck": 5,
-      "portrait": "images/tts/151.webp",
+      "portrait": "character_cards/151.webp",
       "available": true,
       "character": "bell",
       "variant": "white",
@@ -6957,7 +6957,7 @@
       "id": 7317,
       "hero": "bell_white",
       "level": 3,
-      "image_path": "tts_143_27"
+      "image_path": "character_cards/143.webp"
     },
     "7308": {
       "name": "霍伦",
@@ -6999,7 +6999,7 @@
         "tts_143_23",
         "tts_143_28"
       ],
-      "portrait": "images/tts/149.webp",
+      "portrait": "character_cards/149.webp",
       "available": true,
       "character": "horn",
       "variant": "white",
@@ -7007,7 +7007,7 @@
       "id": 7308,
       "hero": "horn_white",
       "level": 1,
-      "image_path": "tts_143_18"
+      "image_path": "character_cards/143.webp"
     },
     "7313": {
       "name": "霍伦",
@@ -7049,7 +7049,7 @@
         "tts_143_23",
         "tts_143_28"
       ],
-      "portrait": "images/tts/149.webp",
+      "portrait": "character_cards/149.webp",
       "available": true,
       "character": "horn",
       "variant": "white",
@@ -7057,7 +7057,7 @@
       "id": 7313,
       "hero": "horn_white",
       "level": 2,
-      "image_path": "tts_143_23"
+      "image_path": "character_cards/143.webp"
     },
     "7318": {
       "name": "霍伦",
@@ -7099,7 +7099,7 @@
         "tts_143_23",
         "tts_143_28"
       ],
-      "portrait": "images/tts/149.webp",
+      "portrait": "character_cards/149.webp",
       "available": true,
       "character": "horn",
       "variant": "white",
@@ -7107,7 +7107,7 @@
       "id": 7318,
       "hero": "horn_white",
       "level": 3,
-      "image_path": "tts_143_28"
+      "image_path": "character_cards/143.webp"
     },
     "7309": {
       "name": "玛尔塔",
@@ -7157,7 +7157,7 @@
         "tts_143_29"
       ],
       "initial_development": "territory",
-      "portrait": "images/tts/147.webp",
+      "portrait": "character_cards/147.webp",
       "available": true,
       "character": "marta",
       "variant": "white",
@@ -7165,7 +7165,7 @@
       "id": 7309,
       "hero": "marta_white",
       "level": 1,
-      "image_path": "tts_143_19"
+      "image_path": "character_cards/143.webp"
     },
     "7314": {
       "name": "玛尔塔",
@@ -7215,7 +7215,7 @@
         "tts_143_29"
       ],
       "initial_development": "territory",
-      "portrait": "images/tts/147.webp",
+      "portrait": "character_cards/147.webp",
       "available": true,
       "character": "marta",
       "variant": "white",
@@ -7223,7 +7223,7 @@
       "id": 7314,
       "hero": "marta_white",
       "level": 2,
-      "image_path": "tts_143_24"
+      "image_path": "character_cards/143.webp"
     },
     "7319": {
       "name": "玛尔塔",
@@ -7273,7 +7273,7 @@
         "tts_143_29"
       ],
       "initial_development": "territory",
-      "portrait": "images/tts/147.webp",
+      "portrait": "character_cards/147.webp",
       "available": true,
       "character": "marta",
       "variant": "white",
@@ -7281,7 +7281,7 @@
       "id": 7319,
       "hero": "marta_white",
       "level": 3,
-      "image_path": "tts_143_29"
+      "image_path": "character_cards/143.webp"
     },
     "7330": {
       "name": "薇伊",
@@ -7333,7 +7333,7 @@
         "tts_144_5",
         "tts_144_0"
       ],
-      "portrait": "images/tts/166.webp",
+      "portrait": "character_cards/166.webp",
       "available": true,
       "character": "vee",
       "variant": "black",
@@ -7341,7 +7341,7 @@
       "id": 7330,
       "hero": "vee_black",
       "level": 1,
-      "image_path": "tts_144_10"
+      "image_path": "character_cards/144.webp"
     },
     "7325": {
       "name": "薇伊",
@@ -7393,7 +7393,7 @@
         "tts_144_5",
         "tts_144_0"
       ],
-      "portrait": "images/tts/166.webp",
+      "portrait": "character_cards/166.webp",
       "available": true,
       "character": "vee",
       "variant": "black",
@@ -7401,7 +7401,7 @@
       "id": 7325,
       "hero": "vee_black",
       "level": 2,
-      "image_path": "tts_144_5"
+      "image_path": "character_cards/144.webp"
     },
     "7320": {
       "name": "薇伊",
@@ -7453,7 +7453,7 @@
         "tts_144_5",
         "tts_144_0"
       ],
-      "portrait": "images/tts/166.webp",
+      "portrait": "character_cards/166.webp",
       "available": true,
       "character": "vee",
       "variant": "black",
@@ -7461,7 +7461,7 @@
       "id": 7320,
       "hero": "vee_black",
       "level": 3,
-      "image_path": "tts_144_0"
+      "image_path": "character_cards/144.webp"
     },
     "7331": {
       "name": "奥莉维亚",
@@ -7511,7 +7511,7 @@
         "tts_144_1"
       ],
       "special_adventurer": true,
-      "portrait": "images/tts/164.webp",
+      "portrait": "character_cards/164.webp",
       "available": true,
       "character": "olivia",
       "variant": "black",
@@ -7519,7 +7519,7 @@
       "id": 7331,
       "hero": "olivia_black",
       "level": 1,
-      "image_path": "tts_144_11"
+      "image_path": "character_cards/144.webp"
     },
     "7326": {
       "name": "奥莉维亚",
@@ -7569,7 +7569,7 @@
         "tts_144_1"
       ],
       "special_adventurer": true,
-      "portrait": "images/tts/164.webp",
+      "portrait": "character_cards/164.webp",
       "available": true,
       "character": "olivia",
       "variant": "black",
@@ -7577,7 +7577,7 @@
       "id": 7326,
       "hero": "olivia_black",
       "level": 2,
-      "image_path": "tts_144_6"
+      "image_path": "character_cards/144.webp"
     },
     "7321": {
       "name": "奥莉维亚",
@@ -7627,7 +7627,7 @@
         "tts_144_1"
       ],
       "special_adventurer": true,
-      "portrait": "images/tts/164.webp",
+      "portrait": "character_cards/164.webp",
       "available": true,
       "character": "olivia",
       "variant": "black",
@@ -7635,7 +7635,7 @@
       "id": 7321,
       "hero": "olivia_black",
       "level": 3,
-      "image_path": "tts_144_1"
+      "image_path": "character_cards/144.webp"
     },
     "7332": {
       "name": "克莉丝",
@@ -7683,7 +7683,7 @@
         "tts_144_7",
         "tts_144_2"
       ],
-      "portrait": "images/tts/162.webp",
+      "portrait": "character_cards/162.webp",
       "available": true,
       "character": "chris",
       "variant": "black",
@@ -7691,7 +7691,7 @@
       "id": 7332,
       "hero": "chris_black",
       "level": 1,
-      "image_path": "tts_144_12"
+      "image_path": "character_cards/144.webp"
     },
     "7327": {
       "name": "克莉丝",
@@ -7739,7 +7739,7 @@
         "tts_144_7",
         "tts_144_2"
       ],
-      "portrait": "images/tts/162.webp",
+      "portrait": "character_cards/162.webp",
       "available": true,
       "character": "chris",
       "variant": "black",
@@ -7747,7 +7747,7 @@
       "id": 7327,
       "hero": "chris_black",
       "level": 2,
-      "image_path": "tts_144_7"
+      "image_path": "character_cards/144.webp"
     },
     "7322": {
       "name": "克莉丝",
@@ -7795,7 +7795,7 @@
         "tts_144_7",
         "tts_144_2"
       ],
-      "portrait": "images/tts/162.webp",
+      "portrait": "character_cards/162.webp",
       "available": true,
       "character": "chris",
       "variant": "black",
@@ -7803,7 +7803,7 @@
       "id": 7322,
       "hero": "chris_black",
       "level": 3,
-      "image_path": "tts_144_2"
+      "image_path": "character_cards/144.webp"
     },
     "7333": {
       "name": "舒莉",
@@ -7856,7 +7856,7 @@
         "tts_144_8",
         "tts_144_3"
       ],
-      "portrait": "images/tts/160.webp",
+      "portrait": "character_cards/160.webp",
       "available": true,
       "character": "shuri",
       "variant": "black",
@@ -7864,7 +7864,7 @@
       "id": 7333,
       "hero": "shuri_black",
       "level": 1,
-      "image_path": "tts_144_13"
+      "image_path": "character_cards/144.webp"
     },
     "7328": {
       "name": "舒莉",
@@ -7917,7 +7917,7 @@
         "tts_144_8",
         "tts_144_3"
       ],
-      "portrait": "images/tts/160.webp",
+      "portrait": "character_cards/160.webp",
       "available": true,
       "character": "shuri",
       "variant": "black",
@@ -7925,7 +7925,7 @@
       "id": 7328,
       "hero": "shuri_black",
       "level": 2,
-      "image_path": "tts_144_8"
+      "image_path": "character_cards/144.webp"
     },
     "7323": {
       "name": "舒莉",
@@ -7978,7 +7978,7 @@
         "tts_144_8",
         "tts_144_3"
       ],
-      "portrait": "images/tts/160.webp",
+      "portrait": "character_cards/160.webp",
       "available": true,
       "character": "shuri",
       "variant": "black",
@@ -7986,7 +7986,7 @@
       "id": 7323,
       "hero": "shuri_black",
       "level": 3,
-      "image_path": "tts_144_3"
+      "image_path": "character_cards/144.webp"
     },
     "7334": {
       "name": "玛卡洛吉",
@@ -8050,7 +8050,7 @@
           "count": 2
         }
       ],
-      "portrait": "images/tts/158.webp",
+      "portrait": "character_cards/158.webp",
       "available": true,
       "character": "macaron",
       "variant": "black",
@@ -8058,7 +8058,7 @@
       "id": 7334,
       "hero": "macaron_black",
       "level": 1,
-      "image_path": "tts_144_14"
+      "image_path": "character_cards/144.webp"
     },
     "7329": {
       "name": "玛卡洛吉",
@@ -8122,7 +8122,7 @@
           "count": 2
         }
       ],
-      "portrait": "images/tts/158.webp",
+      "portrait": "character_cards/158.webp",
       "available": true,
       "character": "macaron",
       "variant": "black",
@@ -8130,7 +8130,7 @@
       "id": 7329,
       "hero": "macaron_black",
       "level": 2,
-      "image_path": "tts_144_9"
+      "image_path": "character_cards/144.webp"
     },
     "7324": {
       "name": "玛卡洛吉",
@@ -8194,7 +8194,7 @@
           "count": 2
         }
       ],
-      "portrait": "images/tts/158.webp",
+      "portrait": "character_cards/158.webp",
       "available": true,
       "character": "macaron",
       "variant": "black",
@@ -8202,7 +8202,7 @@
       "id": 7324,
       "hero": "macaron_black",
       "level": 3,
-      "image_path": "tts_144_4"
+      "image_path": "character_cards/144.webp"
     },
     "7345": {
       "name": "希芙",
@@ -8272,7 +8272,7 @@
         "tts_144_20",
         "tts_144_15"
       ],
-      "portrait": "images/tts/156.webp",
+      "portrait": "character_cards/156.webp",
       "available": true,
       "character": "sif",
       "variant": "black",
@@ -8280,7 +8280,7 @@
       "id": 7345,
       "hero": "sif_black",
       "level": 1,
-      "image_path": "tts_144_25"
+      "image_path": "character_cards/144.webp"
     },
     "7340": {
       "name": "希芙",
@@ -8350,7 +8350,7 @@
         "tts_144_20",
         "tts_144_15"
       ],
-      "portrait": "images/tts/156.webp",
+      "portrait": "character_cards/156.webp",
       "available": true,
       "character": "sif",
       "variant": "black",
@@ -8358,7 +8358,7 @@
       "id": 7340,
       "hero": "sif_black",
       "level": 2,
-      "image_path": "tts_144_20"
+      "image_path": "character_cards/144.webp"
     },
     "7335": {
       "name": "希芙",
@@ -8428,7 +8428,7 @@
         "tts_144_20",
         "tts_144_15"
       ],
-      "portrait": "images/tts/156.webp",
+      "portrait": "character_cards/156.webp",
       "available": true,
       "character": "sif",
       "variant": "black",
@@ -8436,7 +8436,7 @@
       "id": 7335,
       "hero": "sif_black",
       "level": 3,
-      "image_path": "tts_144_15"
+      "image_path": "character_cards/144.webp"
     },
     "7346": {
       "name": "芙莉达",
@@ -8482,7 +8482,7 @@
         "tts_144_21",
         "tts_144_16"
       ],
-      "portrait": "images/tts/154.webp",
+      "portrait": "character_cards/154.webp",
       "available": true,
       "character": "frida",
       "variant": "black",
@@ -8490,7 +8490,7 @@
       "id": 7346,
       "hero": "frida_black",
       "level": 1,
-      "image_path": "tts_144_26"
+      "image_path": "character_cards/144.webp"
     },
     "7341": {
       "name": "芙莉达",
@@ -8536,7 +8536,7 @@
         "tts_144_21",
         "tts_144_16"
       ],
-      "portrait": "images/tts/154.webp",
+      "portrait": "character_cards/154.webp",
       "available": true,
       "character": "frida",
       "variant": "black",
@@ -8544,7 +8544,7 @@
       "id": 7341,
       "hero": "frida_black",
       "level": 2,
-      "image_path": "tts_144_21"
+      "image_path": "character_cards/144.webp"
     },
     "7336": {
       "name": "芙莉达",
@@ -8590,7 +8590,7 @@
         "tts_144_21",
         "tts_144_16"
       ],
-      "portrait": "images/tts/154.webp",
+      "portrait": "character_cards/154.webp",
       "available": true,
       "character": "frida",
       "variant": "black",
@@ -8598,7 +8598,7 @@
       "id": 7336,
       "hero": "frida_black",
       "level": 3,
-      "image_path": "tts_144_16"
+      "image_path": "character_cards/144.webp"
     },
     "7347": {
       "name": "蓓儿",
@@ -8657,7 +8657,7 @@
         "tts_144_22",
         "tts_144_17"
       ],
-      "portrait": "images/tts/152.webp",
+      "portrait": "character_cards/152.webp",
       "available": true,
       "character": "bell",
       "variant": "black",
@@ -8665,7 +8665,7 @@
       "id": 7347,
       "hero": "bell_black",
       "level": 1,
-      "image_path": "tts_144_27"
+      "image_path": "character_cards/144.webp"
     },
     "7342": {
       "name": "蓓儿",
@@ -8724,7 +8724,7 @@
         "tts_144_22",
         "tts_144_17"
       ],
-      "portrait": "images/tts/152.webp",
+      "portrait": "character_cards/152.webp",
       "available": true,
       "character": "bell",
       "variant": "black",
@@ -8732,7 +8732,7 @@
       "id": 7342,
       "hero": "bell_black",
       "level": 2,
-      "image_path": "tts_144_22"
+      "image_path": "character_cards/144.webp"
     },
     "7337": {
       "name": "蓓儿",
@@ -8791,7 +8791,7 @@
         "tts_144_22",
         "tts_144_17"
       ],
-      "portrait": "images/tts/152.webp",
+      "portrait": "character_cards/152.webp",
       "available": true,
       "character": "bell",
       "variant": "black",
@@ -8799,7 +8799,7 @@
       "id": 7337,
       "hero": "bell_black",
       "level": 3,
-      "image_path": "tts_144_17"
+      "image_path": "character_cards/144.webp"
     },
     "7348": {
       "name": "霍伦",
@@ -8844,7 +8844,7 @@
         "tts_144_23",
         "tts_144_18"
       ],
-      "portrait": "images/tts/150.webp",
+      "portrait": "character_cards/150.webp",
       "available": true,
       "character": "horn",
       "variant": "black",
@@ -8852,7 +8852,7 @@
       "id": 7348,
       "hero": "horn_black",
       "level": 1,
-      "image_path": "tts_144_28"
+      "image_path": "character_cards/144.webp"
     },
     "7343": {
       "name": "霍伦",
@@ -8897,7 +8897,7 @@
         "tts_144_23",
         "tts_144_18"
       ],
-      "portrait": "images/tts/150.webp",
+      "portrait": "character_cards/150.webp",
       "available": true,
       "character": "horn",
       "variant": "black",
@@ -8905,7 +8905,7 @@
       "id": 7343,
       "hero": "horn_black",
       "level": 2,
-      "image_path": "tts_144_23"
+      "image_path": "character_cards/144.webp"
     },
     "7338": {
       "name": "霍伦",
@@ -8950,7 +8950,7 @@
         "tts_144_23",
         "tts_144_18"
       ],
-      "portrait": "images/tts/150.webp",
+      "portrait": "character_cards/150.webp",
       "available": true,
       "character": "horn",
       "variant": "black",
@@ -8958,7 +8958,7 @@
       "id": 7338,
       "hero": "horn_black",
       "level": 3,
-      "image_path": "tts_144_18"
+      "image_path": "character_cards/144.webp"
     },
     "7349": {
       "name": "玛尔塔",
@@ -9000,7 +9000,7 @@
         "tts_144_24",
         "tts_144_19"
       ],
-      "portrait": "images/tts/148.webp",
+      "portrait": "character_cards/148.webp",
       "available": true,
       "character": "marta",
       "variant": "black",
@@ -9008,7 +9008,7 @@
       "id": 7349,
       "hero": "marta_black",
       "level": 1,
-      "image_path": "tts_144_29"
+      "image_path": "character_cards/144.webp"
     },
     "7344": {
       "name": "玛尔塔",
@@ -9050,7 +9050,7 @@
         "tts_144_24",
         "tts_144_19"
       ],
-      "portrait": "images/tts/148.webp",
+      "portrait": "character_cards/148.webp",
       "available": true,
       "character": "marta",
       "variant": "black",
@@ -9058,7 +9058,7 @@
       "id": 7344,
       "hero": "marta_black",
       "level": 2,
-      "image_path": "tts_144_24"
+      "image_path": "character_cards/144.webp"
     },
     "7339": {
       "name": "玛尔塔",
@@ -9100,7 +9100,7 @@
         "tts_144_24",
         "tts_144_19"
       ],
-      "portrait": "images/tts/148.webp",
+      "portrait": "character_cards/148.webp",
       "available": true,
       "character": "marta",
       "variant": "black",
@@ -9108,7 +9108,7 @@
       "id": 7339,
       "hero": "marta_black",
       "level": 3,
-      "image_path": "tts_144_19"
+      "image_path": "character_cards/144.webp"
     },
     "81138": {
       "name": "希芙",
@@ -9155,9 +9155,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/sif_revised_white_1.webp",
-        "supplied/sif_revised_white_2.webp",
-        "supplied/sif_revised_white_3.webp"
+        "character_cards/sif_revised_white_1.webp",
+        "character_cards/sif_revised_white_2.webp",
+        "character_cards/sif_revised_white_3.webp"
       ],
       "character": "sif_revised",
       "variant": "white",
@@ -9167,7 +9167,7 @@
       "id": 81138,
       "hero": "sif_revised_white",
       "level": 1,
-      "image_path": "supplied/sif_revised_white_1.webp"
+      "image_path": "character_cards/sif_revised_white_1.webp"
     },
     "81139": {
       "name": "希芙",
@@ -9214,9 +9214,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/sif_revised_white_1.webp",
-        "supplied/sif_revised_white_2.webp",
-        "supplied/sif_revised_white_3.webp"
+        "character_cards/sif_revised_white_1.webp",
+        "character_cards/sif_revised_white_2.webp",
+        "character_cards/sif_revised_white_3.webp"
       ],
       "character": "sif_revised",
       "variant": "white",
@@ -9226,7 +9226,7 @@
       "id": 81139,
       "hero": "sif_revised_white",
       "level": 2,
-      "image_path": "supplied/sif_revised_white_2.webp"
+      "image_path": "character_cards/sif_revised_white_2.webp"
     },
     "81140": {
       "name": "希芙",
@@ -9273,9 +9273,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/sif_revised_white_1.webp",
-        "supplied/sif_revised_white_2.webp",
-        "supplied/sif_revised_white_3.webp"
+        "character_cards/sif_revised_white_1.webp",
+        "character_cards/sif_revised_white_2.webp",
+        "character_cards/sif_revised_white_3.webp"
       ],
       "character": "sif_revised",
       "variant": "white",
@@ -9285,7 +9285,7 @@
       "id": 81140,
       "hero": "sif_revised_white",
       "level": 3,
-      "image_path": "supplied/sif_revised_white_3.webp"
+      "image_path": "character_cards/sif_revised_white_3.webp"
     },
     "81141": {
       "name": "希芙",
@@ -9345,9 +9345,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/sif_revised_black_1.webp",
-        "supplied/sif_revised_black_2.webp",
-        "supplied/sif_revised_black_3.webp"
+        "character_cards/sif_revised_black_1.webp",
+        "character_cards/sif_revised_black_2.webp",
+        "character_cards/sif_revised_black_3.webp"
       ],
       "character": "sif_revised",
       "variant": "black",
@@ -9357,7 +9357,7 @@
       "id": 81141,
       "hero": "sif_revised_black",
       "level": 1,
-      "image_path": "supplied/sif_revised_black_1.webp"
+      "image_path": "character_cards/sif_revised_black_1.webp"
     },
     "81142": {
       "name": "希芙",
@@ -9417,9 +9417,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/sif_revised_black_1.webp",
-        "supplied/sif_revised_black_2.webp",
-        "supplied/sif_revised_black_3.webp"
+        "character_cards/sif_revised_black_1.webp",
+        "character_cards/sif_revised_black_2.webp",
+        "character_cards/sif_revised_black_3.webp"
       ],
       "character": "sif_revised",
       "variant": "black",
@@ -9429,7 +9429,7 @@
       "id": 81142,
       "hero": "sif_revised_black",
       "level": 2,
-      "image_path": "supplied/sif_revised_black_2.webp"
+      "image_path": "character_cards/sif_revised_black_2.webp"
     },
     "81143": {
       "name": "希芙",
@@ -9489,9 +9489,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/sif_revised_black_1.webp",
-        "supplied/sif_revised_black_2.webp",
-        "supplied/sif_revised_black_3.webp"
+        "character_cards/sif_revised_black_1.webp",
+        "character_cards/sif_revised_black_2.webp",
+        "character_cards/sif_revised_black_3.webp"
       ],
       "character": "sif_revised",
       "variant": "black",
@@ -9501,7 +9501,7 @@
       "id": 81143,
       "hero": "sif_revised_black",
       "level": 3,
-      "image_path": "supplied/sif_revised_black_3.webp"
+      "image_path": "character_cards/sif_revised_black_3.webp"
     },
     "81144": {
       "name": "芙莉达",
@@ -9543,9 +9543,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/frida_revised_white_1.webp",
-        "supplied/frida_revised_white_2.webp",
-        "supplied/frida_revised_white_3.webp"
+        "character_cards/frida_revised_white_1.webp",
+        "character_cards/frida_revised_white_2.webp",
+        "character_cards/frida_revised_white_3.webp"
       ],
       "character": "frida_revised",
       "variant": "white",
@@ -9555,7 +9555,7 @@
       "id": 81144,
       "hero": "frida_revised_white",
       "level": 1,
-      "image_path": "supplied/frida_revised_white_1.webp"
+      "image_path": "character_cards/frida_revised_white_1.webp"
     },
     "81145": {
       "name": "芙莉达",
@@ -9597,9 +9597,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/frida_revised_white_1.webp",
-        "supplied/frida_revised_white_2.webp",
-        "supplied/frida_revised_white_3.webp"
+        "character_cards/frida_revised_white_1.webp",
+        "character_cards/frida_revised_white_2.webp",
+        "character_cards/frida_revised_white_3.webp"
       ],
       "character": "frida_revised",
       "variant": "white",
@@ -9609,7 +9609,7 @@
       "id": 81145,
       "hero": "frida_revised_white",
       "level": 2,
-      "image_path": "supplied/frida_revised_white_2.webp"
+      "image_path": "character_cards/frida_revised_white_2.webp"
     },
     "81146": {
       "name": "芙莉达",
@@ -9651,9 +9651,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/frida_revised_white_1.webp",
-        "supplied/frida_revised_white_2.webp",
-        "supplied/frida_revised_white_3.webp"
+        "character_cards/frida_revised_white_1.webp",
+        "character_cards/frida_revised_white_2.webp",
+        "character_cards/frida_revised_white_3.webp"
       ],
       "character": "frida_revised",
       "variant": "white",
@@ -9663,7 +9663,7 @@
       "id": 81146,
       "hero": "frida_revised_white",
       "level": 3,
-      "image_path": "supplied/frida_revised_white_3.webp"
+      "image_path": "character_cards/frida_revised_white_3.webp"
     },
     "81147": {
       "name": "芙莉达",
@@ -9701,9 +9701,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/frida_revised_black_1.webp",
-        "supplied/frida_revised_black_2.webp",
-        "supplied/frida_revised_black_3.webp"
+        "character_cards/frida_revised_black_1.webp",
+        "character_cards/frida_revised_black_2.webp",
+        "character_cards/frida_revised_black_3.webp"
       ],
       "character": "frida_revised",
       "variant": "black",
@@ -9713,7 +9713,7 @@
       "id": 81147,
       "hero": "frida_revised_black",
       "level": 1,
-      "image_path": "supplied/frida_revised_black_1.webp"
+      "image_path": "character_cards/frida_revised_black_1.webp"
     },
     "81148": {
       "name": "芙莉达",
@@ -9751,9 +9751,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/frida_revised_black_1.webp",
-        "supplied/frida_revised_black_2.webp",
-        "supplied/frida_revised_black_3.webp"
+        "character_cards/frida_revised_black_1.webp",
+        "character_cards/frida_revised_black_2.webp",
+        "character_cards/frida_revised_black_3.webp"
       ],
       "character": "frida_revised",
       "variant": "black",
@@ -9763,7 +9763,7 @@
       "id": 81148,
       "hero": "frida_revised_black",
       "level": 2,
-      "image_path": "supplied/frida_revised_black_2.webp"
+      "image_path": "character_cards/frida_revised_black_2.webp"
     },
     "81149": {
       "name": "芙莉达",
@@ -9801,9 +9801,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/frida_revised_black_1.webp",
-        "supplied/frida_revised_black_2.webp",
-        "supplied/frida_revised_black_3.webp"
+        "character_cards/frida_revised_black_1.webp",
+        "character_cards/frida_revised_black_2.webp",
+        "character_cards/frida_revised_black_3.webp"
       ],
       "character": "frida_revised",
       "variant": "black",
@@ -9813,7 +9813,7 @@
       "id": 81149,
       "hero": "frida_revised_black",
       "level": 3,
-      "image_path": "supplied/frida_revised_black_3.webp"
+      "image_path": "character_cards/frida_revised_black_3.webp"
     },
     "81150": {
       "name": "贝露",
@@ -9869,9 +9869,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/bell_revised_white_1.webp",
-        "supplied/bell_revised_white_2.webp",
-        "supplied/bell_revised_white_3.webp"
+        "character_cards/bell_revised_white_1.webp",
+        "character_cards/bell_revised_white_2.webp",
+        "character_cards/bell_revised_white_3.webp"
       ],
       "character": "bell_revised",
       "variant": "white",
@@ -9881,7 +9881,7 @@
       "id": 81150,
       "hero": "bell_revised_white",
       "level": 1,
-      "image_path": "supplied/bell_revised_white_1.webp"
+      "image_path": "character_cards/bell_revised_white_1.webp"
     },
     "81151": {
       "name": "贝露",
@@ -9937,9 +9937,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/bell_revised_white_1.webp",
-        "supplied/bell_revised_white_2.webp",
-        "supplied/bell_revised_white_3.webp"
+        "character_cards/bell_revised_white_1.webp",
+        "character_cards/bell_revised_white_2.webp",
+        "character_cards/bell_revised_white_3.webp"
       ],
       "character": "bell_revised",
       "variant": "white",
@@ -9949,7 +9949,7 @@
       "id": 81151,
       "hero": "bell_revised_white",
       "level": 2,
-      "image_path": "supplied/bell_revised_white_2.webp"
+      "image_path": "character_cards/bell_revised_white_2.webp"
     },
     "81152": {
       "name": "贝露",
@@ -10005,9 +10005,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/bell_revised_white_1.webp",
-        "supplied/bell_revised_white_2.webp",
-        "supplied/bell_revised_white_3.webp"
+        "character_cards/bell_revised_white_1.webp",
+        "character_cards/bell_revised_white_2.webp",
+        "character_cards/bell_revised_white_3.webp"
       ],
       "character": "bell_revised",
       "variant": "white",
@@ -10017,7 +10017,7 @@
       "id": 81152,
       "hero": "bell_revised_white",
       "level": 3,
-      "image_path": "supplied/bell_revised_white_3.webp"
+      "image_path": "character_cards/bell_revised_white_3.webp"
     },
     "81153": {
       "name": "贝露",
@@ -10071,9 +10071,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/bell_revised_black_1.webp",
-        "supplied/bell_revised_black_2.webp",
-        "supplied/bell_revised_black_3.webp"
+        "character_cards/bell_revised_black_1.webp",
+        "character_cards/bell_revised_black_2.webp",
+        "character_cards/bell_revised_black_3.webp"
       ],
       "initial_steps": [
         {
@@ -10091,7 +10091,7 @@
       "id": 81153,
       "hero": "bell_revised_black",
       "level": 1,
-      "image_path": "supplied/bell_revised_black_1.webp"
+      "image_path": "character_cards/bell_revised_black_1.webp"
     },
     "81154": {
       "name": "贝露",
@@ -10145,9 +10145,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/bell_revised_black_1.webp",
-        "supplied/bell_revised_black_2.webp",
-        "supplied/bell_revised_black_3.webp"
+        "character_cards/bell_revised_black_1.webp",
+        "character_cards/bell_revised_black_2.webp",
+        "character_cards/bell_revised_black_3.webp"
       ],
       "initial_steps": [
         {
@@ -10165,7 +10165,7 @@
       "id": 81154,
       "hero": "bell_revised_black",
       "level": 2,
-      "image_path": "supplied/bell_revised_black_2.webp"
+      "image_path": "character_cards/bell_revised_black_2.webp"
     },
     "81155": {
       "name": "贝露",
@@ -10219,9 +10219,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/bell_revised_black_1.webp",
-        "supplied/bell_revised_black_2.webp",
-        "supplied/bell_revised_black_3.webp"
+        "character_cards/bell_revised_black_1.webp",
+        "character_cards/bell_revised_black_2.webp",
+        "character_cards/bell_revised_black_3.webp"
       ],
       "initial_steps": [
         {
@@ -10239,7 +10239,7 @@
       "id": 81155,
       "hero": "bell_revised_black",
       "level": 3,
-      "image_path": "supplied/bell_revised_black_3.webp"
+      "image_path": "character_cards/bell_revised_black_3.webp"
     },
     "81156": {
       "name": "玛尔塔",
@@ -10281,9 +10281,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/marta_revised_white_1.webp",
-        "supplied/marta_revised_white_2.webp",
-        "supplied/marta_revised_white_3.webp"
+        "character_cards/marta_revised_white_1.webp",
+        "character_cards/marta_revised_white_2.webp",
+        "character_cards/marta_revised_white_3.webp"
       ],
       "initial_special": "懒散生活",
       "initial_steps": [
@@ -10302,7 +10302,7 @@
       "id": 81156,
       "hero": "marta_revised_white",
       "level": 1,
-      "image_path": "supplied/marta_revised_white_1.webp"
+      "image_path": "character_cards/marta_revised_white_1.webp"
     },
     "81157": {
       "name": "玛尔塔",
@@ -10344,9 +10344,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/marta_revised_white_1.webp",
-        "supplied/marta_revised_white_2.webp",
-        "supplied/marta_revised_white_3.webp"
+        "character_cards/marta_revised_white_1.webp",
+        "character_cards/marta_revised_white_2.webp",
+        "character_cards/marta_revised_white_3.webp"
       ],
       "initial_special": "懒散生活",
       "initial_steps": [
@@ -10365,7 +10365,7 @@
       "id": 81157,
       "hero": "marta_revised_white",
       "level": 2,
-      "image_path": "supplied/marta_revised_white_2.webp"
+      "image_path": "character_cards/marta_revised_white_2.webp"
     },
     "81158": {
       "name": "玛尔塔",
@@ -10407,9 +10407,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/marta_revised_white_1.webp",
-        "supplied/marta_revised_white_2.webp",
-        "supplied/marta_revised_white_3.webp"
+        "character_cards/marta_revised_white_1.webp",
+        "character_cards/marta_revised_white_2.webp",
+        "character_cards/marta_revised_white_3.webp"
       ],
       "initial_special": "懒散生活",
       "initial_steps": [
@@ -10428,7 +10428,7 @@
       "id": 81158,
       "hero": "marta_revised_white",
       "level": 3,
-      "image_path": "supplied/marta_revised_white_3.webp"
+      "image_path": "character_cards/marta_revised_white_3.webp"
     },
     "81159": {
       "name": "玛尔塔",
@@ -10478,9 +10478,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/marta_revised_black_1.webp",
-        "supplied/marta_revised_black_2.webp",
-        "supplied/marta_revised_black_3.webp"
+        "character_cards/marta_revised_black_1.webp",
+        "character_cards/marta_revised_black_2.webp",
+        "character_cards/marta_revised_black_3.webp"
       ],
       "character": "marta_revised",
       "variant": "black",
@@ -10490,7 +10490,7 @@
       "id": 81159,
       "hero": "marta_revised_black",
       "level": 1,
-      "image_path": "supplied/marta_revised_black_1.webp"
+      "image_path": "character_cards/marta_revised_black_1.webp"
     },
     "81160": {
       "name": "玛尔塔",
@@ -10540,9 +10540,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/marta_revised_black_1.webp",
-        "supplied/marta_revised_black_2.webp",
-        "supplied/marta_revised_black_3.webp"
+        "character_cards/marta_revised_black_1.webp",
+        "character_cards/marta_revised_black_2.webp",
+        "character_cards/marta_revised_black_3.webp"
       ],
       "character": "marta_revised",
       "variant": "black",
@@ -10552,7 +10552,7 @@
       "id": 81160,
       "hero": "marta_revised_black",
       "level": 2,
-      "image_path": "supplied/marta_revised_black_2.webp"
+      "image_path": "character_cards/marta_revised_black_2.webp"
     },
     "81161": {
       "name": "玛尔塔",
@@ -10602,9 +10602,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/marta_revised_black_1.webp",
-        "supplied/marta_revised_black_2.webp",
-        "supplied/marta_revised_black_3.webp"
+        "character_cards/marta_revised_black_1.webp",
+        "character_cards/marta_revised_black_2.webp",
+        "character_cards/marta_revised_black_3.webp"
       ],
       "character": "marta_revised",
       "variant": "black",
@@ -10614,7 +10614,7 @@
       "id": 81161,
       "hero": "marta_revised_black",
       "level": 3,
-      "image_path": "supplied/marta_revised_black_3.webp"
+      "image_path": "character_cards/marta_revised_black_3.webp"
     },
     "81162": {
       "name": "霍伦",
@@ -10659,9 +10659,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/horn_revised_white_1.webp",
-        "supplied/horn_revised_white_2.webp",
-        "supplied/horn_revised_white_3.webp"
+        "character_cards/horn_revised_white_1.webp",
+        "character_cards/horn_revised_white_2.webp",
+        "character_cards/horn_revised_white_3.webp"
       ],
       "screenshot_sets": 8,
       "character": "horn_revised",
@@ -10672,7 +10672,7 @@
       "id": 81162,
       "hero": "horn_revised_white",
       "level": 1,
-      "image_path": "supplied/horn_revised_white_1.webp"
+      "image_path": "character_cards/horn_revised_white_1.webp"
     },
     "81163": {
       "name": "霍伦",
@@ -10717,9 +10717,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/horn_revised_white_1.webp",
-        "supplied/horn_revised_white_2.webp",
-        "supplied/horn_revised_white_3.webp"
+        "character_cards/horn_revised_white_1.webp",
+        "character_cards/horn_revised_white_2.webp",
+        "character_cards/horn_revised_white_3.webp"
       ],
       "screenshot_sets": 8,
       "character": "horn_revised",
@@ -10730,7 +10730,7 @@
       "id": 81163,
       "hero": "horn_revised_white",
       "level": 2,
-      "image_path": "supplied/horn_revised_white_2.webp"
+      "image_path": "character_cards/horn_revised_white_2.webp"
     },
     "81164": {
       "name": "霍伦",
@@ -10775,9 +10775,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/horn_revised_white_1.webp",
-        "supplied/horn_revised_white_2.webp",
-        "supplied/horn_revised_white_3.webp"
+        "character_cards/horn_revised_white_1.webp",
+        "character_cards/horn_revised_white_2.webp",
+        "character_cards/horn_revised_white_3.webp"
       ],
       "screenshot_sets": 8,
       "character": "horn_revised",
@@ -10788,7 +10788,7 @@
       "id": 81164,
       "hero": "horn_revised_white",
       "level": 3,
-      "image_path": "supplied/horn_revised_white_3.webp"
+      "image_path": "character_cards/horn_revised_white_3.webp"
     },
     "81165": {
       "name": "霍伦",
@@ -10833,9 +10833,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/horn_five_white_1.webp",
-        "supplied/horn_five_white_2.webp",
-        "supplied/horn_five_white_3.webp"
+        "character_cards/horn_five_white_1.webp",
+        "character_cards/horn_five_white_2.webp",
+        "character_cards/horn_five_white_3.webp"
       ],
       "screenshot_sets": 5,
       "character": "horn_five",
@@ -10846,7 +10846,7 @@
       "id": 81165,
       "hero": "horn_five_white",
       "level": 1,
-      "image_path": "supplied/horn_five_white_1.webp"
+      "image_path": "character_cards/horn_five_white_1.webp"
     },
     "81166": {
       "name": "霍伦",
@@ -10891,9 +10891,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/horn_five_white_1.webp",
-        "supplied/horn_five_white_2.webp",
-        "supplied/horn_five_white_3.webp"
+        "character_cards/horn_five_white_1.webp",
+        "character_cards/horn_five_white_2.webp",
+        "character_cards/horn_five_white_3.webp"
       ],
       "screenshot_sets": 5,
       "character": "horn_five",
@@ -10904,7 +10904,7 @@
       "id": 81166,
       "hero": "horn_five_white",
       "level": 2,
-      "image_path": "supplied/horn_five_white_2.webp"
+      "image_path": "character_cards/horn_five_white_2.webp"
     },
     "81167": {
       "name": "霍伦",
@@ -10949,9 +10949,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/horn_five_white_1.webp",
-        "supplied/horn_five_white_2.webp",
-        "supplied/horn_five_white_3.webp"
+        "character_cards/horn_five_white_1.webp",
+        "character_cards/horn_five_white_2.webp",
+        "character_cards/horn_five_white_3.webp"
       ],
       "screenshot_sets": 5,
       "character": "horn_five",
@@ -10962,7 +10962,7 @@
       "id": 81167,
       "hero": "horn_five_white",
       "level": 3,
-      "image_path": "supplied/horn_five_white_3.webp"
+      "image_path": "character_cards/horn_five_white_3.webp"
     },
     "81168": {
       "name": "霍伦",
@@ -11014,9 +11014,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/horn_revised_black_1.webp",
-        "supplied/horn_revised_black_2.webp",
-        "supplied/horn_revised_black_3.webp"
+        "character_cards/horn_revised_black_1.webp",
+        "character_cards/horn_revised_black_2.webp",
+        "character_cards/horn_revised_black_3.webp"
       ],
       "initial_steps": [
         {
@@ -11031,7 +11031,7 @@
       "id": 81168,
       "hero": "horn_revised_black",
       "level": 1,
-      "image_path": "supplied/horn_revised_black_1.webp"
+      "image_path": "character_cards/horn_revised_black_1.webp"
     },
     "81169": {
       "name": "霍伦",
@@ -11083,9 +11083,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/horn_revised_black_1.webp",
-        "supplied/horn_revised_black_2.webp",
-        "supplied/horn_revised_black_3.webp"
+        "character_cards/horn_revised_black_1.webp",
+        "character_cards/horn_revised_black_2.webp",
+        "character_cards/horn_revised_black_3.webp"
       ],
       "initial_steps": [
         {
@@ -11100,7 +11100,7 @@
       "id": 81169,
       "hero": "horn_revised_black",
       "level": 2,
-      "image_path": "supplied/horn_revised_black_2.webp"
+      "image_path": "character_cards/horn_revised_black_2.webp"
     },
     "81170": {
       "name": "霍伦",
@@ -11152,9 +11152,9 @@
       "upgrade_choices": {},
       "verified": true,
       "source": [
-        "supplied/horn_revised_black_1.webp",
-        "supplied/horn_revised_black_2.webp",
-        "supplied/horn_revised_black_3.webp"
+        "character_cards/horn_revised_black_1.webp",
+        "character_cards/horn_revised_black_2.webp",
+        "character_cards/horn_revised_black_3.webp"
       ],
       "initial_steps": [
         {
@@ -11169,7 +11169,7 @@
       "id": 81170,
       "hero": "horn_revised_black",
       "level": 3,
-      "image_path": "supplied/horn_revised_black_3.webp"
+      "image_path": "character_cards/horn_revised_black_3.webp"
     }
   }
 }

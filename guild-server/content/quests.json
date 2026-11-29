@@ -3,7 +3,7 @@
     "0": {
       "id": 0,
       "name": "商业2＋生活2",
-      "source": "tts_5_0",
+      "source": "quests/quest_00.webp",
       "requirements": {
         "tags": {
           "gold": 2,
@@ -14,7 +14,7 @@
     "1": {
       "id": 1,
       "name": "商业2＋零件2",
-      "source": "tts_5_1",
+      "source": "quests/quest_01.webp",
       "requirements": {
         "tags": {
           "gold": 2,
@@ -25,7 +25,7 @@
     "2": {
       "id": 2,
       "name": "生活2＋零件2",
-      "source": "tts_5_2",
+      "source": "quests/quest_02.webp",
       "requirements": {
         "tags": {
           "civ": 2,
@@ -36,7 +36,7 @@
     "3": {
       "id": 3,
       "name": "商业3",
-      "source": "tts_5_3",
+      "source": "quests/quest_03.webp",
       "requirements": {
         "tags": {
           "gold": 3
@@ -46,7 +46,7 @@
     "4": {
       "id": 4,
       "name": "生活3",
-      "source": "tts_5_4",
+      "source": "quests/quest_04.webp",
       "requirements": {
         "tags": {
           "civ": 3
@@ -56,7 +56,7 @@
     "5": {
       "id": 5,
       "name": "零件3",
-      "source": "tts_5_5",
+      "source": "quests/quest_05.webp",
       "requirements": {
         "tags": {
           "scrap": 3
@@ -66,7 +66,7 @@
     "6": {
       "id": 6,
       "name": "人物1",
-      "source": "tts_5_6",
+      "source": "quests/quest_06.webp",
       "requirements": {
         "tags": {
           "character": 1
@@ -76,7 +76,7 @@
     "7": {
       "id": 7,
       "name": "三种标记各1",
-      "source": "tts_5_7",
+      "source": "quests/quest_07.webp",
       "requirements": {
         "tags": {
           "gold": 1,
@@ -88,7 +88,7 @@
     "8": {
       "id": 8,
       "name": "好感度5",
-      "source": "tts_5_8",
+      "source": "quests/quest_08.webp",
       "requirements": {
         "affection": 5
       }
@@ -96,7 +96,7 @@
     "9": {
       "id": 9,
       "name": "在1分区域建设据点",
-      "source": "tts_5_9",
+      "source": "quests/quest_09.webp",
       "requirements": {
         "board": {
           "base": true,
@@ -107,7 +107,7 @@
     "10": {
       "id": 10,
       "name": "据点1＋持有板块2",
-      "source": "tts_5_10",
+      "source": "quests/quest_10.webp",
       "requirements": {
         "bases": 1,
         "held_tiles": {
@@ -118,7 +118,7 @@
     "11": {
       "id": 11,
       "name": "力量4",
-      "source": "tts_5_11",
+      "source": "quests/quest_11.webp",
       "requirements": {
         "strength": 4
       }
@@ -126,7 +126,7 @@
     "12": {
       "id": 12,
       "name": "秘药2",
-      "source": "tts_5_12",
+      "source": "quests/quest_12.webp",
       "requirements": {
         "pot": 2
       }
@@ -134,7 +134,7 @@
     "13": {
       "id": 13,
       "name": "控制区域5",
-      "source": "tts_5_13",
+      "source": "quests/quest_13.webp",
       "requirements": {
         "controlled": 5
       }
@@ -142,7 +142,7 @@
     "14": {
       "id": 14,
       "name": "控制区域3",
-      "source": "tts_5_14",
+      "source": "quests/quest_14.webp",
       "requirements": {
         "controlled": 3
       }
@@ -150,7 +150,7 @@
     "15": {
       "id": 15,
       "name": "控制3分区域1",
-      "source": "tts_5_15",
+      "source": "quests/quest_15.webp",
       "requirements": {
         "board": {
           "region": 3
@@ -160,7 +160,7 @@
     "16": {
       "id": 16,
       "name": "手牌6",
-      "source": "tts_5_16",
+      "source": "quests/quest_16.webp",
       "requirements": {
         "hand": 6
       }
@@ -168,7 +168,7 @@
     "17": {
       "id": 17,
       "name": "相邻其他公会区域3",
-      "source": "tts_5_17",
+      "source": "quests/quest_17.webp",
       "requirements": {
         "adjacent_opponents": 3
       },
@@ -177,7 +177,7 @@
     "18": {
       "id": 18,
       "name": "永久效果事件3",
-      "source": "tts_5_18",
+      "source": "quests/quest_18.webp",
       "requirements": {
         "event": {
           "has_any": [
@@ -192,14 +192,14 @@
     "19": {
       "id": 19,
       "name": "所有公会均可达成",
-      "source": "tts_5_19",
+      "source": "quests/quest_19.webp",
       "requirements": {},
       "allow_solo": false
     },
     "20": {
       "id": 20,
       "name": "文明条件为5的事件1",
-      "source": "tts_5_20",
+      "source": "quests/quest_20.webp",
       "requirements": {
         "event": {
           "equals": {
@@ -211,7 +211,7 @@
     "21": {
       "id": 21,
       "name": "消耗金币产能的事件2",
-      "source": "tts_5_21",
+      "source": "quests/quest_21.webp",
       "requirements": {
         "event": {
           "at_least": {
@@ -224,7 +224,7 @@
     "22": {
       "id": 22,
       "name": "可用力量支付的事件1",
-      "source": "tts_5_22",
+      "source": "quests/quest_22.webp",
       "requirements": {
         "event": {
           "equals": {
@@ -236,7 +236,7 @@
     "23": {
       "id": 23,
       "name": "完成王权1",
-      "source": "tts_5_23",
+      "source": "quests/quest_23.webp",
       "requirements": {
         "earned_achievements": 1
       }
@@ -244,7 +244,7 @@
     "24": {
       "id": 24,
       "name": "二星以上板块1",
-      "source": "tts_5_24",
+      "source": "quests/quest_24.webp",
       "requirements": {
         "held_tiles": {
           "at_least": {
@@ -256,7 +256,7 @@
     "25": {
       "id": 25,
       "name": "有声望板块2",
-      "source": "tts_5_25",
+      "source": "quests/quest_25.webp",
       "requirements": {
         "held_tiles": {
           "at_least": {
@@ -269,7 +269,7 @@
     "26": {
       "id": 26,
       "name": "没有待命冒险者",
-      "source": "tts_5_26",
+      "source": "quests/quest_26.webp",
       "requirements": {
         "available": 0
       }
@@ -277,7 +277,7 @@
     "27": {
       "id": 27,
       "name": "消耗板块的事件1",
-      "source": "tts_5_27",
+      "source": "quests/quest_27.webp",
       "requirements": {
         "event": {
           "at_least": {
@@ -289,7 +289,7 @@
     "28": {
       "id": 28,
       "name": "费用15以上事件3",
-      "source": "tts_5_28",
+      "source": "quests/quest_28.webp",
       "requirements": {
         "event": {
           "at_least": {
@@ -302,7 +302,7 @@
     "29": {
       "id": 29,
       "name": "无标记事件2",
-      "source": "tts_5_29",
+      "source": "quests/quest_29.webp",
       "requirements": {
         "event": {
           "equals": {

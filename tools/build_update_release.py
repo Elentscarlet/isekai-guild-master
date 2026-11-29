@@ -12,7 +12,7 @@ import tempfile
 import zipfile
 
 ROOT=Path(__file__).resolve().parents[1]
-SRC=ROOT/'GuildMaster-Godot-src';PACK=ROOT/'GuildMaster-Godot';SERVER=ROOT/'guild-server'
+SRC=ROOT/'GuildMaster-Godot-src';PACK=ROOT/'dist/GuildMasterClient';SERVER=ROOT/'guild-server'
 from release_config import VERSION,REVISION
 
 
@@ -81,6 +81,7 @@ def main():
     from PIL import Image
 
     parser=argparse.ArgumentParser();parser.add_argument('--skip-export',action='store_true');parser.add_argument('--server-only',action='store_true');args=parser.parse_args()
+    PACK.mkdir(parents=True, exist_ok=True)
     from validate_voice_assets import validate
     validate()
     subprocess.run([sys.executable,str(ROOT/'tools/prepare_update.py')],check=True)
@@ -96,7 +97,7 @@ def main():
         if not editor.is_file():raise SystemExit('Set GODOT_BIN to the Godot 4.7.2 console executable.')
         preset=(SRC/'export_presets.cfg').read_text('utf8')
         preset=preset.replace('name="GuildMaster"','name="Windows"')
-        preset=re.sub(r'export_path="[^"]*"','export_path="../GuildMaster-Godot/GuildMaster.exe"',preset,count=1)
+        preset=re.sub(r'export_path="[^"]*"','export_path="../dist/GuildMasterClient/GuildMaster.exe"',preset,count=1)
         preset=preset.replace('exclude_filter="art/*, rules/*, ui/bottons/*, reference/*"','exclude_filter="art/*,rules/*,runtime/*,tools/*,data/qa-*.json,data/demo.json,reference/*"')
         if template.exists():preset=re.sub(r'custom_template/release="[^"]*"','custom_template/release="'+Path(os.path.relpath(template,SRC)).as_posix()+'"',preset,count=1)
         (SRC/'export_presets.cfg').write_text(preset,'utf8')
@@ -109,7 +110,7 @@ def main():
         if result.returncode or errors:raise SystemExit('\n'.join(errors[-20:]) or report[-2000:])
         export_receipt.write_text(json.dumps(dict(source_fingerprint=export_fingerprint(),pck_sha256=hashlib.sha256((PACK/'GuildMaster.pck').read_bytes()).hexdigest()),indent=2),'utf8')
     (PACK/'docs').mkdir(exist_ok=True)
-    for name in ['DLC玩法总览.png','更新日志_4.1.png','更新日志_4.2.png']:shutil.copy2(ROOT/'docs'/name,PACK/'docs'/name)
+    for name in ['DLC鐜╂硶鎬昏.png','鏇存柊鏃ュ織_4.1.png','鏇存柊鏃ュ織_4.2.png']:shutil.copy2(ROOT/'docs'/name,PACK/'docs'/name)
     for folder in (PACK,SERVER):
         (folder/'docs').mkdir(exist_ok=True)
         for name in ['CHARACTER_VOICES.json','VOICE_VALIDATION.json','SUPPLIED_VOICE_OVERRIDES.json','PORTRAIT_STATUS.json']:
@@ -124,7 +125,7 @@ def main():
     for name in guild_card_layouts.component_paths():
         relative=Path(name.removeprefix('images/'));destination=SERVER/relative
         if not destination.is_file():
-            candidates=[ROOT.parent/name,PACK/'art'/relative]
+            candidates=[ROOT.parent/name,SRC/'art'/relative]
             source=next((p for p in candidates if p.is_file()),None)
             if source is None:raise SystemExit('Missing required replay component: '+name)
             destination.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(source,destination)
@@ -135,8 +136,8 @@ def main():
         atlas=catalog['atlas'].get(source)
         if atlas:
             im=raster(atlas['path']);x,y,w,h=map(int,atlas['box']);return im.crop((x,y,x+w,y+h))
-        path=PACK/'art'/source
-        if not path.is_file():path=PACK/'art'/source.removeprefix('images/')
+        path=SRC/'art'/source
+        if not path.is_file():path=SRC/'art'/source.removeprefix('images/')
         return Image.open(path).convert('RGB')
     from guild_content import ACHIEVEMENTS
     images={}
@@ -154,7 +155,7 @@ def main():
     for key,hero in HEROES.items():
         if not hero.get('screenshot_print'):continue
         for number,source in zip(hero['images'],hero['source']):
-            image=Image.open(PACK/'art'/source).convert('RGB')
+            image=Image.open(SRC/'art'/source).convert('RGB')
             for folder,width in [('cardfull',1000),('cards',240)]:
                 output=SERVER/'replay_web'/folder;output.mkdir(parents=True,exist_ok=True)
                 face=image.copy();face.thumbnail((width,width));face.save(output/(str(number)+'.jpg'),quality=90)
@@ -165,13 +166,13 @@ def main():
         if not source:
             if output.is_file():output.unlink()
             continue
-        portrait_path=PACK/'art'/source
-        if not portrait_path.is_file():portrait_path=PACK/'art'/source.removeprefix('images/')
+        portrait_path=SRC/'art'/source
+        if not portrait_path.is_file():portrait_path=SRC/'art'/source.removeprefix('images/')
         portrait=Image.open(portrait_path).convert('RGBA');portrait.thumbnail((210,320));portrait.save(output)
     for folder,width in [('cardfull',800),('cards',240)]:
-        im=Image.open(PACK/'art/supplied/lazy_life.webp').convert('RGB');im.thumbnail((width,width));im.save(SERVER/'replay_web'/folder/'303.jpg',quality=90)
+        im=Image.open(SRC/'art/character_cards/lazy_life.webp').convert('RGB');im.thumbnail((width,width));im.save(SERVER/'replay_web'/folder/'303.jpg',quality=90)
     shots=SERVER/'site/shots';shots.mkdir(exist_ok=True)
-    for source,name in [('DLC玩法总览.png','dlc-guide-4.1.png'),('更新日志_4.1.png','update-4.1.png'),('更新日志_4.2.png','update-4.2.png')]:shutil.copy2(ROOT/'docs'/source,shots/name)
+    for source,name in [('DLC鐜╂硶鎬昏.png','dlc-guide-4.1.png'),('鏇存柊鏃ュ織_4.1.png','update-4.1.png'),('鏇存柊鏃ュ織_4.2.png','update-4.2.png')]:shutil.copy2(ROOT/'docs'/source,shots/name)
     config=SERVER/'site/site.json';data=json.loads(config.read_text('utf8'));data['version']=VERSION;config.write_text(json.dumps(data,ensure_ascii=False,indent=2),'utf8')
     for folder in ([SERVER] if args.server_only else [PACK,SERVER]):manifest(folder)
     dist=ROOT/'dist';dist.mkdir(exist_ok=True)
@@ -183,3 +184,5 @@ def main():
     print(json.dumps(artifacts,indent=2))
 
 if __name__=='__main__':main()
+
+

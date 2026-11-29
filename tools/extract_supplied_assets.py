@@ -54,7 +54,7 @@ CROPS = {
 }
 
 def main():
-    target=ROOT/'GuildMaster-Godot/art/supplied';target.mkdir(parents=True,exist_ok=True)
+    target=ROOT/'GuildMaster-Godot-src/art/character_cards';target.mkdir(parents=True,exist_ok=True)
     manifest=[]
     for key,(index,quad) in CROPS.items():
         path=SOURCE/FILES[index]
@@ -64,7 +64,7 @@ def main():
         pixels=cv2.warpPerspective(np.array(original),matrix,(width,height),flags=cv2.INTER_CUBIC)
         destination=target/(key+'.webp');Image.fromarray(pixels).save(destination,'WEBP',quality=94)
         manifest.append(dict(id=key,source=path.name,source_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),corners=quad,
-                             output='supplied/'+destination.name,sha256=hashlib.sha256(destination.read_bytes()).hexdigest()))
+                             output='character_cards/'+destination.name,sha256=hashlib.sha256(destination.read_bytes()).hexdigest()))
     (ROOT/'docs/SUPPLIED_ASSETS.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),'utf8')
     voice=ROOT/'GuildMaster-Godot-src/audio/voice/kanban-010';voice.mkdir(parents=True,exist_ok=True)
     with zipfile.ZipFile(Path.home()/'Downloads/kanban-010__settle-win-v2.zip') as archive:
