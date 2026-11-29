@@ -91,7 +91,7 @@ func _bind_left(room: Dictionary, draft: bool, offers: Array, selecting: Diction
 	var rules_host = left.get_node("RulesHost") as Button
 	rules_host.visible = false
 	if draft and not selecting.is_empty():
-		rules_title.text = GuildLang.t("候选角色")
+		rules_title.text = GuildLang.t("自选人物" if room.get("options", {}).get("test_mode", false) else "候选角色")
 		_bind_candidates(room, left, offers, selecting)
 	else:
 		rules_title.visible = true
@@ -105,6 +105,8 @@ func _bind_left(room: Dictionary, draft: bool, offers: Array, selecting: Diction
 func _bind_candidates(room: Dictionary, left: Panel, offers: Array, selecting: Dictionary) -> void:
 	if offers.is_empty():
 		return
+	if room.get("options", {}).get("test_mode", false) and offers.size() > 5:
+		offers = _character_offer_slice(left, offers)
 	var gap = 16.0
 	var top = 76.0
 	var slot_width = minf(322.0, (left.size.x - 52.0 - (offers.size() - 1) * gap) / offers.size())
@@ -129,6 +131,24 @@ func _bind_candidates(room: Dictionary, left: Panel, offers: Array, selecting: D
 		_place_candidate(left, Rect2(origin, Vector2(slot_width, slot_height)), index, key,
 			str(identity.get("pool_name", identity.get("name", key))), texture, key == selected,
 			can_select)
+
+func _character_offer_slice(left: Panel, offers: Array) -> Array:
+	const PAGE_SIZE := 5
+	var pages := ceili(float(offers.size()) / PAGE_SIZE)
+	var page := clampi(ui.session.character_offer_page, 0, pages - 1)
+	var row := HBoxContainer.new()
+	GuildTableWidgets.at(left, row, Rect2(left.size.x - 246, 17, 222, 46), "CharacterOfferPages")
+	var previous: Button = ui.step_button("‹", func(): ui.session.character_offer_page = page - 1;ui.rerender(), page > 0)
+	previous.name = "PreviousCharacterPage"
+	row.add_child(previous)
+	var label: Label = ui.label("%s / %s" % [page + 1, pages], 19)
+	label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	row.add_child(label)
+	var next: Button = ui.step_button("›", func(): ui.session.character_offer_page = page + 1;ui.rerender(), page + 1 < pages)
+	next.name = "NextCharacterPage"
+	row.add_child(next)
+	return offers.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE)
 
 func _place_candidate(left: Panel, slot: Rect2, index: int, key: String, title: String, texture: Texture2D, selected: bool, enabled: bool) -> void:
 	var natural = texture.get_size() if texture != null else Vector2(9, 16)

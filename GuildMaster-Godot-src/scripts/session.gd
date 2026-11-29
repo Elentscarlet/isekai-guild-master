@@ -40,6 +40,7 @@ var synchronized = false
 var room_connected = false
 var rules_catalog = {}
 var selected_character := ""
+var character_offer_page := 0
 var pending_character := ""
 
 static func normalize(value):
@@ -189,9 +190,10 @@ func send(message: Dictionary):
 		var requested = message.get("options", {}) if kind != "start" else room.get("options", {})
 		if not banned is Array or not requested is Dictionary:
 			notice.emit("房间选项或禁用角色格式不正确。");return
-		var limit = GuildRoomSetup.candidate_limit(rules_catalog, players, banned)
-		if limit < 1:
-			notice.emit("可用角色不足以分配给所有玩家，请减少禁用角色或房间人数。");return
+		var test_mode: bool = requested.get("test_mode", false)
+		var has_characters = not GuildRoomSetup.character_pool(rules_catalog, banned).is_empty() if test_mode else GuildRoomSetup.candidate_limit(rules_catalog, players, banned) > 0
+		if not has_characters:
+			notice.emit("可用角色不足，请减少禁用角色或房间人数。");return
 		var adjusted = GuildRoomSetup.options(rules_catalog, requested, players, banned)
 		var count = int(requested.get("hero_draw", rules_catalog.defaults.get("hero_draw", 2)))
 		if int(adjusted.hero_draw) != count: notice.emit("可用角色不足，候选张数已自动调整为 %s 张。" % int(adjusted.hero_draw))
@@ -290,6 +292,8 @@ func _receive(message: Dictionary):
 			var previous_game = game if same_room else {}
 			var starting_game = same_room and previous_game.is_empty() and not room.is_empty() and not local_mode and (
 				not room.get("started", false) and not room.get("drafting", false))
+			if not same_room or room.get("drafting", false) != next_room.get("drafting", false) or room.get("selecting_seat") != next_room.get("selecting_seat"):
+				character_offer_page = 0
 			synchronized = true
 			room = next_room
 			game = message.get("game") if message.get("game") is Dictionary else {}
@@ -302,6 +306,7 @@ func _receive(message: Dictionary):
 					pending_character = ""
 			snapshot_received.emit(previous_game, starting_game)
 		"left_room":
+			character_offer_page = 0
 			selected_character = ""
 			pending_character = ""
 			room = {};game = {};player_id = -1;role = "browser";room_id = "";resume_token = "";room_connected = false;directory = true

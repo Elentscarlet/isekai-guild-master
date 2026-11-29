@@ -11,9 +11,19 @@ from guild_network import (RoomServer, CLIENT_VERSION, NETWORK_PROTOCOL,
 _LOGGER = logging.getLogger(__name__)
 
 
-def deal_characters(excluded=(), count=2, options=None):
-    pool = [key for key, data in CHARACTERS.items() if key not in excluded
+def character_pool(banned=()):
+    return [key for key, data in CHARACTERS.items() if key not in banned
             and any(HEROES.get(h, {}).get('available', False) for h in data['variants'].values())]
+
+
+def deal_characters(excluded=(), count=2, options=None):
+    """Deal candidates; offline test seats may reuse the complete character pool."""
+    if (options or {}).get('test_mode'):
+        pool = character_pool()
+        if not pool:
+            raise ValueError('没有可选的角色。')
+        return pool
+    pool = character_pool(excluded)
     if len(pool) < count:
         raise ValueError('没有足够的角色可供抽选。')
     return random.SystemRandom().sample(pool, count)
@@ -36,10 +46,10 @@ class HostedRoom(RoomServer):
         if not isinstance(banned,list) or any(not isinstance(k,str) or k not in CHARACTERS for k in banned):
             raise ValueError('禁用角色列表不正确。')
         self.banned_characters = sorted(set(banned))
-        allowed = [k for k,c in CHARACTERS.items() if k not in banned
-                   and any(HEROES[h].get('available') for h in c['variants'].values())]
-        if len(allowed) < self.max_players * self.options["hero_draw"]:
-            raise ValueError('剩余角色不足：%s人房间至少需要%s名角色，请减少禁用或房间人数。' % (self.max_players,self.max_players*self.options["hero_draw"]))
+        required = self._required_characters(self.options)
+        if len(character_pool(banned)) < required:
+            raise ValueError('剩余角色不足：%s人房间至少需要%s名角色，请减少禁用或房间人数。' %
+                             (self.max_players, required))
         self.hub, self.room_id = hub, room_id
         self.offers = {}
         self.kicked_names = set()
@@ -49,6 +59,9 @@ class HostedRoom(RoomServer):
         self.started_at = None
         self.empty_since = None
         self._disconnect_deadlines = {}
+
+    def _required_characters(self, options):
+        return 1 if options.get('test_mode') else self.max_players * options['hero_draw']
 
     def _send(self, peer, message):
         if message.get('type') == 'welcome':
@@ -153,10 +166,14 @@ class HostedRoom(RoomServer):
                 self.options=normalize_options(self.options,len(self._players))
                 seed=message.get('seed')
                 if seed is not None and type(seed) is not int: raise ValueError('随机种子必须是整数。')
-                offers={}
-                for pid in self._players:
-                    excluded=self.banned_characters+[c for pair in offers.values() for c in pair]
-                    offers[pid]=deal_characters(excluded,self.options['hero_draw'],self.options)
+                if self.options.get('test_mode'):
+                    pool = character_pool(self.banned_characters)
+                    offers = {pid: pool for pid in self._players}
+                else:
+                    offers = {}
+                    for pid in self._players:
+                        excluded = self.banned_characters + [c for pair in offers.values() for c in pair]
+                        offers[pid] = deal_characters(excluded, self.options['hero_draw'])
                 self.offers=offers;self.drafting=True;self._draft_seed=seed
                 _LOGGER.info('Room %s: draft started with %s player(s)', self.room_id, len(self._players))
                 for pid,p in self._players.items(): p.update(hero=offer_hero(offers[pid]),hero_character='',hero_chosen=False)
@@ -181,8 +198,9 @@ class HostedRoom(RoomServer):
                     raise ValueError('只有房主能在开局前修改设置。')
                 from guild_modes import normalize_options
                 options=normalize_options(message.get('options'))
-                allowed=len(CHARACTERS)-len(self.banned_characters)
-                if allowed<self.max_players*options['hero_draw']: raise ValueError('候选张数超过角色池容量。')
+                allowed = len(character_pool(self.banned_characters))
+                if allowed < self._required_characters(options):
+                    raise ValueError('候选张数超过角色池容量。')
                 self.options=options
                 for p in self._players.values():p['ready']=False
             elif kind == 'action' and message.get('action', {}).get('type') in ('sell_event', 'discard_achievement','sell_gem'):

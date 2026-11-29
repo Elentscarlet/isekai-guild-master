@@ -3433,7 +3433,7 @@
       "kind": "event",
       "image": 25,
       "image_path": "event_cards/845916.webp",
-      "gold": 0,
+      "gold": 5,
       "strength": 0,
       "pot": 0,
       "gold_pro": 0,
@@ -3461,12 +3461,12 @@
         {
           "resource": "gold",
           "stat": "tag:civ",
-          "multiplier": 2
+          "multiplier": 1
         },
         {
           "resource": "gold",
           "stat": "tag:gold",
-          "multiplier": 2
+          "multiplier": 1
         }
       ],
       "scoring": [],

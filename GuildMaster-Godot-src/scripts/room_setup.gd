@@ -21,5 +21,5 @@ static func options(catalog: Dictionary, requested: Dictionary, players: int, ba
 	for key in ["initial_civ", "initial_miasma"]:
 		if result.get(key) != null: result[key] = int(result[key])
 	var limit = candidate_limit(catalog, players, banned)
-	if limit > 0: result.hero_draw = clampi(int(result.get("hero_draw", 2)), 1, limit)
+	if not result.get("test_mode", false) and limit > 0: result.hero_draw = clampi(int(result.get("hero_draw", 2)), 1, limit)
 	return result

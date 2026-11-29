@@ -279,6 +279,7 @@ func room_options():
 	_bind_initial(body.get_node("Initial/InitialCiv"), "initial_civ", "初始文明", 1, 1)
 	_bind_initial(body.get_node("Initial/InitialMiasma"), "initial_miasma", "初始瘴气", 10 * players, 0)
 	rule_rows.hero_draw = draw;rule_rows.start_player = first
+	_update_test_character_rule()
 	ui.wire_button(body.get_node("Bottom/Apply") as Button, func(): _submit_rules())
 	ui.wire_button(body.get_node("Bottom/Back") as Button, func(): ui.close_dialog())
 
@@ -335,6 +336,13 @@ func _style_plaque(node: Button, selected: bool, primary: bool = false):
 func _flip_toggle(key: String):
 	rule_draft[key] = not bool(rule_draft.get(key, false))
 	_restyle_toggle(toggle_cards[key], key)
+	if key == "test_mode":
+		_update_test_character_rule()
+
+func _update_test_character_rule() -> void:
+	var draw: OptionButton = rule_rows.hero_draw
+	draw.disabled = bool(rule_draft.get("test_mode", false))
+	draw.tooltip_text = GuildLang.t("测试模式可自选人物") if draw.disabled else ""
 
 func _restyle_toggle(node: Button, key: String):
 	var on = bool(rule_draft.get(key, false))
@@ -369,16 +377,24 @@ func sell_potions() -> void:
 	var stock := int(ui.session.me().get("pot", 0))
 	if not ui.session.can_free_action() or stock < 1:
 		return
-	var frame := overlay("售卖药水", Vector2(620, 260), "sell_potions")
-	var body := content(frame, Rect2(30, 91, 560, 148))
+	var frame := overlay("售卖药水", Vector2(660, 260), "sell_potions")
+	var body := content(frame, Rect2(30, 91, 600, 148))
 	var amount := integer_row(body, "售卖数量", stock, 1, "pot")
 	amount.name = "PotionSaleAmount"
 	amount.update_on_text_changed = true
+	var row := amount.get_parent()
+	var minus: Button = ui.step_button("−1", func(): amount.value -= 1)
+	minus.name = "PotionSaleMinus"
+	row.add_child(minus)
+	row.move_child(minus, amount.get_index())
+	var plus: Button = ui.step_button("+1", func(): amount.value += 1)
+	plus.name = "PotionSalePlus"
+	row.add_child(plus)
 	var gold: Label = ui.label("", 24, ui.GOLD)
 	gold.name = "PotionSaleGold"
 	gold.custom_minimum_size.x = 196.0
 	gold.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
-	amount.get_parent().add_child(gold)
+	row.add_child(gold)
 	var confirm: Button = ui.button("确认售卖", func():
 		amount.apply()
 		var count := int(amount.value)
@@ -393,6 +409,8 @@ func _refresh_potion_sale() -> void:
 	var amount := ui.dialog.find_child("PotionSaleAmount", true, false) as SpinBox
 	var gold := ui.dialog.find_child("PotionSaleGold", true, false) as Label
 	var confirm := ui.dialog.find_child("PotionSaleConfirm", true, false) as Button
+	var minus := ui.dialog.find_child("PotionSaleMinus", true, false) as Button
+	var plus := ui.dialog.find_child("PotionSalePlus", true, false) as Button
 	var stock := maxi(0, int(ui.session.me().get("pot", 0)))
 	var enabled: bool = ui.session.can_free_action() and stock > 0
 	amount.set_block_signals(true)
@@ -400,6 +418,8 @@ func _refresh_potion_sale() -> void:
 	amount.max_value = stock
 	amount.set_block_signals(false)
 	amount.editable = enabled
+	minus.disabled = not enabled or amount.value <= amount.min_value
+	plus.disabled = not enabled or amount.value >= amount.max_value
 	confirm.disabled = not enabled
 	var rate := int(ui.session.game.get("exchange_rate", 3))
 	gold.text = GuildLang.t("可获得 %s 金币" % (int(amount.value) * rate))
