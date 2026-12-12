@@ -110,7 +110,7 @@ func run(client):
 	ui.voice.play_event("shion_white", "intro");check(ui.voice.player.playing, "exported Shion voice plays")
 	ui.prefs.voices = false;ui.voice.apply_settings();check(not ui.voice.player.playing, "exported voice toggle stops audio")
 	ui.prefs.voices = original_preferences.voices;ui.voice.apply_settings()
-	check(ui.store.catalog.heroes.size() == 57, "all 57 character prints exported")
+	check(ui.store.catalog.heroes.size() == 56, "all 56 character prints exported")
 	for hero in ui.store.catalog.heroes.values():
 		if hero.get("screenshot_print", false):
 			for face in hero.source: check(ui.store.texture(face) != null, "exported screenshot texture: " + face)

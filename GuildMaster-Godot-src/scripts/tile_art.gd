@@ -4,10 +4,10 @@ extends GuildCardArt
 func _draw():
 	if not store or source.is_empty(): return
 	var edge = min(size.x, size.y) * 0.88
-	var texture = store.tile_texture(source, clamp(int(edge), 160, 750))
-	if texture == null: return
+	_render_texture = store.tile_texture(source, clampi(int(edge), 160, 750))
+	if _render_texture == null: return
 	draw_set_transform(size / 2, store.tile_angle(source), Vector2.ONE)
-	draw_texture_rect(texture, Rect2( - Vector2.ONE * edge / 2, Vector2.ONE * edge), false)
+	draw_texture_rect(_render_texture, Rect2( - Vector2.ONE * edge / 2, Vector2.ONE * edge), false)
 	draw_set_transform(Vector2.ZERO)
 	if selected:
 		var outline = PackedVector2Array()

@@ -18,12 +18,12 @@ class BilingualVoiceRelease(unittest.TestCase):
         self.assertEqual({entry['member'] for entry in record['missing_retained']},{'kanban-005__card-red-r1.ogg','kanban-005__card-red-r2.ogg'})
     def test_every_playable_print_has_validated_bilingual_audio(self):
         manifest=validate()
-        self.assertEqual(len(manifest['heroes']),57)
+        self.assertEqual(len(manifest['heroes']),56)
         self.assertEqual(len(manifest['characters']),25)
         self.assertEqual(manifest['default_locale'],'ja')
         for locale in ('ja','zh_CN'):
             paths={p for hero in manifest['heroes'].values() for choices in hero['events'][locale].values() for p in choices}
-            self.assertEqual(len(paths),567,locale)
+            self.assertEqual(len(paths),564,locale)
 
     def test_supplied_shion_recording_is_japanese_only(self):
         manifest=json.loads((ROOT/'GuildMaster-Godot-src/data/voice_manifest.json').read_text('utf8'))

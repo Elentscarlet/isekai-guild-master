@@ -13,8 +13,12 @@ var interactive = false
 var on_click: Callable
 var motion = true
 var tween: Tween
+# Custom draw commands need the texture to stay alive after cache eviction.
+var _render_texture: Texture2D
 
 func configure(assets: GuildArtStore, image: String, dimensions: Vector2):
+	if store != assets or source != image:
+		_render_texture = null
 	store = assets;source = image;custom_minimum_size = dimensions
 	size = dimensions;mouse_filter = MOUSE_FILTER_STOP if interactive else MOUSE_FILTER_IGNORE
 	queue_redraw()
@@ -27,22 +31,27 @@ func _ready():
 
 func _draw():
 	if not store or source.is_empty(): return
-	var natural = store.natural_size(source)
+	var is_tile := store.is_tile(source)
+	var natural := Vector2(750, 750)
+	if is_tile:
+		_render_texture = store.tile_texture(source, clampi(int(maxf(size.x, size.y) * 2.0), 160, 750))
+	else:
+		if _render_texture == null:
+			_render_texture = store.texture(source)
+		natural = _render_texture.get_size() if _render_texture else Vector2(720, 1024)
 	var factor = min(size.x / natural.x, size.y / natural.y)
 	var area = Rect2((size - natural * factor) / 2, natural * factor)
 	var shade = StyleBoxFlat.new();shade.bg_color = Color("070f14")
 	shade.shadow_color = Color(0, 0, 0, 0.4);shade.shadow_size = 10;shade.shadow_offset = Vector2(0, 5)
 	shade.set_corner_radius_all(7);draw_style_box(shade, area)
 	# 卡面一律使用扫描图；迷宫板块统一从 art/tiles 读取。
-	if store.is_tile(source):
-		var tile_tex = store.tile_texture(source, clampi(int(maxf(size.x, size.y) * 2.0), 160, 750))
-		if tile_tex:
+	if _render_texture:
+		if is_tile:
 			draw_set_transform(area.get_center(), store.tile_angle(source), Vector2.ONE)
-			draw_texture_rect(tile_tex, Rect2(-area.size / 2, area.size), false)
+			draw_texture_rect(_render_texture, Rect2(-area.size / 2, area.size), false)
 			draw_set_transform(Vector2.ZERO)
-	else:
-		var tex = store.texture(source)
-		if tex: draw_texture_rect(tex, area, false)
+		else:
+			draw_texture_rect(_render_texture, area, false)
 	if selected:
 		draw_rect(area, Color(0.1, 0.08, 0.1, 0.58))
 		draw_rect(area.grow(3), Color("9f4c50"), false, 4)

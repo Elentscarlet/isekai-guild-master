@@ -521,10 +521,10 @@
     "card_components/ff40ae4bcd5bb5ec-glyphs.webp": "2717a6316d2191883d1fceaf748e5180f93ba68d850654a7b7bb3233f1ea53e0",
     "card_components/ff40ae4bcd5bb5ec-paper.webp": "8558dd536648f889b6a679c0cf7b071fed3a188f956b7a8250f0925dd1b5f196",
     "CARD_FIXES_20260922.md": "fad64a6b2581734aa4b70fd0aad6ddd9fdb91f3afb2b323cc9886ee8a92ac0a0",
-    "docs/CHARACTER_VOICES.json": "2ef3c24d3014ef4565476da9e70a6bf0603042662b611a4feed8fc189c0706f1",
-    "docs/PORTRAIT_STATUS.json": "78ea6239f6fcefc623ee0b48ee7c5903af46205ccda2d56f7afd0c2d982059c5",
-    "docs/SUPPLIED_VOICE_OVERRIDES.json": "d4213e7280eac93ce96751a663629388fd2a9576fd037ca9578b57a6c8402685",
-    "docs/VOICE_VALIDATION.json": "d7bfddaff7375a6f3cbb3a0f1ceda028941fb83ba4cfbc864f9298400676adeb",
+    "docs/CHARACTER_VOICES.json": "f8e8fbc5cfd70a85337318b09c8e79561453738d8ba674dd27a96492324bcf06",
+    "docs/PORTRAIT_STATUS.json": "5260ccee41286069d249cab053c9022983bc4a9030ef58d47037eaac71a22755",
+    "docs/SUPPLIED_VOICE_OVERRIDES.json": "87c7df1668920a2f6c5c00617d288534c7570c2cc671b3aef4c2f22c22f4a4fc",
+    "docs/VOICE_VALIDATION.json": "9fcf2b87f6192949ad4bf2ae0625cbf8f2b7bc4a3483ee876b21b1fe91ef72f8",
     "guild-server.service": "7c72084679ac4cfef1c2d3186befbfd6bbfabcd6e32cc5439a3038c0a76aa210",
     "guild_asset_manifest.json": "b25929ecf56a4060552f36cc19113b8a83c5bd27374076239b520c066cd7a2a7",
     "guild_card_corrections.py": "4fcb51588164c233f243d1b25c126b9db40f33704f26c83b8fde4f99c5a0757e",
@@ -615,9 +615,6 @@
     "replay_web/cardfull/81162.jpg": "fa5403d590b1047aaf1d27493631c75bc28ce5823e5f7defcb46b51898e95787",
     "replay_web/cardfull/81163.jpg": "f593934440db99e322696f179c95d7bbfd167f6c77e911a56a78c52268d114e6",
     "replay_web/cardfull/81164.jpg": "0aeda6e7702f828c8a6c7c3d5f2ce40f3adbb6001b2fc806aa7fd760746156c3",
-    "replay_web/cardfull/81165.jpg": "e2b82e30b5f88ea982c463aabaeafbcca7139b529158fdf840baad79527e0e4c",
-    "replay_web/cardfull/81166.jpg": "41f865733b9a936522b63a519ba7509ca1f8477afde951ba4bc9a939e859554e",
-    "replay_web/cardfull/81167.jpg": "812cda6de0373b0c37628ba3518c95cc188f164fa4e68850d08b3d378460003f",
     "replay_web/cardfull/81168.jpg": "0e48a1206b1e265c23ff6794222d75eb5aadaa2c176454ecc48587dfd814387f",
     "replay_web/cardfull/81169.jpg": "03f4fd1b6f950f56c014c045a0063a0d1726ef3398fcbd1bf84b12797f15455c",
     "replay_web/cardfull/81170.jpg": "5501cf1edecfc18797727d042166fba5b45118cdd4961ae696f9a7eed2b701f5",
@@ -697,9 +694,6 @@
     "replay_web/cards/81162.jpg": "3d44d58880f4bbdb896bed24086d1e321c5d6d7b0f7eb50c6d4de84c15dd0b26",
     "replay_web/cards/81163.jpg": "0148ba705e887a8abdaf03a3625b451d9d8b90b39bc902fbfa34bc76d08dabca",
     "replay_web/cards/81164.jpg": "50aa869623ac652cff1222b1fa76a4ab36bf24a4fadbe2cc52be6f7929626210",
-    "replay_web/cards/81165.jpg": "de52280699dbf410029fed6629d4b582f0b35ffae58e99a770360796ad558e61",
-    "replay_web/cards/81166.jpg": "4bf237dad60a56a327c282288a0a1bf2240dc8b5adf19d584bc9bc5e2fead480",
-    "replay_web/cards/81167.jpg": "a6620cfd09811a0dbfe2a8784a7c5b747caa3c27338f0e6a5d815d29208604ea",
     "replay_web/cards/81168.jpg": "4ed6a0222e870c8ad8beac432d4bffa16da77a461e48ebe70d63538b36550fdd",
     "replay_web/cards/81169.jpg": "48aec72e42d0717094892abe42c62743211b0bb195083260c1461c8059e8dda4",
     "replay_web/cards/81170.jpg": "6e3758b0a980f0934c64f0805a63a77fdf6e35aa7c4ba6d40abcdc39b55e8044",
@@ -743,7 +737,6 @@
     "replay_web/portraits/hainie_red.png": "e90037ba2c7a80655acfa13cf6425db922384eb2ada50abbdf2183c10d291249",
     "replay_web/portraits/hainie_white.png": "e90037ba2c7a80655acfa13cf6425db922384eb2ada50abbdf2183c10d291249",
     "replay_web/portraits/horn_black.png": "292de49194db09fda95d9ce4bba790ea2e9ac07487f888329cadb97eaf597a31",
-    "replay_web/portraits/horn_five_white.png": "292de49194db09fda95d9ce4bba790ea2e9ac07487f888329cadb97eaf597a31",
     "replay_web/portraits/horn_revised_black.png": "292de49194db09fda95d9ce4bba790ea2e9ac07487f888329cadb97eaf597a31",
     "replay_web/portraits/horn_revised_white.png": "292de49194db09fda95d9ce4bba790ea2e9ac07487f888329cadb97eaf597a31",
     "replay_web/portraits/horn_white.png": "292de49194db09fda95d9ce4bba790ea2e9ac07487f888329cadb97eaf597a31",
@@ -807,17 +800,17 @@
   },
   "voice_validation": {
     "passed": true,
-    "manifest_sha256": "df67b6393c3c515c5ff103a0f32c17c5513790b3077e301d62d416b7dec3ed60",
+    "manifest_sha256": "979f5c2634991158b7b2776ecb6980c65fb93452bea2a346ff3b777852d72537",
     "characters": 25,
-    "hero_versions": 57,
-    "clips": 1134,
+    "hero_versions": 56,
+    "clips": 1128,
     "languages": {
-      "ja": 567,
-      "zh_CN": 567
+      "ja": 564,
+      "zh_CN": 564
     },
     "default_voice_language": "ja",
-    "synthetic_clips": 838,
+    "synthetic_clips": 832,
     "supplied_clips": 296,
-    "total_seconds": 5255.82
+    "total_seconds": 5228.41
   }
 }

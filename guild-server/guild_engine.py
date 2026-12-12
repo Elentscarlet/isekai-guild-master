@@ -35,7 +35,7 @@ ACHIEVEMENTS = getattr(_content, "ACHIEVEMENTS", {})
 POTIONS = getattr(_content, "POTIONS", {})
 PROLOGUES = getattr(_content, "PROLOGUES", {})
 QUESTS = getattr(_content, "QUESTS", {})
-from guild_content import asset
+from guild_content import QUEST_BOARD, asset
 from guild_modes import board_layout
 from guild_potions import potion_state, use_error
 RESOURCES = ('gold', 'strength', 'pot', 'gold_pro', 'str_pro', 'pot_pro', 'wisdom', 'flash')

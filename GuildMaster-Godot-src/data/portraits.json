@@ -23,7 +23,6 @@
     "hainie_red": "character_portraits/hainie.webp",
     "hainie_white": "character_portraits/hainie.webp",
     "horn_black": "character_portraits/horn.webp",
-    "horn_five_white": "character_portraits/horn.webp",
     "horn_revised_black": "character_portraits/horn.webp",
     "horn_revised_white": "character_portraits/horn.webp",
     "horn_white": "character_portraits/horn.webp",
@@ -61,4 +60,3 @@
     "vee_white": "character_portraits/vee.webp"
   }
 }
-

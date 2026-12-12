@@ -1,17 +1,17 @@
 {
   "passed": true,
-  "manifest_sha256": "df67b6393c3c515c5ff103a0f32c17c5513790b3077e301d62d416b7dec3ed60",
+  "manifest_sha256": "979f5c2634991158b7b2776ecb6980c65fb93452bea2a346ff3b777852d72537",
   "characters": 25,
-  "hero_versions": 57,
-  "clips": 1134,
+  "hero_versions": 56,
+  "clips": 1128,
   "languages": {
-    "ja": 567,
-    "zh_CN": 567
+    "ja": 564,
+    "zh_CN": 564
   },
   "default_voice_language": "ja",
-  "synthetic_clips": 838,
+  "synthetic_clips": 832,
   "supplied_clips": 296,
-  "total_seconds": 5255.82,
+  "total_seconds": 5228.41,
   "files": {
     "audio/voice/alicia/alicia_red-r1.ogg": {
       "sha256": "b0f09db66efdaa905256e3572c2825816e83e54d2f698376274116a73c0d0500",
@@ -1503,27 +1503,6 @@
       "rms_db": -18.8,
       "audible_seconds": 1.779,
       "size_bytes": 26167
-    },
-    "audio/voice/horn/horn_five_white-r1.ogg": {
-      "sha256": "274907d9370f52ac3cbde2b4439237ffb56658cc4f8f76e08ab7ebf4a3c3cb49",
-      "duration_seconds": 3.672,
-      "rms_db": -18.83,
-      "audible_seconds": 1.921,
-      "size_bytes": 27201
-    },
-    "audio/voice/horn/horn_five_white-r2.ogg": {
-      "sha256": "ae97494b8ea9c2875b7c40138621b0245e96d523fd8a717808b78adc6bd3ade9",
-      "duration_seconds": 3.744,
-      "rms_db": -19.53,
-      "audible_seconds": 1.941,
-      "size_bytes": 27072
-    },
-    "audio/voice/horn/horn_five_white-r3.ogg": {
-      "sha256": "16e0b2335518dbcd961e6ea0185db73c43cfd004eb684d95633df9e353fd9bcc",
-      "duration_seconds": 4.512,
-      "rms_db": -18.03,
-      "audible_seconds": 2.456,
-      "size_bytes": 32828
     },
     "audio/voice/horn/horn_revised_black-r1.ogg": {
       "sha256": "53f1bf10f6b514d7836da0309bedab11475a67fa86bf038055933c22bd4735f3",
@@ -3148,27 +3127,6 @@
       "rms_db": -18.98,
       "audible_seconds": 1.964,
       "size_bytes": 29685
-    },
-    "audio/voice/ja/horn/horn_five_white-r1.ogg": {
-      "sha256": "ba8f348184b7fa9e7d8b610e81858d9bd861d087bdf9694421bc48bd1ffbe787",
-      "duration_seconds": 4.896,
-      "rms_db": -18.54,
-      "audible_seconds": 2.65,
-      "size_bytes": 35123
-    },
-    "audio/voice/ja/horn/horn_five_white-r2.ogg": {
-      "sha256": "57dfa455a158d2b821cee79ca9c913c75bf68a417364302a22bdb309cc5f87a6",
-      "duration_seconds": 5.544,
-      "rms_db": -18.91,
-      "audible_seconds": 2.879,
-      "size_bytes": 34662
-    },
-    "audio/voice/ja/horn/horn_five_white-r3.ogg": {
-      "sha256": "8a9bb9089e892b9b33a70dcd0a365e753ec3d0d6e83655385776faff0cb09206",
-      "duration_seconds": 5.04,
-      "rms_db": -18.33,
-      "audible_seconds": 2.958,
-      "size_bytes": 37496
     },
     "audio/voice/ja/horn/horn_revised_black-r1.ogg": {
       "sha256": "5152809048a6d07f8291fa9cc61f6dca9484ae2fcc9fb31f5ff7f00c57c2116c",

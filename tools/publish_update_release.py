@@ -22,10 +22,10 @@ def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--publish',action='store_true');args=parser.parse_args()
     from validate_voice_assets import validate
-    validate()
+    voice_manifest = validate()
     manifest_sha=sha(ROOT/'GuildMaster-Godot-src/data/voice_manifest.json')
     package=json.loads((ROOT/'qa/package-bilingual/voice-results.json').read_text('utf8'))
-    if not package['passed'] or not package.get('package_passed') or package['manifest_sha256']!=manifest_sha or package['clips']!=1134 or set(package['languages'])!={'ja','zh_CN'}:
+    if not package['passed'] or not package.get('package_passed') or package['manifest_sha256']!=manifest_sha or package['clips']!=len(voice_manifest['clips']) or set(package['languages'])!={'ja','zh_CN'}:
         raise RuntimeError('The exported bilingual client has not passed its checks')
     pck_sha=sha(ROOT/'dist/GuildMasterClient/GuildMaster.pck')
     connection=json.loads((ROOT/'qa/public-client/connection-results.json').read_text('utf8'))

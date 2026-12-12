@@ -62,10 +62,10 @@ def main():
     source=incoming/'guild-server'
     info=json.loads((source/'BUILD_INFO.json').read_text('utf8'))
     voices=info.get('voice_validation',{})
-    if not voices.get('passed') or voices.get('hero_versions')!=57 or voices.get('characters')!=25 or voices.get('clips')!=1134 or voices.get('default_voice_language')!='ja' or voices.get('languages')!={'ja':567,'zh_CN':567}:
+    if not voices.get('passed') or voices.get('hero_versions')!=56 or voices.get('characters')!=25 or voices.get('clips')!=1128 or voices.get('default_voice_language')!='ja' or voices.get('languages')!={'ja':564,'zh_CN':564}:
         raise RuntimeError('Full character voice validation is required before deployment')
     client_check=json.loads(args.client_validation.read_text('utf8'))
-    if not client_check.get('passed') or not client_check.get('package_passed') or client_check.get('clips')!=1134 or client_check.get('manifest_sha256')!=voices.get('manifest_sha256') or set(client_check.get('languages',[]))!={'ja','zh_CN'}:
+    if not client_check.get('passed') or not client_check.get('package_passed') or client_check.get('clips')!=1128 or client_check.get('manifest_sha256')!=voices.get('manifest_sha256') or set(client_check.get('languages',[]))!={'ja','zh_CN'}:
         raise RuntimeError('The matching exported bilingual client must pass before deployment')
     command(sys.executable,'-m','compileall','-q',str(source))
     ensure_idle()

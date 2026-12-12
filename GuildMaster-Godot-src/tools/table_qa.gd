@@ -119,7 +119,7 @@ func check_character_selection() -> void:
 
 	ui.session.local_mode = true
 	room["selecting_seat"] = 1
-	room["hero_offers"] = ["horn_five"]
+	room["hero_offers"] = ["horn_revised"]
 	room.players[1]["hero_chosen"] = false
 	ui.session._receive({"type": "snapshot", "room": room, "game": {}})
 	await frames()
@@ -128,9 +128,9 @@ func check_character_selection() -> void:
 	await click(guest_portrait.get_global_rect().get_center())
 	details = ui.content.find_child("CandidateDetails", true, false) as Button
 	await click(details.get_global_rect().get_center())
-	check_details("horn_five_white", "a one-sided character still shows all three cards")
+	check_details("horn_revised_white", "the guest character shows all three white cards")
 	switch = ui.dialog.find_child("CandidateFaceSwitch", true, false) as Button
-	check(switch.disabled, "the side switch is disabled for a one-sided character")
+	check(not switch.disabled, "the guest can preview the other side")
 	ui.close_dialog(false)
 
 func check_details(hero: String, description: String) -> void:

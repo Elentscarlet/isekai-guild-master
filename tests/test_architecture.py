@@ -75,6 +75,34 @@ class MatchRules(unittest.TestCase):
         self.assertEqual(match._player(0), before['players'][0])
         self.assertEqual(match.state['turn'], before['turn'])
 
+    def test_quest_settlement_publishes_rewards_after_manual_or_timed_pass(self):
+        from guild_clock import advance
+        from guild_network import _encode
+
+        for automatic in (False, True):
+            with self.subTest(automatic=automatic):
+                engine = make_engine('bai_white', 'alicia_white', guild_board=True,
+                                     action_timer=automatic)
+                engine.state['round'] = 4
+                engine.state['quests'][0] = dict(card=19, done=False)
+                engine.apply(0, dict(type='pass'))
+                if automatic:
+                    clock = engine.state['_clock']
+                    clock['players']['1'].update(base=0, reserve=0)
+                    self.assertTrue(advance(engine, now=clock['stamp']))
+                else:
+                    engine.apply(1, dict(type='pass'))
+
+                self.assertEqual(engine.state['round'], 5)
+                self.assertTrue(engine.state['quests'][0]['done'])
+                self.assertEqual([p['contribution'] for p in engine.state['players']], [1, 1])
+                for seat in (0, 1, None):
+                    game = engine.view(seat)
+                    report = game['quest_report']
+                    self.assertEqual(report['round'], 4)
+                    self.assertEqual([item['reward'] for item in report['items']], ['金币+3', '金币+3'])
+                    self.assertTrue(_encode(dict(type='snapshot', game=game)))
+
     def test_necromancer_army_scores_printed_strength_payment_icons(self):
         engine = make_engine('bai_white', solo=True)
         player = engine.state['players'][0]

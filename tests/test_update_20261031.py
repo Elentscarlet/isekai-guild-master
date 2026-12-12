@@ -38,7 +38,7 @@ class OctoberUpdate(unittest.TestCase):
 
     def test_new_character_choices_have_all_three_faces(self):
         added=[(k,h) for k,h in HEROES.items() if h.get('screenshot_print')]
-        self.assertEqual(len(added),11)
+        self.assertEqual(len(added),10)
         for key,h in added:
             self.assertEqual(CHARACTERS[h['character']]['variants'][h['variant']],key)
             self.assertTrue(all((Path(__file__).resolve().parents[1]/'GuildMaster-Godot-src/art'/s).is_file() for s in h['source']))
@@ -61,7 +61,6 @@ class OctoberUpdate(unittest.TestCase):
         e._gain_tags(p,['civ','gold','scrap']);self.assertEqual(p['gold'],before+8)
         e._gain_tags(p,['civ','gold']);self.assertEqual(p['gold'],before+8)
         e._gain_tags(p,['scrap']);self.assertEqual(p['gold'],before+16)
-        self.assertEqual(HEROES['horn_five_white']['passive']['tag_set_gold']['gold'],5)
 
     def test_marta_lazy_card_is_private_and_changes_civilization(self):
         e=game('marta_revised_white',solo=True);p=e._player(0)
